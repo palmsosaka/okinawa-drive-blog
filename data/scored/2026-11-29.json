@@ -1,0 +1,239 @@
+{
+ "date": "2026-11-29",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 188,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "外国人レンタカー事故が右肩上がり 沖縄で全国に先駆け対策看板 国、那覇空港周辺で設置へ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNVdpanRjTDI4cEhUVUhfWHZieGVyREllWHdaNWJDS0VrU2l5VGxWdGNQOGk4Ry1BSWxfVmRwVThwWmZuYzNETnF0Z3ViUlM5YzdNMktMeWRvOEd0N2c?oc=5",
+   "published": "Sun, 29 Nov 2026 00:00:00 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.789
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄県「伊江島空港への定期便」就航実現性を調査へ、美ら海水族館など北部へのアクセス改善なるか（読売新聞オンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56bTJidm54NURKMldITDdVbkd3aUhxeGdSRmM3XzJoUlVmN2dnb0NkM2tTNUFkc3JJWFF0Y1BQbDctazhiU0JXb2hzeko3Znp5WlU1QUpWaXZmM1EzUlZkNXB0TEZ4a3pRS1J4QWV3TGVQZThHVGxLTVlaRmFURTA?oc=5",
+   "published": "Sun, 29 Nov 2026 00:30:19 GMT",
+   "score_parts": {
+    "recency": 0.974,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "沖縄県「伊江島空港への定期便」就航実現性を調査へ、美ら海水族館など北部へのアクセス改善なるか - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZUhrTGhjWUozZ1l6X0c1dVV0d3VHUVZ2Rmsyb002Q3RhN2ptYUJFLVNwemswRGxyX2puaV90cWpEdklFNG5aY01PSWUtWnFBT2dVeFR6bnFyU2NGNDNmLUhyNFZfUEhQRjhUSi1B?oc=5",
+   "published": "Sun, 29 Nov 2026 00:30:00 GMT",
+   "score_parts": {
+    "recency": 0.974,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "沖縄県「伊江島空港への定期便」就航実現性を調査へ、美ら海水族館など北部へのアクセス改善なるか - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhd1pWc2Q1UzVCT1dFU1lGZkJWaG1xQjM1c09ObVh1T1NlaGRrY2piT3B5TXF4UWp1ZFRzMzVLT2lBR1IzTWxCOU0taGs2OU1kNUJwQnZEcldJanhWQkFKY0g0aWg?oc=5",
+   "published": "Sun, 29 Nov 2026 00:30:00 GMT",
+   "score_parts": {
+    "recency": 0.974,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【楽天トラベル ブラックフライデー】ジャングリア沖縄や美ら海水族館へ！やんばるを満喫できる沖縄本島北部の人気リゾート5選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zTWN2TWpVZTB3TU9OWWxtYUdwdGs4RUhqT1IwdjVlZmpJdTUwb282ZVF5Q3FvVlhwVzFaTGxaVEI0LTNIdFcxNklSNmp5cjJSQXl5NW9n0gFbQVVfeXFMTzRvdHp0UndyOEZTdlgwSDRLekxZXzdjRVVPLXo1eVFGVVZka2l1YlVOZWo2RVN5YjZZZXp2UjFnejllZENEN2t1SDhPR2liZm1ENmFMQUVnNWpUTQ?oc=5",
+   "published": "Sat, 28 Nov 2026 23:53:36 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ポリオ根絶願い 那覇でイベント ロータリークラブ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ncjhMSm56WDFUMll4ZHdXbnFQQnBPSE12OXFoOThzWU4wd2xHYklXdXNPaUU4bzJZaEp3VjN1aXBKXzRsV2dCbGk3OUZBSW1ucm56TVg0dF94MlVia1E?oc=5",
+   "published": "Sat, 28 Nov 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.858,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "写真：ポリオ根絶願い 那覇でイベント ロータリークラブ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92TnBqZUJxMEVIMVJ5M2FBNm9nMU5kT1lEVGpsQWcxbFZtUndFUmgtWFplVXdYcjZrenkySnFNQVNaa2xKQklESjVDZmEyZEZtYjZ1NlhrT0xucktQTjU3VS1iQU1DQQ?oc=5",
+   "published": "Sat, 28 Nov 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.858,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "中国・北京で沖縄文化ＰＲ 日本大使館でイベント開催 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YVzRSSlZrWC1Kd2VfelZxMTVXR3lhOVUwdTVDdEN0SGpuYVFEUzl4RnowSGhBRS1vcHB2a05Ha1R1cWlNWFVQRWhoa21WUUVoRVE?oc=5",
+   "published": "Sat, 28 Nov 2026 16:53:25 GMT",
+   "score_parts": {
+    "recency": 0.815,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "無人で開く山あいの博物館 管理人不足、工夫凝らす 岐阜、来館者増でモデルに - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SdWpubEFZZHpLVGF5dFZuNDJjZVo2SUJqb3VIUnpNeUlMOWpTc0ZlQl9uT2ZkNTEzcWFuNk9nSVE3Y1hldkVzUUtNSEpUajRyMWFvN2lPWFBTa24ybVE?oc=5",
+   "published": "Sun, 29 Nov 2026 00:16:18 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "再発防止策の具体化どこまで 来年３月の報告目指す 辺野古特別委 - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90ZDllbWpIYzRXNWJnbjZpeEU4dFRkRzBTWmJpejV5RldUQ0l4eks3WjhwUEpNaTZQVl9OelMyMHA2ZXBuaHhBNEFCUXR0aTJwR3B6M2prc3M?oc=5",
+   "published": "Sat, 28 Nov 2026 22:30:46 GMT",
+   "score_parts": {
+    "recency": 0.933,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "沖縄・恩納村にマリオット、12月1日開業 - ツーリズムメディアサービス",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zcUF1ajMyWnZEYUlJc0xtbkJYMVhRUkQwYTJRbFZPemlQMklkRTFjNEI5MFRRd0k5Z2FGTjhrWTRLR1NKS1h2RmZ3?oc=5",
+   "published": "Sat, 28 Nov 2026 22:07:14 GMT",
+   "score_parts": {
+    "recency": 0.924,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.577
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ゆいレール案内 多言語で 観光客へ支援カード 専門学校生が試作 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZX3o0NUxRRElmdzlIQWdQcjlpcFhua245UGItNG1mM3hOZGZYbFB3T1RLZ01yT0h4dzhxMzR6STZXSV92emJqeW1sdDJEeEp3TlA1OTYtNjdra1ZFbHc?oc=5",
+   "published": "Sat, 28 Nov 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.859,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.558
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "写真：ゆいレール案内 多言語で 観光客へ支援カード 専門学校生が試作 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TM0didFd6cHFyb2RXSWJENUY3QTM5QlZlWUVJS1Z1MVktRzVyWEs1UTVud0V2eno1V2VaUFBBNEZFaUpJRFNUVGo3WVVxakxoUlVmcUJkSjRCcHgyQ0h0cGdRbFFCZw?oc=5",
+   "published": "Sat, 28 Nov 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.859,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.558
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "インドで「小さな日本」 街を再現 文化体験やライブ催し - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rOGlaWVZrenNSZ3VUdThTUVlYUFVXN0FvLUFHTDZyVmZtQzVBYmtfdG9COGRFT2dkRWFpMkgtMUp2YjMyR2FxanNMa2l6RGh3dkhCTkl3VXFtcnJtWEE?oc=5",
+   "published": "Sat, 28 Nov 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.858,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.558
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "悪戦苦闘のジャングリア「評価額 1円」「貸付金利 5倍」 - アゴラ 言論プラットフォーム",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83QmV1THR5UDhkTFM5WjY1Q3paR19VZG83WmxwV3pNbnpMZXZLdXllUFRtRjhIbllJb1ZSVUtQVDM2ZDlFdTJaY0M4R3p6NHZRNEVsSmtQT2JBWHc?oc=5",
+   "published": "Sat, 28 Nov 2026 21:50:19 GMT",
+   "score_parts": {
+    "recency": 0.919,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.556
+  }
+ ]
+}
