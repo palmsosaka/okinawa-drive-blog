@@ -1,0 +1,239 @@
+{
+ "date": "2026-11-30",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 126,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ススキノ「認知症スナック」にようこそ ホルスタイン・モリ夫さんの店でイベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uZkRSNUtxb2htb0c5eUtfMzZtc1g5N3dITFI1cVRiU3Q2aS1TWTZxYWRZUWhCYjVGaVktUE1QT2Flem9pSTcxaW95ckFaUnBlUVlKUXlNWXBPanFSQ0E?oc=5",
+   "published": "Sun, 29 Nov 2026 23:00:08 GMT",
+   "score_parts": {
+    "recency": 0.931,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "胡屋－浦西駅を片道30分、800円 沖縄市が直結バス「ゴヤ・てだこライナー」 12月から実証運行 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41RWVXNDVHb08yRTh4RWZEc0lXVDl3RFBnRnVRRV9qTmF6Y1hiakladXh4TndUTjRGY3dPUmZYdFAzNHQtVFVDTHk1NA?oc=5",
+   "published": "Mon, 30 Nov 2026 01:38:00 GMT",
+   "score_parts": {
+    "recency": 0.986,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像2 / 10＞ジャングリア沖縄の新大型ライドアトラクション「やんばるトルネード」が4月29日に登場！ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02RVE0OHltb0hycTNaRWcwVnNnMTVRTDdLN2VJWUN4ZmJBaGlhSHhRNjZpaU5aSnUtSS1Wd3czcFlGOG1MMUN2YW1rSnB4clpLdnU5dEQ0bXpEbjZfWTRxbGRYS3ZPalB6TkdqWGV3?oc=5",
+   "published": "Mon, 30 Nov 2026 00:08:15 GMT",
+   "score_parts": {
+    "recency": 0.955,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "尚家の位牌を初公開 12月1日から首里城特別展 火災後に修理 沖縄県立博物館で【写真】 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jeGVKa3lLTkwxMUF1SnhUM2FzR1R6S3Y5V0NFVDVxS2Nkak0wODUycHk0NWkxam1HNGNLRURSWXgwY1lhQy0ydjk0cw?oc=5",
+   "published": "Sun, 29 Nov 2026 23:31:31 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【沖縄の天気】11月30日から12月1日 沖縄本島地方・宮古島地方・八重山地方・大東島地方 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XcTVOSmgzaVJoZURfN1VTejZjbFI1c0tiTmRka0VBWExpZGhVWXF1UC02X0tsbXVDbHhOUm5QSWxub0dlWjZLcEZpOA?oc=5",
+   "published": "Sun, 29 Nov 2026 20:48:00 GMT",
+   "score_parts": {
+    "recency": 0.885,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.566
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "画像13 / 20＞ウィルコム沖縄、新イメージガールに真玉橋さやが就任！ヒガリノも名誉イメージガールに - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43RnFTWlBGdXBySndGeTVkZldQQWVKclJWUjV3UElMY25VRVlUc2dKazlJYktWSFZHcVpqWHgtZ3E5X2dWY3pqOS04aXJpZ0ZRd1ZBM1RRSmxmQkpqbzZxM0lGQUdpUGs?oc=5",
+   "published": "Sun, 29 Nov 2026 19:51:53 GMT",
+   "score_parts": {
+    "recency": 0.866,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.56
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄と韓国の懸け橋に 韓国出身ガイド、沖縄戦跡巡りを企画 「痛みと悲しみを抱え、分かり合える」 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EZldMT25McWNUd2MxSmlGZ1dNWGtrTGpJcWR0Zkx0X00yN1FsQkNKS3ZkaGJmYVI2M0NQci0zZFBNQ210WHlqY3Q2RTRnMWxtcnhXOU9nZ2xKV19JY1E?oc=5",
+   "published": "Sun, 29 Nov 2026 19:42:00 GMT",
+   "score_parts": {
+    "recency": 0.862,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.559
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "沖縄美ら海水族館「オキちゃん劇場」前で地元アーティスト披露 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JZkdzVnkyU2pWcWVrQ25VRHlHUm9YSWJEMnNhYlFjZ0ZRejBSWUw0S2ZBa0dvcGtybFJpMjZjajNiR2tqUUR4a0V0Sl9OalFOSHI3aTRnZTBxRmtxMlRr?oc=5",
+   "published": "Sun, 29 Nov 2026 11:24:17 GMT",
+   "score_parts": {
+    "recency": 0.689,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.557
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "伝統芸能で就業 先例学ぶ 県内高校8校16人参加 県が研修会 観光と連携のハワイ紹介 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fX0ZGY285VEYzMFllWnFqRk12UlJFOVRXQ2tBVzNqdFZ2RXlWWjR2WER6NHl5YzFCaTdINFR2XzEyak1uMEJMYlVyeS05UGd1TXk4aHU1LWJlaWt3U3c?oc=5",
+   "published": "Sun, 29 Nov 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.848,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "屋外最南端の銀盤で初滑り 宮崎 えびの高原スケート場 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XdlFYWG1MY0FZaDltRnBBb3JvcmRIaHpHTmhtYnFqZ1V4WnMzOG5ZaExMMldMV19Gd1pTcWpxVzBWN3pQcHkzU0hTR051SnhKZUUxLTMwdFgyWUlObkE?oc=5",
+   "published": "Sun, 29 Nov 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "［きょうの歴史］11月30日（月） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YTGkxR3NwR2RfcllDQ09CZjk5ZzFOOHdZTm9pZEZDWVRYR2tuZkw3bERaMlc2TFhka2VaZ3EwdEVCYTExeFJhS2dYMFY5bm9EQlYwcmJWa01NNGtJZ0E?oc=5",
+   "published": "Sun, 29 Nov 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "物価高への対応 離島支援を要望 沖縄公庫運営協 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ib1Zia1NNcWZ5N1poV1dnTEFac0dQaW5YNkNMRUFDTmkzcmFIbU1wbWpTSW1lZk9uZVdxa1hUS09rekpCS2U5UUR4b0o5RXM5aHNrLWVVMDYtWWc5Rmc?oc=5",
+   "published": "Sun, 29 Nov 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ANA「羽オケ」 首里城祝う調べ 那覇空港で10曲披露 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hajdjaHprWHh6SzZ5VkFkeGFhNFROcXk2b3R0QXRsWklvZ3FjSXcxY21jc1FXUDZXVVZ0S2FIY19zSVJmbERxM21LWQ?oc=5",
+   "published": "Sun, 29 Nov 2026 21:42:52 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.551
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "ANA「羽オケ」 首里城祝う調べ 那覇空港で10曲披露（琉球新報） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqekpPQlFsd1JsSlY1cnZGY3Jld1VKNUdpSmdoNUVkM0drUk1URWtUVWVUbkoyYkRkeDlZV05Ta3NFbUp6S1RtM044WlpKVHJIclV2SVNmdElGSU5Jak9Xb0dDV25qZWFqaUtSTzlELTdsemdMNm9VT2x0Y3FxVTQ?oc=5",
+   "published": "Sun, 29 Nov 2026 21:41:25 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.551
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "きょうは「うちな～いい肉の日」 道の駅いとまんはイベントや買い物客でにぎわう 沖縄 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZWh6QzBrYnJiZmJnMmEzN0ZXeklKcTBaRFp1dWJTZmx4em5mM2Q2QTBGM3NKNlFOcXZ5dVJ3ZzdLck1nX3hZZUFjckNzeE9sMnJuZ1ZBSm5QdTZ3RDgxTTJTbUpjdXFhRjhxdjZfajlCX1ByRGlQdFRrb05KaVk?oc=5",
+   "published": "Sun, 29 Nov 2026 08:58:18 GMT",
+   "score_parts": {
+    "recency": 0.639,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.542
+  }
+ ]
+}
