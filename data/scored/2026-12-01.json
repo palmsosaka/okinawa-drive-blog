@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-01",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 212,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "首里城復元祝う音色、那覇空港に響く ANAの「羽オケ」、「ダイナミック琉球」など9曲披露 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YanpIZG1Cc1JXalhaTkY4ZUpBNWIwTS1vRHc4VW4zR1EwMHlMc2M3c0VnaUxGLVdfTDliZUhEMW1scFc1S09sbm8zZTRwRDlkdVVhQmFYb3FRRExPSnc?oc=5",
+   "published": "Tue, 01 Dec 2026 03:30:00 GMT",
+   "score_parts": {
+    "recency": 0.872,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.662
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "【オリックス自動車】いつもの移動を、特別な体験に 「プレミアムレンタカー supported by YANASE」を開始 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nV2NuRzRQc0JNWFVhNVV5YXphQmoyRTBka1ZCdTNfZ2gzVlE0eWhlTGZjbU9IYU5oUlF5d0ZvcmZURngyOUFEQlplTVFWaHVzS2xCQ3VIa0VFTEpuZUE?oc=5",
+   "published": "Tue, 01 Dec 2026 02:15:00 GMT",
+   "score_parts": {
+    "recency": 0.846,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.654
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "ロッテレンタカー「沖縄のレンタカー最大33%割引」…冬のゴルフ需要を取り込む - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XWTVCZHBKT1l0VFo2RFk3VURsbkd5VWV4dXFVWFlhRzBJTFRjLUhQdjRFYWQ2eDN0dWpkSlZvQnFOTU1XcktObkU4Y0hxQWZNenlz?oc=5",
+   "published": "Tue, 01 Dec 2026 01:56:30 GMT",
+   "score_parts": {
+    "recency": 0.84,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.652
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "前回約1,000人が参加！年に一度のボランティアイベント「Volunteer’s Summit 2027」2月23日（火・祝）開催、参加者募集開始 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SQUlvcHl4NWxJWEk3ang4ZE1mZVZnc1hvcDVDT3JxS1pKUExld2NOTEs5LTNEN0o3aThKRE5LeHR4ajRrQVZMNFBHVFdVUGNrTEw1UTQ0WkFkWmMzZ0E?oc=5",
+   "published": "Tue, 01 Dec 2026 08:12:11 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "「PAIKAJI × D by D*Syoukei」初のコラボレーションオーダーイベントを沖縄で開催 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4bWp0VkN1cUQtTEVkaDh3Q01rdTA1eDBGSDltSG5zMU9nWWNBZmF3RlFtN3hTSnhvaHE2SXprUlBBRzVpTXQ3dG16WDl0cTFJdndZUl9SM0hsdnVTdkFhWU5yLTZuQ0Z0UUE?oc=5",
+   "published": "Tue, 01 Dec 2026 07:20:02 GMT",
+   "score_parts": {
+    "recency": 0.952,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.636
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "写真：【沖縄美ら海水族館】気仙沼市×沖縄美ら海水族館 共催イベント「ホヤぼーや 全国ステージキャラバンin 沖縄美ら海水族館」を12月5日(土)6日(日)に開催 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBXzBKdUhreVp3TmVZcnpWamY1QWZ3SldiMzgtZkRhOFF6c2wwRXlwV2FnMGNsR1hhM2hQX21Vem8yVElUa2ozVWFBSkVLY0RERENMUWNXWDEtbmFkTHVXN3RlZTdBQQ?oc=5",
+   "published": "Mon, 30 Nov 2026 23:16:07 GMT",
+   "score_parts": {
+    "recency": 0.784,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "「第40回NAHAマラソン」イベント会場でランニングに最適なShokz（ショックス）のワイヤレスイヤホンを手に入れよう！ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTV2Q0dXVsV0JUYTdUZTBkMlZRTGIxa1IzcXYwZWZ4WmdkYWI3Wk9rVVVZMEhjdW8zdTZKSlM3YzNHaFAzVGxKVS1pc3RlbUxXOVBxQkVETURsN0hqRlE?oc=5",
+   "published": "Tue, 01 Dec 2026 07:13:03 GMT",
+   "score_parts": {
+    "recency": 0.949,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ハーバーシティ、60周年記念イベント「ハーバーシティで一緒に過ごすクリスマス（Christmas Togetherness @ Harbour City）」を開催 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FZTVETjlOb1hkMWVNRThGYTRjLVoxcC1NdUhBLTJ6QnRhcDZ6dzYwUTVYc0tyMUN5RVdyd2ZjakwwaHlicnNBT0VtVVR0QkxObTZuUERCMnJ1dWNEOFE?oc=5",
+   "published": "Tue, 01 Dec 2026 06:22:00 GMT",
+   "score_parts": {
+    "recency": 0.932,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "公園・水族館初！国営沖縄記念公園（海洋博公園）・沖縄美ら海水族館へ「落とし物クラウドfind」を提供開始！ - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfbExjT2ZoUFFINHZadHBqR0VhYTBBMWRrVm00MnlaSV9NU2s1UE1wTmNWdjdWY2NaaDNvcmxiRVR6WkU3RW9peWRSaEl5QkpsU0oyVmdjNlppMkdPY1RnYWwtT0U3ODhyRWFULWhsWi1ZUW1fc1Q5VA?oc=5",
+   "published": "Tue, 01 Dec 2026 06:21:24 GMT",
+   "score_parts": {
+    "recency": 0.932,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "年末年始カウントダウンパーティー＆元旦サウナ開きイベント|沖縄・ラグナガーデンホテル さふぃすぱ沖縄 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wNDQ0bXAwQVVpYm9WdXBEaE15MG5ZZDUxZWpWZzNESTZ0THphRDN3OU90OTN6YVVQaDgxTnYxNlI5WDhfa2dQUFdlbWhadnM1cnp1Z1d4T09YOXNTQ3BPblg2cGVna3lP?oc=5",
+   "published": "Mon, 30 Nov 2026 21:30:22 GMT",
+   "score_parts": {
+    "recency": 0.747,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.624
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "旅行特化型福利厚生「リゾートワークス」、三菱地所ホテルズ＆リゾーツと新たに提携！ワンランク上の滞在空間で従業員のウェルビーイング促進と上質な旅を提供 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVFczZTQ5aFhZdXlFLXNiTWxqQUF6aUdJY2dERV9LV05fcTVXc3RFUFo2Sko4ZWJ4Si1IOF9wTDYzNHNtM21hN3lXQ0Z6VmRZbU5SWkZpb0RRZnNQTmc?oc=5",
+   "published": "Tue, 01 Dec 2026 05:13:12 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.622
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "波打ち際の灯りから紅型ランタン、三線ライブまで！沖縄の冬の夜！バンタカフェ / BEB5沖縄瀬良垣 / OMO5沖縄那覇 by 星野リゾート 冬のナイトイベント - Dtimes",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xbU1VWDBxTTJkVlZlTk5WYkstWjJRZDNzRzl0eU1mLTFUMGMxNnJKV3ZLSjJ5SjNmcjdZV2JPY3p6V19LcGc?oc=5",
+   "published": "Tue, 01 Dec 2026 02:29:26 GMT",
+   "score_parts": {
+    "recency": 0.851,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "クリーミーな泡、徹底した品質管理 サッポロ「黒ラベル」味わう3日間 12月3日から那覇でイベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kTnQxSEJFRFVCLW5sVVJCUTZYVHpJV0IwajhSZU9GemV5M0dKUEcwU3psVE5nSnhoanpGV1dUYUpuY0pNd2FfRXU4RHI5NjMyRU1XaDFMTS1vSEFEb3c?oc=5",
+   "published": "Tue, 01 Dec 2026 02:23:00 GMT",
+   "score_parts": {
+    "recency": 0.849,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "写真：USJで冬イベント、きょう開幕 フードフェスで開業25周年盛り上げ 式典に藤本美貴さん登場！ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Qm4xV2VfREZmZnM1cWx4Q0xaMkhMdEptLTRrcDFjY1pZaDBjNjRQZjBTMnZHZ2lsU0VfczZDSEJ6N1hGeFhhNU5iVURRRmRnRm5PYU5ZeWpSQnB3eEs0dE43bVVSQQ?oc=5",
+   "published": "Tue, 01 Dec 2026 02:30:36 GMT",
+   "score_parts": {
+    "recency": 0.851,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "波打ち際の灯りから紅型ランタン、三線ライブまで！沖縄の冬の夜！バンタカフェ / BEB5沖縄瀬良垣 / OMO5沖縄那覇 by 星野リゾート 冬のナイトイベント - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qUEpvZ0wtWnlET1JoYzE5cktWaVp3RHJIc0dmMFVsRmZzZ2Uxc2x0SjcyLUVDVm9zal9QaWtkRWpmamRDenRwUkNNRUN5QXB6a21jNnlUNWlHMS0xb3h3?oc=5",
+   "published": "Tue, 01 Dec 2026 02:12:10 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  }
+ ]
+}
