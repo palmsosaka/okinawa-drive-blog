@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-03",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 182,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "楽天トラベル 観光体験、ジャングリア沖縄のキッズフリーチケットを販売 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TUzNDMDhqY01neTJYVS1jTTh1UndsQWE1VDZxQXc3OUZ2NE1CNFNfMHNabzlJRnR5UUJ1Um5SNGdyOHZJOTVTc2RVaE8tZGI0dzVOQVdWNHNfNlU2V2l3?oc=5",
+   "published": "Wed, 02 Dec 2026 12:58:08 GMT",
+   "score_parts": {
+    "recency": 0.927,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.678
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "楽天トラベル 観光体験、ジャングリア沖縄のキッズフリーチケットを販売 - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tdjA4R0VtZk5nRm9uaUllNHA2eEJQVzBBN24xdVZHQURJc1N0WWFXMUZ4RUwxQnJVdVNZcTZuRWlUWHVZQUtqMzdoQ0xpQU5SbWhlVkFvekhSMDVpLV9HRm9wc3Y?oc=5",
+   "published": "Wed, 02 Dec 2026 12:04:24 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "楽天トラベル 観光体験、ジャングリア沖縄のキッズフリーチケットを販売 - TRAICY（トライシー）",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KT3VtSE9rME1WTkp1TGFULW5WQ2JRMkEzdjFxNlpPOWM1UzF1eUdBOV8tSXoyOVlmdm02REtHQjB4ZThIN0xZ?oc=5",
+   "published": "Wed, 02 Dec 2026 11:46:37 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.671
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ジャングリア沖縄、子ども1名無料に 楽天トラベル限定で販売、さらに5％OFFクーポンも - ポイ探ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BNmMydG01Z0RldkxsdGdvLUZTWmVDcWtEbndCY1NhMmY3UzFCVnR2WjkwdVM5WlpZSnlOQkFNNzF1RGFUTDk3UmgxX3dJdw?oc=5",
+   "published": "Wed, 02 Dec 2026 09:13:11 GMT",
+   "score_parts": {
+    "recency": 0.849,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.655
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "画像13 / 14＞オープンを迎えた注目の「ジャングリア沖縄」、絶対に乗りたい！おすすめアトラクション3選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGJIS2VNQ3U4OW5KU0tQNHJtbWxWZzRLRVI1RmFrQU16OTVCYmRNcjdrb0NFR09pcVN3clUtUndkdG9BSWdPZFZBREtNTFM1RHM0TzJDUDF4Y2lPX0VBR0huTTNWWVdaR0g5Vzd3?oc=5",
+   "published": "Wed, 02 Dec 2026 04:30:02 GMT",
+   "score_parts": {
+    "recency": 0.75,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.625
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【沖縄ホテル】オールインクルーシブで無料で遊べるプールや夜のライトアップなど、リゾート気分を満喫！ - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVBvODc2eTR6OVBheXA1V053M1h2UU5ydTVNUWxOMWM0R2NhWWFYS0ZsQ3d4Vms3cUNiQ3duWnFjZ2MxdGs1Ui1vbkpoTTlQUzQwSDc3WUI0azZtRlFibnZlbFczNURWNU9BTHd5MEFxaW15ZkhHSFZrUWRWMnNrQlM4dUV0aFZq?oc=5",
+   "published": "Wed, 02 Dec 2026 12:10:34 GMT",
+   "score_parts": {
+    "recency": 0.91,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.623
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "ジャングリア沖縄　ナイトフェス - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3pHYzVlanZXdGtHRU05enhWWHhuNEREN0YyZ1dyZzV5RzFjU3BxZ1J4YTI3TUd4NFQ2aE5peGNQVU01WWF3eUVHY21sbFR0RlpQRndtc1NlLVp6bjd2djhnTGlxb1dmZVo4Ml9MS29fMmNMZEw1UG5RS2ZLRmQxZVFzYkV2d9IBhgFBVV95cUxPa3pHYzVlanZXdGtHRU05enhWWHhuNEREN0YyZ1dyZzV5RzFjU3BxZ1J4YTI3TUd4NFQ2aE5peGNQVU01WWF3eUVHY21sbFR0RlpQRndtc1NlLVp6bjd2djhnTGlxb1dmZVo4Ml9MS29fMmNMZEw1UG5RS2ZLRmQxZVFzYkV2dw?oc=5",
+   "published": "Wed, 02 Dec 2026 01:00:00 GMT",
+   "score_parts": {
+    "recency": 0.677,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ゴーディーが11月に沖縄市や那覇市の施設・イベントを訪問 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxb01IaGczd0dHSVRPMUVBckRucnU4cnBHRlFsaWR3Z2ZOVGxzX0ZOM1IxblBINlQzRXBnNUV4MzVUd1laeGtj?oc=5",
+   "published": "Wed, 02 Dec 2026 01:00:02 GMT",
+   "score_parts": {
+    "recency": 0.677,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.553
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "今後はパーティーに官僚呼ばずと文科相 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoYTRtcWczYzIwWVVHSHhUc19Ec0dNMXM2eUJzOXpabW1MV1hyZHNvQ3NSTVVXcU00aUE4VHFSWll1MFg5YUo2OER1eHlBTGQwQkpUTTQwU3VNZ0JiMkE?oc=5",
+   "published": "Wed, 02 Dec 2026 06:56:36 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.54
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "沖縄美ら海水族館の経済効果1200億円余 オキちゃん貢献も - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fQTFvZVowVzNyZXBhWWRMVnJLZEM3NjhJRHRZSDZ0Wkw0Wl9KMkVBRkE4WFd4WU9kNXlkdThXSWFVRDJ1cXZUVWZCV1Q1Q3NGWFVSWEc5N1NrQk4wdVdJ?oc=5",
+   "published": "Tue, 01 Dec 2026 21:35:00 GMT",
+   "score_parts": {
+    "recency": 0.606,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.532
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "画像4 / 28＞沖縄・読谷村の「ゆんラボ・未来館」で見つけた。旅の途中で味わいたい、本とコーヒーが溶け合う静かで贅沢なひととき - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TeUhTOGZGcEllektWa05uMTRGdHFoazZ4ZjNFOElka2hXa09JOXBhMElTdEtNOWNBWlBNZmFSX1hGcXE3UEMtSThvSzhMRHRtMktENUFuNUxVT2p5SmZ3M01xbWdQZXphOG5EQ0NR?oc=5",
+   "published": "Wed, 02 Dec 2026 05:00:38 GMT",
+   "score_parts": {
+    "recency": 0.761,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.528
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "NAHAマラソン2026：ひと目で分かる交通規制 12月6日（日）8時15分～【詳細マップあり】 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0TjBhNkJpMnpHS0lIb3ZKSFpuMVNfMTdELVNQMXNoTWY5WkxJNmhrRWVNWHJqUmFUQUdyTFFvMFZWLTE1cjYwNHd0VVRZTnpra1NtbmxhVDNJZ1V0N1E?oc=5",
+   "published": "Wed, 02 Dec 2026 04:59:00 GMT",
+   "score_parts": {
+    "recency": 0.76,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.528
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "【最新速報】九州ふっこう応援割まとめ！予約開始日・クーポン配布状況・対象ホテル - トラベラーズナビ",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EN1p0MlF3SmFsQjQ3QWJYVkt5b0E5dEl3azRCdl9DSVh3akF0cmhuMF9oMWEwUldYaGlFdWo5Rl9WUFJXUi03dWxQZTIwYl9kd3gtNmMtV0ZBVUlW?oc=5",
+   "published": "Wed, 02 Dec 2026 15:00:44 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.521
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "AIに沖縄のローカル行事の告知POPを作らせてみた - DEE okinawa",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MUFdFWm4xV2lZbkFvWVY0b05ETjlzWUhXVFhzUzJHek9SSmpOMzlSaFEybmRMSXJzanl4YTV6dUY1a3NDX3dTWE9wSXZEYjZ6U25rQVpDV2FkZEtOOE5iSzZVVQ?oc=5",
+   "published": "Wed, 02 Dec 2026 03:33:48 GMT",
+   "score_parts": {
+    "recency": 0.731,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.519
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "新たなスタイルのハーリー大会 西原町と与那原町で開催（沖縄テレビOTV） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOTFRYlZlZzB5eWoxUndNdHFzRnpIM3NYaHFHOERGakotd3hGNnhLZlFxTlN3dkUwVzF2T2wtNnJQQUZseDlhOGoyOHRDX0JKM1VuRUlYLTVWa2ktdDRpNUwyZjF6Uks1QlE1bWxIcENZTVRpblNRU29IM1dJdEE?oc=5",
+   "published": "Wed, 02 Dec 2026 03:01:01 GMT",
+   "score_parts": {
+    "recency": 0.719,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.516
+  }
+ ]
+}
