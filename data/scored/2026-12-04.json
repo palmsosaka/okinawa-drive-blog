@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-04",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 126,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "MRO新格納庫整備へ 那覇空港に計画 県調査 航空関連産業 集積目指す - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zd1dRaGNkbWFDczJ5Vm5GTU1UQ3RrYWFzUnQyVlNjbW1jSDZIenJxeGVwZnlKYW5QbktsZnlpWXhqR3hHSHZxd2FDbkZWUTh2YWxwaXd5dmhkTDA0T1E?oc=5",
+   "published": "Thu, 03 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.963,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.689
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "2027年4月29日公開 映画『沖縄コンフィデンシャル』「ジャングリア沖縄」が物語の舞台に！ロケ地として全面協力 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVHVSdHVFRTJGRUsyNTJVVDF2N3RHdnBmVjFCbU51a2RCOXVCQnZCRWQxZ2d0TUp2bWJldHVTTllXQmtpaEUwMTE2OTJBX25XZEd5OQ?oc=5",
+   "published": "Thu, 03 Dec 2026 13:21:30 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.654
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【沖縄・瀬長島ホテル】「ウェルカムベビーのお宿」に認定。温泉露天風呂がついた客室で赤ちゃん連れの沖縄旅行を応援 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91TW5INTQ3VUNxazZLMEhLNnN6ckFWcVhoelVQeFFrR0NDa2hMZnNzNUQ0SllOOFB2ZDJVZGRaUmxOUXEyY3F5ZkJ3aGtYZnlaMjFqWUJPRjhWSTN2ZlZFMkdELW1tN2VD?oc=5",
+   "published": "Thu, 03 Dec 2026 16:30:22 GMT",
+   "score_parts": {
+    "recency": 0.911,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.623
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "【沖縄美ら海水族館】12月5日(土)より「海洋博美ら海ウィンタースペシャル2026～2027」を開催します。心温まる展示と楽しいプログラムが目白押しです。 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrZlcwVElkSzdJSkV2LVpqSWppOFI4ZXNZcVhuOFRLODc1MXI3ZU1XT2JKRHNLeHROWldCdlRSMGpsS2NGXzJSRHVBeWRwNWdla1JXQzBFZHNZLTdMemZHTC1PV3cwX084MWZ3RWNXZk54dkJV?oc=5",
+   "published": "Thu, 03 Dec 2026 16:10:00 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "【沖縄美ら海水族館】12月5日(土)より「海洋博美ら海ウィンタースペシャル2026～2027」を開催します。心温まる展 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zQXR6VTJsVDRmTHpsckR3aFdZbUNfejBkc2hBeWp3SDc5TGQ5YXhwRnBmaXhsbG1MRGo5WjNWUnktVl9qTkkxenZqQ3hIaVFsa0owbWZhQzhJZUNWRDF0ckhQRUdWS1JNRmhZcXVvdHdUeWVsRHc?oc=5",
+   "published": "Thu, 03 Dec 2026 13:45:42 GMT",
+   "score_parts": {
+    "recency": 0.854,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.606
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港でバスケ3on3 12月13日開催 「臨場感ある観戦楽しんで」 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TWVV6V0N0VmNlbFZxTExreFlEUl9jMG9zdl9CMEhNRWdHbHJMcmVlTEFIeThudFpXN3l1anRlYWdXOW1wX1pFamxZeDZUZ0lUWTlHZXQ0VXdXSnFyNkE?oc=5",
+   "published": "Thu, 03 Dec 2026 04:42:00 GMT",
+   "score_parts": {
+    "recency": 0.665,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "赤楚衛二＆中川大志のバディが重要シーンを撮影！ジャングリア沖縄 / 映画『沖縄コンフィデンシャル』 - Dtimes",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvSkZzeHNlLU5mdW5OcFl5bkVwUXFRMU9QaW9XdE84VjZFWW1KOE9MbjZabGpGTWZtT3AwY1dKbXhMQ1BGTmc?oc=5",
+   "published": "Thu, 03 Dec 2026 04:14:11 GMT",
+   "score_parts": {
+    "recency": 0.655,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "『沖縄コンフィデンシャル』の撮影にジャングリア沖縄が全面協力 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KeWZpSlprTE9DY1A0Y2lCcXFFOUZWeDNtb3RiUG9EejZyX3JwTU9PVlNwOFByZTYzdDlRa0FJTFdkMk1PNkNR?oc=5",
+   "published": "Thu, 03 Dec 2026 04:00:02 GMT",
+   "score_parts": {
+    "recency": 0.65,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "2027年4月29日公開 映画『沖縄コンフィデンシャル』「ジャングリア沖縄」が物語の舞台に！ロケ地として全面協力 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pUjV3MUJfQXpIZm5RYUg5THBwLUhqTi1sc2xIZDZTaDMwcjRwbnY3NG5SX0RPazhoQ2xyUTRiQm1mNWp4T0J6aDNJN2VOaHh5YmgweVZVYmVtaEhMZThnUE1R?oc=5",
+   "published": "Thu, 03 Dec 2026 04:00:00 GMT",
+   "score_parts": {
+    "recency": 0.65,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "学童クラブ現状 識者ら語り合う 6日イオン南風原 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MM19PZFFFNU0tbWtMd3NmMTJHcW9hcDdfdEFkMDdkelBuU0dqN2JlUEhrMFJEN2xHZEU4QzVVNVRzVl9yd1hhQ2lXel8wQjZBNDFBcTBxVEpOcjZUelE?oc=5",
+   "published": "Thu, 03 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.962,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "「海洋博美ら海ウィンタースペシャル2026～2027」を開催 季節を彩る、特別な展示と多彩なイベント - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9URl84SHBYMElrVVZtRV9SeGhaalZCNUs3MDFzMTh4bXVBOGl1UE1zU18tRWhJbjQyWVUyZGRCZmo3VDdEaXBCMHcta1ZJLUxJVEw5WWVn?oc=5",
+   "published": "Thu, 03 Dec 2026 01:33:51 GMT",
+   "score_parts": {
+    "recency": 0.6,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【楽天トラベル ブラックフライデー】ジャングリア沖縄や美ら海水族館へ！やんばるを満喫できる沖縄本島北部の人気リゾート5選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zTWN2TWpVZTB3TU9OWWxtYUdwdGs4RUhqT1IwdjVlZmpJdTUwb282ZVF5Q3FvVlhwVzFaTGxaVEI0LTNIdFcxNklSNmp5cjJSQXl5NW9n0gFbQVVfeXFMTzRvdHp0UndyOEZTdlgwSDRLekxZXzdjRVVPLXo1eVFGVVZka2l1YlVOZWo2RVN5YjZZZXp2UjFnejllZENEN2t1SDhPR2liZm1ENmFMQUVnNWpUTQ?oc=5",
+   "published": "Thu, 03 Dec 2026 07:02:59 GMT",
+   "score_parts": {
+    "recency": 0.714,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.564
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「文化」を経済の好循環にどう組み込むか? 持続可能な沖縄観光の次の一手は (FNNプライムオンライン) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPemJlamlWTUhmWE1SZ2Y1ZUFROHlCaGpHdm0wNjZUeVlKelFoa3FDOExSSGhtY1V6M0RMOFpqNUQ4QWE1WlZuZnNfTmQyNm1WaW43SVRETnFHMnhvMmlyNjh0UlBrY2ZBQmxwODhhSldfQVRoMXpsUENsZUpHYm0taFBwcVJxODdjdU1oMWFR?oc=5",
+   "published": "Thu, 03 Dec 2026 14:04:38 GMT",
+   "score_parts": {
+    "recency": 0.86,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.558
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "「人とペットが共に暮らすまちの体験型防災イベントin麻布大学」を開催～災害時のペット防災に関する知識や地域の支え合いの重要性を学ぶ～ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaX0Y3QWxHaDA5T3YwQ1o5N0J3cmJCNEtDb1VaMGlZVHpmZnh3bDFWWGVoMTIyTjhwd3JTRHZncU5obmxEVHJLOXZtS1ZwRVlCZ0JiMEI1VUUwZGRfcnc?oc=5",
+   "published": "Thu, 03 Dec 2026 05:20:13 GMT",
+   "score_parts": {
+    "recency": 0.678,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.553
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像13 / 19＞沖縄でリゾートワーク&離島観光もできる「Re:sort@OKINAWA」を紹介！【後編】 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rQ0poT1NPLURLYjZENWZpNkc4R2s3M0c2a0kybVM3dm5xeGI2V01NYWhtM0JwTzNuUHFBdU9GVkVueUdkZ0JLcTJFa0owSHNNM2tQdm1KbDlKcXZyZ1FKS0RTckZnaFpNcjFRWmVYVGhNQkQxVkI5OXpNQXJFeFk?oc=5",
+   "published": "Thu, 03 Dec 2026 12:03:39 GMT",
+   "score_parts": {
+    "recency": 0.818,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.545
+  }
+ ]
+}
