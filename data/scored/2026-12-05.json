@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-05",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 184,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "香港政府、日本歌手出演に圧力 音楽イベントで「会場貸さず」 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81VHU3b2dQSEh0YnB3bGhONGI4U3lFNF9XdGpPNG5PNGdpeWFpdXBreVQ0SzJLOHlQQmstVE9QLXN4Q3J2NU01emk4QklWak5RWi1iQmNVV3VpVlFOc3c?oc=5",
+   "published": "Sat, 05 Dec 2026 00:10:12 GMT",
+   "score_parts": {
+    "recency": 0.947,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.634
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "きょう新報ビルでイベント 「ありんくりん」漫才で幕開け 限定フードも OTVの「OKITIVE MARKET」 沖縄・那覇 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSGpON1RsSF9YNk9Qb3psQy1ibzl2OGJNNGhwWFd1ekZ2SG50NzEzRWZLbWRhYy1tNVZHTl9CakFScHVWQXZlNGUxMA?oc=5",
+   "published": "Sat, 05 Dec 2026 00:01:58 GMT",
+   "score_parts": {
+    "recency": 0.944,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "「沖縄美ら海水族館」を抑えて1位に輝いたのは？ 全国100館以上を巡る「水族館写真家」が厳選「おすすめ水族館ベスト3」 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBER0NIa0RfTFNYUXJjX0cwaWFwYmFINVhndTljY29oR2JFYnhJdTllNTgtcU45bEcwTVJNQjRjU2tuTURia3J6WDBDemh3V1NmQnN5Y0lqaThzQXBaMlhDTnhBRUpqS1B1SXIydUZ0V0lNX2dITWVIV1lVQVNiUnM?oc=5",
+   "published": "Fri, 04 Dec 2026 21:50:01 GMT",
+   "score_parts": {
+    "recency": 0.898,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.619
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像8 / 25＞「ジャングリア沖縄」開業1周年。待ち時間は5分の1、体験数は約2倍に改善…満足度9割のテーマパークが次なる成長へ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kUWstZHRCX1FXTjBKZmJmMlFvVDA4cjlqMDFkaDB0ZWYxY0tLcVpLM1gzVm1EdW9GV2phQm1KaVhrN2JTOVpuT09ldHJTMEtpOUVCTFRRbEp4MVZqWV9WVGdxSlg0MTluUG80V3hn?oc=5",
+   "published": "Fri, 04 Dec 2026 13:06:32 GMT",
+   "score_parts": {
+    "recency": 0.717,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "「沖縄美ら海水族館」を抑えて1位に輝いたのは？ 全国100館以上を巡る「水族館写真家」が厳選「おすすめ水族館ベスト3」 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMMUc0X2xrYTVNZTZDYjdCWlo0cG03MVp5Zy0xSWZjbXNncmFZU1BhMzJRNlUwWUF2ajdjNE9kdmc5WkZZZnNYSDcwMDJVYm1ENXIzZGdna2otOGxmWXc?oc=5",
+   "published": "Fri, 04 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.881,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "きょう新報ビルでイベント 「ありんくりん」漫才で幕開け 限定フードも OTVの「OKITIVE MARKET」 沖縄・那覇 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tMzFNeUQ1c09PUEFRdTFJQXNuVlRYM0w5aFU0d1dfaDRtZjJpRnlxeUtTQjUzdzFEbG1oSkR5ME9LTGJ6V3FTUFV2ZUFDRV9PZ2x4a1VOZUFJZlhxSERYcQ?oc=5",
+   "published": "Fri, 04 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.86,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄県、10月の入域観光客 前年比4.3％減少 - 観光経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwVUlwZ0ZObEJzUzJnaGVpNGdwR1pCcUV5REl1X3RWeGpHdk9rSElkMU1xWDQtWm52dG9mcnBFNTJpZ2lEY0lubGp4bk1CaTd6UDJQaQ?oc=5",
+   "published": "Sat, 05 Dec 2026 02:31:03 GMT",
+   "score_parts": {
+    "recency": 0.996,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【楽天トラベル ブラックフライデー】ジャングリア沖縄や美ら海水族館へ！やんばるを満喫できる沖縄本島北部の人気リゾート5選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zTWN2TWpVZTB3TU9OWWxtYUdwdGs4RUhqT1IwdjVlZmpJdTUwb282ZVF5Q3FvVlhwVzFaTGxaVEI0LTNIdFcxNklSNmp5cjJSQXl5NW9n0gFbQVVfeXFMTzRvdHp0UndyOEZTdlgwSDRLekxZXzdjRVVPLXo1eVFGVVZka2l1YlVOZWo2RVN5YjZZZXp2UjFnejllZENEN2t1SDhPR2liZm1ENmFMQUVnNWpUTQ?oc=5",
+   "published": "Fri, 04 Dec 2026 15:15:07 GMT",
+   "score_parts": {
+    "recency": 0.761,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.578
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "バスケの感動、未来へつなぐ 13日に第４回那覇エアポートカップ - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81bDJFOGVick51V2VLR2gzamw4aW1ncnRfcGcxdnFGekpKa04zcGplamNOanZERFJuV2oxNHBDNzdMMk9SdHdfYmtMTFFSZ0VEazJtMW9CVDc?oc=5",
+   "published": "Fri, 04 Dec 2026 20:00:56 GMT",
+   "score_parts": {
+    "recency": 0.86,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.558
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ダンスや楽器演奏で交流 12日 養秀同窓会がフェス - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VSzZwejlwVG1nNHVvd0dxbHVzdTlCcUp4N01MMXR5Z1ItLTlONGNVZmdoRVJPNExyQ01ncjEyXzMwWi1hbER3QzIzVXgtRC1FdVBUc0NpdHFYb3U5LUE?oc=5",
+   "published": "Fri, 04 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.839,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.552
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "中国観光客数 県内73％減少 前年比 首相発言巡り - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDRzNuZC1WejR2bTN2NHZQdnZSZnBpZ1pmZERLUEV5c1FqTWxIVDZNNHlvT2NieFM2WlZ4dEFSNkVyLW5Kc2VUOWltMGNGcTZzY2FJNkY0amVtbGlBdVE?oc=5",
+   "published": "Fri, 04 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.838,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.551
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【ヒルトン沖縄北谷リゾートおよびダブルツリーbyヒルトン沖縄北谷リゾート】佐藤広幸 新統括総支配人 就任のお知らせ - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GbEJPR0pMcTBwdjJPck8wNmg1MnJlVDRabXJORWNGMlZfMHVkSVNXUDJId2lQTmxlTlVWWGVqbXB6cnoyNk1nLVR3Z1pWek5nLWd1ZHBmVmxPVkU?oc=5",
+   "published": "Fri, 04 Dec 2026 13:59:58 GMT",
+   "score_parts": {
+    "recency": 0.735,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.521
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "BLISSTIA 沖縄恩納村、クリスマスディナーと元日イベントを開催 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FR1RUZ19ZT2xUQWtmenFuRG1MS1ZHZnQzb2g2aXR5U2tURXpYWDktSjdQbFV5bk5tWm9SOXNKdjdWZEhzcjlB?oc=5",
+   "published": "Fri, 04 Dec 2026 06:00:02 GMT",
+   "score_parts": {
+    "recency": 0.568,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.521
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像2 / 3＞日本と中国の観光について考える大規模イベント「日中観光交流会議」が沖縄で開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54NXhoSWtpZGdJR3pmLUhheERCUjJKeG93OFJ5bkdHRjNjcVRldW5LLTFqWE5COHRjX214RGRsSHRFUnpZbEMzYlFCVnVxRWs5azA4VTBmTm1kN2c2LVh3enRSaXVNVTlx?oc=5",
+   "published": "Fri, 04 Dec 2026 05:57:44 GMT",
+   "score_parts": {
+    "recency": 0.568,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.52
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像21 / 25＞「ジャングリア沖縄」開業1周年。待ち時間は5分の1、体験数は約2倍に改善…満足度9割のテーマパークが次なる成長へ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nT3hrZXNVUW5TZVVxbEVINnYtTGpsQW9HWk1EYjJzSkNHVGV4dE5HYnZsQ1EtZG5KbWhXNG4xbWRTeU1LaGk5NzdkOEhiTHVHaEszVEdfMzhMeDR4S09fRWxqREVvMlVfd0NaV1V3?oc=5",
+   "published": "Thu, 03 Dec 2026 21:44:10 GMT",
+   "score_parts": {
+    "recency": 0.396,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.519
+  }
+ ]
+}
