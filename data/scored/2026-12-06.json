@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-06",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 177,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "2027年4月29日公開 映画『沖縄コンフィデンシャル』「ジャングリア沖縄」が物語の舞台に！ロケ地として全面協力 - AERA DIGITAL",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhTTVpRmNCUFEwc2V5Zkwxb3FqalFoX1lmeHhPQW1rQzZsZmt3MnJPU0Z3UGxWU0xTSTd3bU9rZ2t4MlBHWVl0bFhkT19Od2p0UFhuejRn?oc=5",
+   "published": "Sat, 05 Dec 2026 18:32:46 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.654
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【星野リゾート】海辺を彩るイルミネーション、紅型ランタンの灯り、三線の生演奏 —— 沖縄3施設で冬のナイトイベントを開催 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1TEViZzdodkF3OXJFYnB2dGhENlMzT3didkFPbDY0SGpLSmw3ZW1FRzlKSUk0aUc1U0J3UVBfUHBia1pPSERxSmtkeExqUEtWUDF4ZWFEenRBRDV0bmVLN19GcEtFVk9aWTNWX3hn?oc=5",
+   "published": "Sun, 06 Dec 2026 01:40:14 GMT",
+   "score_parts": {
+    "recency": 0.994,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.648
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "画像26 / 35＞【ジャングリア沖縄の暑さ＆混雑対策】子連れファミリーが1日体験！アトラクションだけじゃない魅力を検証 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wOTEza1AtVEV4N21fYnhHT01QUDJ0aVJoTVdCV24tRXdvNXBhOTFTTk9DcDNrT1ItbC1QakoyanUtbkdnTUEzQ3ZTbjE5c3FjZHhfSnZleHFUb1pVNFNMcTVza3RfRXJLQzVZSkhn?oc=5",
+   "published": "Sat, 05 Dec 2026 16:11:09 GMT",
+   "score_parts": {
+    "recency": 0.796,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "多彩イベントでにぎわう 瑞穂ＭＳＣ校が文化祭 - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11LTNOeHFmOFRtZFNZbkV2Si1kZ2pXeXVtd0NkTHNEdmoyWnZhemEtVTdfMFl5dXJEVmlGczh5b2cwWkFLcTZmNDFEVDdSTWdTYXItbkxoYzg?oc=5",
+   "published": "Sat, 05 Dec 2026 20:00:41 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄で11月28日にゴリオン祭り開催へ ゴリエ登場やビール無料配布も - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwSEJfaGktbUc0SWhxcGotZXRzOHI0OGJjalZZREdDRGNHalpDTjBBLWV5eGM3bmh2b01fa1hPWXVTN3lNQkE?oc=5",
+   "published": "Sat, 05 Dec 2026 11:57:04 GMT",
+   "score_parts": {
+    "recency": 0.708,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.612
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "気仙沼市×沖縄美ら海水族館 共催イベント「ホヤぼーや 全国ステージキャラバンin 沖縄美ら海水族館」を12月5日(土)6日(日)に開催 - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VQldRbFVVQkRNUWNXUXQtZUNtTVp5TzJZRWxuSUJEQjJNSnVDUTlVeTJJbU12TUVZMUhISlZjRWJNTTF2d0xJYzBmRDhOV1o0OXJMMzJDU3B5UQ?oc=5",
+   "published": "Sun, 06 Dec 2026 00:15:13 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "“神様”円谷監督の故郷は「特撮のまち」 福島・須賀川市、ファンや若者へ魅力伝える - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iREZ6QWZNXzQwa3J4Y1F4N0d6UnNaNFdZajY5QjRSelRDVG4yU2hMaFkyQjhKWUxmaUFFQ0lrYnNuem9EakVienBxRGFCVkVPay0yWWctdkpSY1BHNWc?oc=5",
+   "published": "Sun, 06 Dec 2026 00:00:26 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像1 / 7＞まさに“今の沖縄”が出現！ 日本最大級の沖縄展が今年も目玉満載 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XV21famJNaGVVRURnSkdOWWRsS0hGUGp4M2EyeXItOUJaYjgyOWt1cDNsZFFVczBJNzk4VG5UTjdTcmxZOE1YYjBnZkhqU0pMdnpDdDZ0cDZrNk5XS1FYSmRmZFRUNGVq?oc=5",
+   "published": "Sat, 05 Dec 2026 23:42:03 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "劇場版『メダリスト』沖縄アニメーションフェスティバル 2027描き下ろしコラボビジュアル解禁 - 映画情報どっとこむ",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16ekhDYml1RnRYOVM2VHdWYnJpZWlNU3JPVmNpd28wRmRsZmFZR2xxUzhpX3ZKaWdaRS1hSnRWOUFpY2lqY2trajhGWks?oc=5",
+   "published": "Sat, 05 Dec 2026 23:10:49 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "お台場で嘉手納町PR 観光協会 稲妻フェス初参加 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZ2dMMXpram5TMWYwRkQwN0FHeUtEa0p5bzBGSEJaRWNzQWIxT0pXakJvbmswTXNLdlVoa0hRWi1SbkRZQmpPczdzTUZybFJDSmRMS2prd2tNUWVGSUE?oc=5",
+   "published": "Sat, 05 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.855,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.556
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "［アジア便り］沖縄と交流600年 学ぼう 福建 友寄言 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwX2NMZkhPQjNXMVZoX25jYm5CeFVWWEpkOENPbFJKbHdjVWNwRXVsSWVwQWU0ZWY0ZmN2TmNSN1I4NGJOTXpzOFV2NTR1WGVXaUx5MDZmOE9MSWR1TWc?oc=5",
+   "published": "Sat, 05 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.854,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.556
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "［学びバンク］沖縄空手の魅力 世界中から愛好家来沖 竹本克己 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xczJ0Mi15VHA0YnRjaGdsVG1oSkdFTm1CN01lZkxSMjA5dnFJU1JoREZrOGpPMUNRSzNLbmZBeW41eTJjbmlKYVpOOWRldkM0Nnh5YXBrX1ZzTWNmUEE?oc=5",
+   "published": "Sat, 05 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.854,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.556
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "密輸取り締まりを強化 沖縄税関 年末で特別警戒 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PaC1nLTdVSVJGRV9iUk5ublBGeldoQjhLV2VsWXZDYzR1bTFReVBiTHl1QVJOOW5xTno4UVJUcmozZ0drTlNWSFR3YnlIREZBUThHNDJjdS1ENF9FSVE?oc=5",
+   "published": "Sat, 05 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.854,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.556
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "画像18 / 20＞沖縄美ら海水族館が4年連続1位に！行ってよかった動物園＆水族館トップ20を発表 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcHBHcTBrTzAwUVdLc1ZDQXVJV1NybEFUejIycVZ5T01mRXI0cVF5aXdpS0dUelJEVEpJNGlKWlpBVHRPR2hRRDBBWEd1eWNKMEsydDF0VlpyOGlhalZ6azRSWkh3TTBB?oc=5",
+   "published": "Sat, 05 Dec 2026 09:58:38 GMT",
+   "score_parts": {
+    "recency": 0.667,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.55
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「Suica経済圏」に殴り込み？ 沖縄発「独自カード」が29年全国へ！ 観光マネーを地域交通に還元する新戦略とは - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWxKc0xTQUtlSlRuWnVpZzNraTRGWTlubFdHWTlmSFg0cFR3bGR6d0hpSVoxMEZiVUZUTFlMdks3VHdGZ3d5ZjV2QWFNSEk5WDNBUE1QMnZVX0F3SUtheWEzaVJEbjJhZDRwM2ZhQkdEQVFqYXg4djd3YWJBSjJJVGpHbHVpeW04RlhqTdIBiAFBVV95cUxQbXdmdmlrWmYzVWRuMUl2UUVsWXZkQ0Rtd0xJdDAxTWM4dkxGNkhDWEx2eDE4VWpXMVZWMF9rbF9WYmQ0Rmd3YUtPMkQwVC1sNE5ETFRhcWFrakFtWUhNVDRrc3hhS0pUVGtETHRwTV8tRU0tOUNnSS1sZl90Q09GblJ4U0pXSVlP?oc=5",
+   "published": "Sat, 05 Dec 2026 16:31:50 GMT",
+   "score_parts": {
+    "recency": 0.803,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.541
+  }
+ ]
+}
