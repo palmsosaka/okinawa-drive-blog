@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-07",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 189,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "RAC機 着陸後に油漏れ 那覇空港 誘導路一時閉鎖 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44alBsZ0YzQktOaUp3VDlRbzltVW94RGFXWFJZQ3lfU1JnSWh6aUlzeTludGNCRHFUSXA5WXhQZG82dFJDdzJZcm1RckRXelY2aERTdXlnVERaS0NINkE?oc=5",
+   "published": "Sun, 06 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.85,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.655
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "渡久地港の海上 光3万個点灯へ 本部 11日にイベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSZWRPOGxTVVYwTzBWQk1IdWdKNXZQWDVBanhWdmJBdHE5N0ZGMDdLU1BWdlJzaXFjdEhaOHNYY0pkMWhSd3BSRkQ1X2ZINmk4dkhTX015SVNpMVFmeVE?oc=5",
+   "published": "Sun, 06 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.85,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄県竹富町公式「島めぐりNFTスタンプラリー」12月14日スタート。年間約83万人の来訪者を、旅のあとも島とつながる - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wdDkzMUk2T3ExTUJ5SUtiaUhVYkhTbHcwNnVjcF9OMHU5bjgyWUZDdUltWVdQbXVtNmhNcnpoaXFGLVJZazJpeERVSnhjNUE5TS1uWUFmMXFQQVdjZ0lGdkRpa0N5TmtHN3RWY1FUMHFJbzlFelEtQm8zaw?oc=5",
+   "published": "Mon, 07 Dec 2026 01:45:20 GMT",
+   "score_parts": {
+    "recency": 0.992,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ADFW、運用資産総額71兆米ドル超の機関を率いる世界の金融リーダーを迎え、過去最大規模のプログラムを発表 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yVDFVQkI5M0thdmx2bkR6ODVCTFVjeWJhWG9ndXUyRXgtcnFEX25pMmxJWlhKa2RYYmRGQzVhRW9nVERtZ0NGUy1raU5QT29PZWVVYXA1SURUUjlzX0E?oc=5",
+   "published": "Mon, 07 Dec 2026 01:13:00 GMT",
+   "score_parts": {
+    "recency": 0.98,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄の宿泊税は2027年2月から定率2%・上限2,000円｜6市町村の併課、2月単価で見る1室160〜400円と徴収実務 - HotelBank",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3dJTTZmS3hRSm9EdV9jRnpITXRoMURRY3VTdER6WnZXbXJieTN4N0tIZ3FGdEtteWdBekJ2emxIQkE4cFpNUWZFN3dyaTRYTUVnTVhOQl9LdVVOTnRyZFpRU2dOdTVwVno5SWpnVTF2aVc5V3BpekZ0SWs1dEx5dE1qVTVSODRUWlRJc0MtVjA0OEl2czViZWpKQW9OdjFTSFc2QXZETUxBZGZIc2d3eGxzQnFpSU0?oc=5",
+   "published": "Mon, 07 Dec 2026 01:01:53 GMT",
+   "score_parts": {
+    "recency": 0.977,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.593
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "JFL最新順位、沖縄が3連勝で首位交代　新宿は6戦勝ちなしの大苦戦…最下位は10試合ぶり白星 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUVV4OHE5dWljQTNHOTBjQVltcFVsVEJ6MGUyT2ZRdEVwM2VBRTR3T09ZSTJPNFJ3eHRYMk9JTzRGT3NxRXY5QUxPWkRtdXVDanNlejlrc3hGc2FJcDZJU0VBdzdFdHBnbzRqQk9nWUhqMXdxaW1KS2llU0ozeGp3NDBEd2tkUlZKS1ZhUmRHejNpSUFVaGsya1AyVDloZHN6SkRhZXRMYl9wMjZpeDg2SF9wdWhVb3IyYzBoYTZoLXNGekZLVEVheFp4R2hxazl6dWhwZmpZRUVmcFJ1MnfSAY4BQVVfeXFMUDBDNjZvYkxmbGd5SmFsVjVBRTc5SldRMDIxekg1SmdobmFfbE94Q2MwQjctUUlIQWhiVkdlNlBKcjFvOUZaUGxJc05CM3V2dFJXcXlJOUY4VkpCVE1oV3VxZWxBWWxGalYzWXFFUDVPc2d3eTYzZEhDakNObVJQMkJfMlNpMWVnMTZxRVFCZw?oc=5",
+   "published": "Mon, 07 Dec 2026 00:50:00 GMT",
+   "score_parts": {
+    "recency": 0.972,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖縄から世界のランウェイへ 県内の小中高生4人、ロンドンのファッションショーに出場決定 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qQmExdkNGT09pWURFU283VjBOOTJxU3pLRURsdzRtdjBmandvWHJsN1VDQWlUZVJ6aXdrTkJDeHRhRGRZbF9Eb1k0NmlMdUJQN1ZsR205UkJJRDc5Mnc?oc=5",
+   "published": "Mon, 07 Dec 2026 00:53:00 GMT",
+   "score_parts": {
+    "recency": 0.973,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "沖縄のジャングリア支援に名乗り 「複数の企業が」と商工中金社長 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42VnlCb3NUM3B2LWx5SW1ERVBhbk9ZbWtxRVY2THJNNThmX0FyT3lIX2FxNDBwNHFxdHpibW5lUjNrVTdVam5Jcjd6TG14dGZNalhLanAwbTc5NGVDMXRfcjFxTHFTdjk4clRUelZkRU84MXNybjZkT3hKeU11N1E?oc=5",
+   "published": "Sun, 06 Dec 2026 08:44:28 GMT",
+   "score_parts": {
+    "recency": 0.637,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像15 / 20＞沖縄最大の“エイサー”祭りに、史上最多33万人が来場！ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qRXplNnBGUVZtcnpySy02ekwyQ05zUVAwX3gxdXJ0MWMtYmc1ZUcwWVNPcFNlLXAycU1qeHB2Wm9DRWJieFZZQm4xNEtROTVCdV9CYVg1Y1NnU3B5NURiUHNzUVVoSzgy?oc=5",
+   "published": "Mon, 07 Dec 2026 00:04:17 GMT",
+   "score_parts": {
+    "recency": 0.957,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像13 / 19＞沖縄でリゾートワーク&離島観光もできる「Re:sort@OKINAWA」を紹介！【後編】 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rQ0poT1NPLURLYjZENWZpNkc4R2s3M0c2a0kybVM3dm5xeGI2V01NYWhtM0JwTzNuUHFBdU9GVkVueUdkZ0JLcTJFa0owSHNNM2tQdm1KbDlKcXZyZ1FKS0RTckZnaFpNcjFRWmVYVGhNQkQxVkI5OXpNQXJFeFk?oc=5",
+   "published": "Sun, 06 Dec 2026 23:38:43 GMT",
+   "score_parts": {
+    "recency": 0.948,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.584
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "戦争と公害、終わらない被害 グエン・ドクさんと坂本しのぶさんが琉球大学で講演 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9veWEwRHRzYzd1V2NUMm0ta3ZtclFrOW1VYkFJN2FCQVlPdF83MW44VV9uTWRlY0dzQ0VQYjZDZmRxVHRFa25KVnQ2aFdKR3htX0dCVW4tSmZpNHUzdFE?oc=5",
+   "published": "Sun, 06 Dec 2026 23:13:00 GMT",
+   "score_parts": {
+    "recency": 0.939,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.582
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "酒気帯び運転疑い米兵逮捕＝行動制限の発表直後―沖縄県警 - Nippon.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYVUVTa1dZMmZnT2FVSHZHeEZheW1DT0cwSEhDV2l2OUJqM25jQm9uYWJsRHp3eGpGZmczLTByelVvRDMtMFVLXzUzM0s0b0lvcVhkVg?oc=5",
+   "published": "Sun, 06 Dec 2026 05:33:38 GMT",
+   "score_parts": {
+    "recency": 0.571,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港の誘導路の一部、一時閉鎖 RAC機でオイル漏れ 到着2便に遅れ 沖縄 (琉球新報) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHAtN01xeTEwOWFraEh1T1FQSDRXZEVFY1NmNmJuWTRzWENucWJhdFJHUjlEZDZPaHRsS2NZVS1UaGlmSENoYzRCZ3ZoWUVRMUwtWVFFWlJMMkI0blEteC1wb0hJM1pxRGxPbDU4Ty1yRHJvV3BIbDlqLW81WVBma0NMMi1ENGxWVlVDVGh3?oc=5",
+   "published": "Sun, 06 Dec 2026 05:21:21 GMT",
+   "score_parts": {
+    "recency": 0.567,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港の誘導路の一部、一時閉鎖 RAC機でオイル漏れ 到着2便に遅れ 沖縄 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1takx1UWNYUjU0X2V0V19PMkpjdmlHTzB3WVhkWTVPWnl1UVM3My1TTl9aenBHNjJzTDEyWjRKWjd5QTJKSmxSRHJmNXUwYVJmUzhJUXpjb2d3UmM?oc=5",
+   "published": "Sun, 06 Dec 2026 05:02:32 GMT",
+   "score_parts": {
+    "recency": 0.56,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.568
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港の誘導路の一部、一時閉鎖 RAC機でオイル漏れ 到着2便に遅れ 沖縄 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyOWlFNmJqMGF0TnVqRTFjNDhXTHVuYTkyLXFkcTZMZk5UN01oZV9zbHNtcTFvVkMyMWR6dDc1VWNJaE1JUDhNam90QQ?oc=5",
+   "published": "Sun, 06 Dec 2026 05:02:32 GMT",
+   "score_parts": {
+    "recency": 0.56,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.568
+  }
+ ]
+}
