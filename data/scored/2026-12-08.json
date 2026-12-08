@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-08",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 195,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄で国際ランバイク大会 7か国の子どもたちが疾走（RBC琉球放送） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtQ0NadVhVN0psbElNUWw4RWNONDhBTnVVR0gzR1ZzSDdPUzA4czU4ZEp2SVdMM0sxYm1haDNXVlFXcm82V0Uybkp6akxUaXczc1E5blZlMlIwRm93UVBPTWFjTnhORjB1N3VhNXd6RjhYck9IU2VFOXE2dnRja2M?oc=5",
+   "published": "Tue, 08 Dec 2026 01:35:24 GMT",
+   "score_parts": {
+    "recency": 0.889,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄で国際ランバイク大会 7か国の子どもたちが疾走 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrYVYwMlZiMExCbHlNX2NIRVRwN3VSekU2UktiSHA5ejlaOWpHdzRFT1VBMWtPcExHc2V6amlsOXI2YkZCQ1JwaUJFUDYwLS05UllJZ29fdw?oc=5",
+   "published": "Tue, 08 Dec 2026 01:28:00 GMT",
+   "score_parts": {
+    "recency": 0.886,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.666
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ジャングリア沖縄で国際ランバイク大会 7か国の子どもたちが疾走 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWnRqMmdyMW5BMzd2UUJtekpkZjYteVZxLW1VUnQ0RVhFVGNQekkzX20tNklwbXpVR2FhM3pOSGViXzBUTXFjc3dfdDFpN2U1NURUWEpIeFVLSXhWSVptRHNLOWx6VVE?oc=5",
+   "published": "Tue, 08 Dec 2026 01:28:00 GMT",
+   "score_parts": {
+    "recency": 0.886,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.666
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖縄で親子向け体験イベント「日本ぐるっと体験フェスタ」を開催へ - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3bDg0Yjkxa0daUUNyRGhBa3hfY0dPc2VnYndDSHhhS0tobUxLZ01Jd2JWTjRxLUg3NTl6WUxXNUFLXzhjSUhB?oc=5",
+   "published": "Tue, 08 Dec 2026 04:30:30 GMT",
+   "score_parts": {
+    "recency": 0.949,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "【オグロトラギスの尾はいつ黒くなる？】 - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hLVBiZXdWdkQtb2FHMzB6eWQtVEE5UnRXSHYySlV0SFpPc2RhRFY4dldfb2l4ZUdkQmxlS3hyV18yY09UZUVod0lsUDkwdEp2MlEw?oc=5",
+   "published": "Tue, 08 Dec 2026 03:33:12 GMT",
+   "score_parts": {
+    "recency": 0.93,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "追手門学院大学の学生団体「追大白い羽根プロジェクト」が12月15日に生理痛擬似体験イベントを開催 ― 性別・年齢を問わず参加可能、互いの身体や健康への理解を深める - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4waHRWX1FoRW82TmhoZHN4VW1FYkYxNlFmb3dnV0gxTXlIdFZPdmF5TlppelRYZ1E2WjZKaEZNZ0h0V0NoRzlSaHhqMG5ZUlpkY2ZHYTMzbXRZZDh3alE?oc=5",
+   "published": "Tue, 08 Dec 2026 02:20:12 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "学生等と魚沼地域の企業交流会イベント「UONUMA LOCAL SESSION」を開催します！（12月27日(日)開催） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OaG9OVlJNejNvTjJWX0JfU2NjTUZnbGFQcUVYM1pMMXppbWJ1SFVLeW1EYVNfbGw2WXh6NUhyTXhBQ29HN2I2R3JYTGt2WDN3Qkk1bVRBdk45b1k2QWc?oc=5",
+   "published": "Tue, 08 Dec 2026 02:00:00 GMT",
+   "score_parts": {
+    "recency": 0.897,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.619
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【沖縄・入場無料】那覇の夜景を望む最上階バーで年越しジャズライブ ホテルアクアチッタナハ、12月31日に「カウントダウンJAZZ LIVE」を開催 - Newscast.jp",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41cDNWR3IyNDdmVXJCMmZEZHZzVHkwMUU3Q09vRjU4SjBaQXFlX0xtZTVLRGFDcVdVMlppQTNVck9YVzF6MThqbGEwV2JDeWc?oc=5",
+   "published": "Tue, 08 Dec 2026 01:00:00 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【Made in 沖縄】年末年始のおうち時間をアップデート。沖縄発のオーディオブランド「知名オーディオ」視聴体験イベントを藤巻百貨店 銀座店にて開催決定！ - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lVUx3UjdMdlo2bXVzaFgwbE5qeDlDd2psT2s5aUdpZEtvbkJfLVdTVXAyQ24zbnFtbG9JZHZsVE1PeTdtbUcyaTNEdURjZkxiZEdYNnB1WU4zUGVlQk5McUxuNEQ0SFdvOHc?oc=5",
+   "published": "Tue, 08 Dec 2026 00:00:01 GMT",
+   "score_parts": {
+    "recency": 0.856,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.607
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "本州初上陸！沖縄発「厚焼きポーク玉子おにぎり」専門店が大阪にOPEN 980円セットも - いこーよニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PbElpb09xa2Nxb0RtdEFiR1ROdlhkWUZLRC1iZkVGbmR2cm5vZmthbHpPLVR3Y2xpVExZZlRDYjNoRjJKQ3YxMTJUY2tRcFVxdGc?oc=5",
+   "published": "Tue, 08 Dec 2026 06:24:08 GMT",
+   "score_parts": {
+    "recency": 0.989,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "宮崎知事選、１０日告示 現元、事実上一騎打ちへ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2SC1rNk1JWUVFQk9zejZrN2pEQ3ptZjdHdE5Ga2k4UWNMYTVkOWxCTnVGTGVHUGJlZWtzOVVnTjZuSEFubHZwZWMydDI3UUg4cTQtVkhORXBtX09NOEE?oc=5",
+   "published": "Tue, 08 Dec 2026 06:10:59 GMT",
+   "score_parts": {
+    "recency": 0.984,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "和牛の魅力、スイスで発信 大使館がＰＲイベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9femFQR0JoSXJ0MmtYcDVGWkMzdk1mbVZleXBPRjlybEhBRjQzQnZfcEZwb1FpcjhiV1ZTak15WTRadXZDeFVXc0I3M3FxMDFFWDZCNlE3UnUxWERDN1E?oc=5",
+   "published": "Mon, 07 Dec 2026 21:46:33 GMT",
+   "score_parts": {
+    "recency": 0.809,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.593
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "辺野古の日常描いた映画「へのこのこ」見て語り合う 29歳以下対象、12/26に沖縄市で - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xOWRBeFVIZ05oOV83QmRTUGtteVAwX3JsMldNbVFSZDRlWGIyYTIyb3ZyVXRWaDhGMC1TUlRsbEZLMnpPVkgxN0ZzSzZkUXRvVmhGNFVGRnpzbnBxQ0E?oc=5",
+   "published": "Tue, 08 Dec 2026 04:41:00 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【リゾナーレ小浜島】サトウキビのやさしい香りに包まれて心ほどける「黒糖チルタイム」開催 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15ajdLcmdURTh0QjNDNDlRLVhMRUloanF4Sy1iYWh1Q05lTWZqZkxZZ1dFNU1oa3AtX1pNNk1LS2V1Y1d0UkdqM1ZURnBob2ljVFpvLWpVUXJqdXdUb0E?oc=5",
+   "published": "Tue, 08 Dec 2026 04:13:03 GMT",
+   "score_parts": {
+    "recency": 0.943,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "京都市バスに「二重価格」導入へ 観光客ら３６０円、市民２００円 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fbWhTVk5qMmtvaUpNMUhONzI3cFJTRkZKWkx2WVpfUFJRQktZa2pDV3NSaVZkcXFtUFRpUmdXQW1TTkptZmdQVGdIU3RkRzRuZzB2eFE4Tjl2UjA0blE?oc=5",
+   "published": "Tue, 08 Dec 2026 03:37:32 GMT",
+   "score_parts": {
+    "recency": 0.931,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  }
+ ]
+}
