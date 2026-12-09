@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-09",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 206,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "2027年春、花粉の季節は沖縄で暮らすように。暮らしの発酵ホテルが「避粉旅行」を提案、10連泊以上50％OFF - 時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ncC1VYWRBZkEybFBvTUlHRzh3YTFscDJ2NXF0Vlh0S0JNUFd6aFhST210c3otYVNyRENCZkZBQU1COGxqVmxyS0pMQWRrRk1GODhqOUdDLU5NSk8ycVB5aW1ISjJTM0VfT2pn?oc=5",
+   "published": "Wed, 09 Dec 2026 02:16:00 GMT",
+   "score_parts": {
+    "recency": 0.939,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像2 / 20＞大型イベントが盛りだくさん！沖縄で｢観光月間｣PRイベント開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GM2dCLXl3TFo5T3kwZ0FMU2RIYS1feGhDOEVsd19hNFV6Njg5SmhkZlpuQmFYVDBjUjBUem5tN0VPZ05hdHgteWVCeGp5aW5yU1NQNnJWcEE5SUFrd29zZzlwVmdPY2xE?oc=5",
+   "published": "Wed, 09 Dec 2026 00:04:33 GMT",
+   "score_parts": {
+    "recency": 0.893,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 旅行 割引",
+   "title": "冬休みや卒業旅行、春休みの沖縄計画にピッタリ！宮古島の高級リゾートに最大5万円OFFで泊まれる大チャンス - DXマガジン",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lLTF0RjFpY2RjTUZ6TDgzVzdWTnhlbWVCUEtWMFF6NXE0WnlBTExkTmphTFJDVjI4VmJTeFdKWjNQZ3hvdEE?oc=5",
+   "published": "Wed, 09 Dec 2026 03:01:11 GMT",
+   "score_parts": {
+    "recency": 0.954,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄のミュージシャンやバンド23組が出演 カデナロックフェス 12月12・13日「道の駅かでな」で開催 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZS1JyWHlGbGNPdXZWejdzMVNWMU83ZGJ4NWRHVGNZM0tKaFpieTFtMDFZMWVMTWp1UFJ1SnN1WlZpQllwUXpvVU5qQVV5bXJVOU10UnVIUlVjeFE0RkE?oc=5",
+   "published": "Wed, 09 Dec 2026 02:40:00 GMT",
+   "score_parts": {
+    "recency": 0.947,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.584
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "優勝目指して子どもたちが奮闘！ ジャングリア沖縄で「ランバイク」の国際レース - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0U0tOZmJUc1VNNlNuRXFxRlJoR1FGSlNDWjZmRDI4NkpSVk4xYURRaEZGZXV3M3RZbmdGbVF1VmtjY3pNSWRic1pER2pfZG5HNm5ranFOYl9EeGxuN0lrbTNjNmZXMTFMOHFBS0xR?oc=5",
+   "published": "Tue, 08 Dec 2026 10:28:00 GMT",
+   "score_parts": {
+    "recency": 0.609,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【後発地震注意情報1年】「特別な備え」周知不足 観光自粛、経済に影響も - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43Y1M4NG9RVVd1OUxBYzZxelFIUkE5U1NoM2RvNHQ0RlZ0N05NOGw1UHcxa2ZyTWVkSDZmRGJtMmwtZUhMcGRHTENfNDU2eGtZRkVsQnBuT1hsN01FbVE?oc=5",
+   "published": "Wed, 09 Dec 2026 01:48:09 GMT",
+   "score_parts": {
+    "recency": 0.929,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "優勝目指して子どもたちが奮闘！ ジャングリア沖縄で「ランバイク」の国際レース - FNNプライムオンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IdkFEY3hGZU50ZkVlS2tGVzlpaE96ZmFuQndyZTl0elN0UWw4c3dfcGhGSVVjOGJuVzdkM0hLM3VVanRRR0VvNzJjcVRBdw?oc=5",
+   "published": "Tue, 08 Dec 2026 09:09:00 GMT",
+   "score_parts": {
+    "recency": 0.582,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.575
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "＜沖縄県 南風原町＞「保険見直し本舗 イオン一日橋店」が2026年12月10日 木曜日 オープン - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WbEFMUGhrS0JUb1R2Uk9IaUVtWlNlYUJORS1OMDJZWXRwaFdITTVYVkVkNFVIWVVmcFZKQXYtWU41OEZkc3BUQkdpZThoemlhbjlqUm1IQVZWT0VjTmc?oc=5",
+   "published": "Wed, 09 Dec 2026 01:00:00 GMT",
+   "score_parts": {
+    "recency": 0.912,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.574
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "平和通り付近で火災 商店街 観光客ら騒然 空き家全焼 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43Y2ZMZUJoeG15bEtFMUNxVnpiajVTbWRBUlZzT2MyVTZfTE1EMFBvbTVZeVRJWWRyazNuakZPZG5lUlg0bEp4YWhVU1FFbldhVk5PZkI3T0lkcExmSmc?oc=5",
+   "published": "Wed, 09 Dec 2026 00:38:06 GMT",
+   "score_parts": {
+    "recency": 0.905,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "普天間返還日の明確化を 沖縄知事、政府に要請へ - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKbTloTzVKYlc0eUZmVXBMVW9wVUdSQUFJOHQ3d1dFU2ZOY1d0U09EeXRaSF8wWWtxaTM2VWFMZWxoNWhzTHo5a0JoekUxcC1ENXVqbEt3N3c0dUhqeXc?oc=5",
+   "published": "Tue, 08 Dec 2026 21:52:34 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「沖縄マリオット・リザン・リゾート＆スパ」、12月1日リブランドオープン 沖縄県初 - TRAICY（トライシー）",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfUkxtdzRnYU5nNElMSVdoak92bHBqYkZSZW16ZG12Yk1wVUE3TUxWYzVEMDFhZ2dpTjRPakV3OTQ3YUtFQ1dRSjFjNmZTbWFRbE1MaDFwcw?oc=5",
+   "published": "Tue, 08 Dec 2026 21:20:34 GMT",
+   "score_parts": {
+    "recency": 0.836,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.551
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像5 / 7＞エレガントな世界を体感、沖縄県那覇市で｢セーラームーンカフェ-Eternal-｣が開催中 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJM2VhMG1aNmJNWkRWRFBsR3FwbjhaWTJ1M2dlMzcxZFNnaHhUdUxZZVhjc1M3Ym1PMDdYYzhfZmd3bXI0U1ROQXg0WTI1aG1vRGZrcnhnWVpoeFk1SHpzMEl2UDFMY19KUUF1RGxn?oc=5",
+   "published": "Tue, 08 Dec 2026 20:54:23 GMT",
+   "score_parts": {
+    "recency": 0.827,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.548
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "『首里城正殿完成記念フェスティバル～沖縄からの風～』11月に開催 沖縄にルーツを持つピース又吉ら出演 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xRVRtUS1JcGV6Slp3ckRuRGtxUmZiNGN3UEV6d0hpRGtOWG80RjlVeEg0dWVQR0dlV2dnUEtXXzB5bGlPVjFzNGtqT2h3Nm1heE91bVV6eUZBVjJ4eUE?oc=5",
+   "published": "Tue, 08 Dec 2026 20:39:12 GMT",
+   "score_parts": {
+    "recency": 0.822,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.547
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "中古車、沖縄からスリランカへ輸出再開 7年ぶり 拠点化目指す WTLコーポレーション - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3YmxNLWJ0blR3Mll2Yl91TnZ1S1RPVURfN3N0MUZ1YUZ2VEZQbEVZcW8tMkhDSmpYRnRPNjZRQThac0ladFV3R3JnbnZaUTJndWVIV2g4NGRuR0ZwWmc0UlZ3?oc=5",
+   "published": "Tue, 08 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.808,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.542
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像8 / 22＞「Re:sort@OKINAWA」と一緒に楽しみたい！沖縄の年間イベント - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53UVBvN29MWUluM0tQbTh2YkUyUVRoUDdMdTNoVWVrY2ZZWEFxaEt0eDJjbHJaMzRBbFNfLWQ4QjYzaW40bmJ0QlY5TG5XTTlIT3dnWjdncWx2Z3JqT3lCU0ZiMXZRalRUbDhiMktFOUZDLXBrYkVOSEc4elJwWXM?oc=5",
+   "published": "Tue, 08 Dec 2026 11:39:31 GMT",
+   "score_parts": {
+    "recency": 0.634,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.54
+  }
+ ]
+}
