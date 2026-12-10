@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-10",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 194,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ジャングリア沖縄は「再スタートするつもりで」…経団連・筒井会長が会見「後押し考えたい」（読売新聞オンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qaVRqSzlxVVV3TDNHOFdERFVDdTdZZjdXLTVJZXByR0x2ZDhCMElkZjU0UW5ad2VPeXhUZ0lzSDhfcnYwN3N5S3ZfM0N1eW5Za1JidzZObkhpbmNWTVkxdVk4RjgwaDdhVFhLTUYtdUM4cnhXeVRWQ3kydmkwRXc?oc=5",
+   "published": "Wed, 09 Dec 2026 23:49:33 GMT",
+   "score_parts": {
+    "recency": 0.807,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄は「再スタートするつもりで」…経団連・筒井会長が会見「後押し考えたい」 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Mb19tRjBFSWVQTHJTalNXZFpReVZscUcyQVN2Q2NIZ1AxUnRVQ21aeDB0TzNHTTNZcFB4UE9ERDNfeEF4c1BJN1ZTZWFqS0JUQUJ6S1Vua093cW5nTHkzRHp2Z1Y?oc=5",
+   "published": "Wed, 09 Dec 2026 23:48:00 GMT",
+   "score_parts": {
+    "recency": 0.806,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄は「再スタートするつもりで」…経団連・筒井会長が会見「後押し考えたい」 (読売新聞オンライン) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1d5b2pPRDVYZVYtdUw4UGhleF9rTmFDSFF2TlRBaUF1X3lCNzkyZzhGdUpIdXA1eENLMzdlX1hDeHRLWm5pRkxmQXZXMnlrVHRpUnR6dXZmWFd3WFlsTC1VUXhUZzJKMnJ2U1pGbUh4NnRmLTRIVU9QS0doTm5ZODhKdl9hRlZxanZwU3Nn?oc=5",
+   "published": "Wed, 09 Dec 2026 23:49:33 GMT",
+   "score_parts": {
+    "recency": 0.807,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【東京ウオッチ】生産現場へ足運び、食材の命を最大限生かす―“味わう喜び”発信する拠点に いまのＴｏｋｙｏをつかむイベント情報（１２日～２０日） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hdEt0YjhaSFBCalowRUYyOGxSNUtWZGZ6VHlBTjJjQ2xvZlhmUEZ5THFDb2FWV3F6ZlgwYU5KSjN3V2F3enJqS3ZmNUhMdk1VQndNSVYtWi1uMFAyLUE?oc=5",
+   "published": "Thu, 10 Dec 2026 07:07:18 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄「再スタートする気持ちで…」 経団連会長が言及 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9udUN6Z1ZONV9nVzlYZWJfa0hMeGxaNmdNbnAxVi1hRkRzN3IteGluc2FyN0lnSkhuSUg2cWF6T3A5OWFZR2RoMEliRF95cVYwY0V2UmlvaGdJWDhUejFzVzNn?oc=5",
+   "published": "Wed, 09 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.727,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【編集部が選ぶ】沖縄県内で今週末(12月12日・13日)のおすすめイベント5選 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kekVJREFBbFI3eklYNmNtdHNGY0JwRWs5RTNRcUo5WXVpYXdnQV8zRkg0bTFBMHE1UHc1bVFRMjR2UjVpbmVyS0ZBZ1JQVng2bDJwYjhIekZZdlhlY1lB?oc=5",
+   "published": "Thu, 10 Dec 2026 04:00:00 GMT",
+   "score_parts": {
+    "recency": 0.894,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【画像】【編集部が選ぶ】沖縄県内で今週末(12月12日・13日)のおすすめイベント5選 3/5 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2laRDhZV3VnZ0tha3Y4NWFlTkxKcDJTZjBLbk5EeUM5YnUwa1R2SXFiWVFTMEFzenllS3VUWVlvSXVTckdHYzd5MFVuWGI0bl83ZWpYbmtUdEVRU0haRGp6bFNzc3VIdTF2cUpMUzVlWlpIbXBGLXlpVWg?oc=5",
+   "published": "Thu, 10 Dec 2026 04:00:00 GMT",
+   "score_parts": {
+    "recency": 0.894,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【画像】【編集部が選ぶ】沖縄県内で今週末(12月12日・13日)のおすすめイベント5選 5/5 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EQ0ZEUFJ2MmFHRkNyXzVwQmFnMlViNWJjNG9LdWtpYlQzN1NiYUlNb2ZzVHFxVmVEMWQ2WDRNQTNqN004a1VhakZaRUNROE5YM0V6U2tNUHIyM2dmblJzRXRqaWFWa3VRNUF0dWp6N0hnSWVuSHlLMlZNQTQ?oc=5",
+   "published": "Thu, 10 Dec 2026 04:00:00 GMT",
+   "score_parts": {
+    "recency": 0.894,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "【12/5～12/25期間限定 クリスマス水槽展示スタート！】 - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MVUtrOTIzZWF3RjJGMWlmSnRnTkxvNk14SUMwQUtTU01oOFJ6NG9jMGhzUzVmQWdmTVd3bEFkT1RuLUJVNFctOUFpUmcwYTV1MkJF?oc=5",
+   "published": "Thu, 10 Dec 2026 03:00:38 GMT",
+   "score_parts": {
+    "recency": 0.873,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.612
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "急増する沖縄への薬物密輸 探知犬と新人ハンドラーが挑む水際の攻防（FNNプライムオンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xRV9hQ2tuS3dKOTUzUEg4X2JnV041OFpGb2ZORXR2N054cTJaRF91ZGhFMEtJRjJyR1YwTnU0NTFZT3QwZlBuLTE4TFdUcS1zSjBLZ2Q0MjE4XzZVamsySlhFU1A0Tlk1Q2JDVGhXZVR4N25NMzZjUkI2NGhiVms?oc=5",
+   "published": "Thu, 10 Dec 2026 09:00:45 GMT",
+   "score_parts": {
+    "recency": 0.998,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【編集部が選ぶ】沖縄県内で今週末(12月12日・13日)のおすすめイベント5選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jT0N2TmRGRXBmc2VrTklYaFc2Y2g2MUZFUVNZa1JYVTEwb1BhN0lPaG9qcktrckpZSVhXcE1wYTQwMVBxZXY5cS1zVTE4S0J3ZFZQVjln0gFbQVVfeXFMTVZGblVGUUlZWmFnQzJjVEVoX0hmSE1NTUJGbDNDLWVvRXVTQ3Z4eDJJeUVRRU1Jdm9mcDZyVDQtTzRSb1ZLOW4xbVhiVDJWZFNoNkJZbU1aY0hROA?oc=5",
+   "published": "Wed, 09 Dec 2026 23:29:00 GMT",
+   "score_parts": {
+    "recency": 0.8,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【取材案内】長濱ねるさんが「新上五島町観光物産大使」に就任 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iQ3VwMWpCT1RCZFpEN2U5ekd0RjhReWxCTU1Xc2ZEVUNOWjcxaDBoVVU0TUQxcTBqbEdhdllJY08yYU9ZV1ktUzdQU3dhT3g2VW9GSFE3SVpHUnBwZmc?oc=5",
+   "published": "Thu, 10 Dec 2026 07:00:00 GMT",
+   "score_parts": {
+    "recency": 0.956,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄リゾート完売2026、お盆は51%・11/21泊30%が1週間前に — 今帰仁・宮古島のADR×完売時期 - HotelBank",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWNKb2NsQzVjWkJ5aUgzMDFWVG92S2tTd1ZOZ1MxdjA4SlR6RUZwT0lrSm9sTW9UTVJzNmQ0SGRhQnVXLVVQRFEtWUFBWXdVNTBLVU5WX1lwSS1TZTRORG9sMkR3THk0UEluSWtIYTZMVUl3MDZMajMyYXhXNnRpQnBicFRIcEktY1IyV1pjUHJjdzJOQWJXUkFCZUt2d2Raa0twMUFKaS1fdnZ5Qnhz?oc=5",
+   "published": "Thu, 10 Dec 2026 06:24:10 GMT",
+   "score_parts": {
+    "recency": 0.944,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "大分合同新聞、韓国紙と協定 記事相互提供、観光促進 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RRXQ4QUlGQ1kxMW1lcmtQd0NwNktBYnYzSUhjcDZkaTVaSGVCdGlCOGphOGJ5U0NFTWVQcG9BQ25jWXNvMElKN01JdHgzT2swY182SWRVVkpxWHFFamc?oc=5",
+   "published": "Thu, 10 Dec 2026 06:04:10 GMT",
+   "score_parts": {
+    "recency": 0.937,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "旅行特化型福利厚生「リゾートワークス」が「ACCEL JAPAN（アクセルジャパン）」に参画。長嶋一茂さん・岡田紗佳さんを起用したプロモーションを開始 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hM1l4SDRIWTNIM3hieEVxX3RhQ1p0bk5sel96ZS1qS0ZZYWVOd3JwNEdZdEZGQmRwMW00VVRsWTM5ZFJvaXZBWjhnaXRMdXB2N3dCQ2FPSDFmZlRDMEE?oc=5",
+   "published": "Thu, 10 Dec 2026 06:00:00 GMT",
+   "score_parts": {
+    "recency": 0.935,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  }
+ ]
+}
