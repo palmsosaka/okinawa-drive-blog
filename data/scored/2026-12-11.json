@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-11",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 202,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア、年間パス販売 沖縄県内リピーター狙う - 北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJQ3g4UlhxRTA1b2h2OGpJZXdEM19DZnZTdVdKSFhRNlZkYWtLWjN4RXF5NXZ1amdmcmF2eXdkM3ptd0VzbXNUNE1XalpscWJMbktYbnF1UC1qUQ?oc=5",
+   "published": "Fri, 11 Dec 2026 10:28:16 GMT",
+   "score_parts": {
+    "recency": 0.995,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.699
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア、年間パス販売 沖縄県内リピーター狙う - 静岡新聞DIGITAL",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OXRsRVB5NTJtR3BXZjRZWXVUYk1RdkYxdWlKZ21wM3BPWjZwa3ZoRDRXS1ZEZkRHTW1ablk1MWtlb3ZPX1llREQyZllPdw?oc=5",
+   "published": "Fri, 11 Dec 2026 10:22:00 GMT",
+   "score_parts": {
+    "recency": 0.993,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.698
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア、年間パス販売 沖縄県内リピーター狙う - 日本海新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GVm82WTVWQnUxODlqTlhLS1Bpc2E0aHkxWHVsU2FDSHFLU1BGUEJzX1JITVZuZ2xMYWZiZm1oWS02Q3NkdEdMZF8wSVNoT242?oc=5",
+   "published": "Fri, 11 Dec 2026 10:22:19 GMT",
+   "score_parts": {
+    "recency": 0.993,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.698
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア、年間パス販売 沖縄県内リピーター狙う - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54NExTUngwMklqX25LaFUtV2RGRWRfUV80cWhzd1Nua0lXWE1nYzFOS1puR2hod19oanZLU05RaF9TQTU4SXFYWWpveWpBbU1BR2ZjR2M0RE9NRjMy?oc=5",
+   "published": "Fri, 11 Dec 2026 10:22:19 GMT",
+   "score_parts": {
+    "recency": 0.993,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.698
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア、年間パス販売　沖縄県内リピーター狙う - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXppbXo1ckpJVExheEEzaG1QVjBTeGNrNnJPd1hjellvdHh2VjBvNmJReWowQ3NMMTVnZDFuMDBfU0g2SDRmcHViUDhHdURuM29VOHVHR3U5b3NSUkxLOFBlZkJ6TTlIbmpVT1FjQlRMYzU2UU9QTmxtMTZyRGdndkw1UUk3aGRU0gGOAUFVX3lxTFBoVWV0dGlaTXpJTEtDb1BjYWExeERPVVVZaGJ5T1VYSWRKZHJGN0t3R2VOU29vcENBSVdaNm83cUE0Z3BYdUlQZUd6eE5XYjJ0SjYzN1RZVzRIMFItQXhnNUgwdno1NGNLRWoza3c2S1NXOTg2dUtWYTA4RnJYVC1mSjB0RHJobzJUMjJDY2c?oc=5",
+   "published": "Fri, 11 Dec 2026 10:22:00 GMT",
+   "score_parts": {
+    "recency": 0.993,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.698
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄が年間パスポート初導入 2月末まで約33％引き 12月22日から販売 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QUmNOTTVNRExYQ0N5aHY5MnBScEhtbjQyR0x1UDc0UUp5TXJKWlJWODZabUsxUHJLNVlhNmhWZnppMWdvbEEyRlN3ODZFZEc1RXJyOHlIdGtKbTdnZHc?oc=5",
+   "published": "Fri, 11 Dec 2026 09:31:37 GMT",
+   "score_parts": {
+    "recency": 0.975,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.693
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "大分ー沖縄・那覇空港を結ぶチャーター便運航 2泊3日のツアーで首里城など観光名所などを巡る - FNNプライムオンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Nbk5rRjl5ZVp3aWFaLUNrY2ViMjFLd1pNa0hwRnktb3drLWJFVDktdFhlWjlSaFEzLTNtV3BYbHNoQ241TngwWGJxNWRhUQ?oc=5",
+   "published": "Fri, 11 Dec 2026 09:20:00 GMT",
+   "score_parts": {
+    "recency": 0.971,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.691
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "ジャングリア沖縄 「年間パスポート」を12月22日（火）より導入決定！県民・来場者のリアルな声に応え、気軽に何度も通える新たな選択肢を提供～2月末まで 発売記念 特別価格キャンペーンを実施～ - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EbnM1dWZfbmJIYWdSN1ZYX2tmVGVDM0g2UGc4WHZDeFZCLUk4dVk1UXVudC0xeUxLX3R5dTNFMXhhR1RGUjVaYlBZeldXYnlqbjJ1RWN0Y0xtSmhydkpBMnZST1lTUklH?oc=5",
+   "published": "Fri, 11 Dec 2026 08:51:11 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.688
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ジャングリア沖縄の経営再建、経団連・筒井会長が「体制構築」求める 沖縄観光の発展へ連携を模索 - 東京報道新聞",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91LXhmWmJPTTZOUU41SFZKSjZ2dUUzMFQtLUZfNmlobEtIWjlTYUlZZjB2OGRITTdHcklSUmZTa3hnT0RRUHVHd3ZxVEMtOVRmcnpz?oc=5",
+   "published": "Fri, 11 Dec 2026 08:03:31 GMT",
+   "score_parts": {
+    "recency": 0.945,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.683
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "沖縄 那覇空港で混雑緩和に向け女子トイレ増築へ - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WFpNZHBXLVBQLVR4ODRmNkdjTFZ6U0VncnlUcUM5N2xxZHhiUE94RG12SnZSeV82c1JlUHk3RTNQaHkyYlZQeUVOdDlfTmRtcjEycl9VUVNFcWx2amww?oc=5",
+   "published": "Fri, 11 Dec 2026 07:11:41 GMT",
+   "score_parts": {
+    "recency": 0.927,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.678
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄が年パス、大人1万9800円 27年2月まで3割引き | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QNV9iSEpXRl82LWc0TzhqdWNxNjJmY1dFZm5GWXE1YTNRTHJRRkNkd0FIbkdaQURnTDVz?oc=5",
+   "published": "Fri, 11 Dec 2026 06:26:05 GMT",
+   "score_parts": {
+    "recency": 0.911,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.673
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、年間パスポート発売へ 「身近な存在として楽しんで」（RBC琉球放送） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmb2pZeHNFZFRwcWFlWkZhRGpKSFBhMTljNTJ1dmtKWGRTMktqN0twbEZVWXlScTF2MFYzcjZIb1RzMGxfVGZ6Nm5IZzQ5aHhOLVk0Qm1sTW83dFFOS01iQ2RXN3hFaVVZb1Y5T1h4c3lpb19yQ1NHUVVTdlIwbUE?oc=5",
+   "published": "Fri, 11 Dec 2026 04:38:12 GMT",
+   "score_parts": {
+    "recency": 0.874,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.662
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、年間パスポート発売へ 「身近な存在として楽しんで」 (RBC琉球放送) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUZnUExnam5ORC1LZ3U3Snk2ZTAwLVlMMmdZXzk0QUFFY3BHYUt5d0IyVERqaTV1akc2bnptZFZWU3lRZXJ3d0RjZ1VQc2ZUWElkMklJQjNJa0puallFT21jR3V0ZVNDOUlrN2dCWGNsU3pWT2tCZVVWcE9JZlZmTFdBVnRBbVZmRVdFTjBR?oc=5",
+   "published": "Fri, 11 Dec 2026 04:38:12 GMT",
+   "score_parts": {
+    "recency": 0.874,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.662
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、年パス導入で地元需要を開拓へ - Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZlFiMi16ZjBqSkN6ZGFoa3VzOWNjaXZLSkdTZU95NVhBUVFONWlxc2IxZjBERWFlRHQ5Nzk2b3h5ZGZqVENvMzBlY1BGZE1KU1hDbE5HSExmNWthM2tfajQ1TmlIRGNUMkJNWXJsSGFUS2lFbmM3bDNqdzlVczNVaE1Xa2RaOFRocnNoMS1Wa3U5RWdVajRKZjNXOHI3UQ?oc=5",
+   "published": "Fri, 11 Dec 2026 04:26:39 GMT",
+   "score_parts": {
+    "recency": 0.87,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.661
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、年間パスポート発売へ 「身近な存在として楽しんで」 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53VFExd3pJWWdxWThRblZFXy1YUFFLaUhFeDc2ajVFX3R6andWTlF1bHFQS3hQR05ST2lUMUxPMGF0WXptX0lVYnQ4Tm14dklRMXlqVmxONA?oc=5",
+   "published": "Fri, 11 Dec 2026 04:23:00 GMT",
+   "score_parts": {
+    "recency": 0.868,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.66
+  }
+ ]
+}
