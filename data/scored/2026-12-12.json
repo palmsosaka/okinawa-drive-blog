@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-12",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 198,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、年間パスポート発売 3回分で元が取れる価格設定（あとなびマガジン） - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXdDM0o1OFU1Q3RhZnNlV0lvazlGSXlvQ3l3NHQ5eklUZzM2c1ZadlVET0lhZHJRWlYyUDJpTXJ2aWZtWFd1QUYtendnaG44Q0o1ejFtRGJSSGloUVJ4cGpUSk5qdkZfWG8zU0ZLU00yTmR4Y1Nja3VmZmRtbHJwb3JOaFJsdzg?oc=5",
+   "published": "Sat, 12 Dec 2026 10:00:00 GMT",
+   "score_parts": {
+    "recency": 0.983,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.695
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」年間パスポート導入へ…２２日から大人１万９８００円、地元リピーター開拓 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZS044ZDdaLV96OHRQbjI3LXc0THNpeVFsdTFlWTh0ZTRKbFlOOFp3YmpGTzlEd3ltSnRlWkUzbWNSX0V6UlpNS2h4R2NpNXBtWlg3MmduNU5Nd2dKa003QTR3Z0Q?oc=5",
+   "published": "Sat, 12 Dec 2026 02:20:00 GMT",
+   "score_parts": {
+    "recency": 0.823,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.647
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」年間パスポート導入へ…２２日から大人１万９８００円、地元リピーター開拓 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHSVpzdmdERDFYR0Rfa3I1TEhORFdJLWFBb0ZEZ01ZMVgxemo3VDM5cThFekFHaVNoTEJOOGxnM2o3cV84ZEN2Q0VXd0NnaDhRT1pKWUg0X1M1dVY4cG1nYlc3RC1zNkp6blhEMG5waks?oc=5",
+   "published": "Sat, 12 Dec 2026 02:20:00 GMT",
+   "score_parts": {
+    "recency": 0.823,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.647
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」年間パスポート導入へ…２２日から大人１万９８００円、地元リピーター開拓 (読売新聞オンライン) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmNnM2J6VWNDay1Ua2NRNGlmQXNUcVE1QnYweGlwWDVxclF3OTZfTWVhVVA5d0o4eTBNTE9sRVFpTmVDQ1BNeWJ1a0hWdlpzclJhbm9fSmZIOS1XYXhVTGEwR2E4NDFFdllidWd3NFU0cFlXbU1ZbldIU3dKdDhhMWh4X3VDUnlkZFJoNXhn?oc=5",
+   "published": "Sat, 12 Dec 2026 02:20:16 GMT",
+   "score_parts": {
+    "recency": 0.823,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.647
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "大分ー沖縄・那覇空港を結ぶチャーター便運航 2泊3日のツアーで首里城など観光名所などを巡る (2026年12月12日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1UVdRZ0dwZlF2d1NxLWlPdVNub3RKLWJBZDVBcm1SemZXaFg4RElnaE0zcU5YaXhKSnpKUm1DeG0xUHJtQ0ZhTWo5MmtmSi01MTVoVDFkenZ3cGtuMXc?oc=5",
+   "published": "Sat, 12 Dec 2026 00:17:29 GMT",
+   "score_parts": {
+    "recency": 0.78,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.634
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "大阪・梅田茶屋町、推し活聖地に エンタメの店、イベントも活況 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81a1dLUVZybWQ0SEw5S0NYdV9rSFQwc24wLWtadVBTR3NNOFRPa2NYWGpteDFKRzUwcjNqTG50MUNZQ29zQ2VNYWJ1alMtektPUDJ3MDZWU181dDljU1E?oc=5",
+   "published": "Sat, 12 Dec 2026 08:00:02 GMT",
+   "score_parts": {
+    "recency": 0.941,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、12月22日から年間パスポートを初導入。2027年2月末までは大人1万3,200円、地元客のリピート利用を促進 - MICE TIMES ONLINE",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9peU1HSFM1enpmdjVWV3kzdjZLd29QR2R6YnVieHlKdl9mMDdjVHhMc3NycFVRek51dlpCZHIxU29GRHRha2JKNC1lN2sxUnc?oc=5",
+   "published": "Fri, 11 Dec 2026 22:26:24 GMT",
+   "score_parts": {
+    "recency": 0.742,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.623
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "米軍機の那覇空港使用「控えるべき」 県、エアフェスタ前に要請 - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWmtuQURDNEtrSnJHeF93T0NFS3E4aUdjY1p1d1ZDYUttVDFJMmRvd1VOYWRxM3lESWVIcnBtUjBndmRNLW9faGpDNk1ZeUU3YUJqMHpXbnM?oc=5",
+   "published": "Fri, 11 Dec 2026 22:00:54 GMT",
+   "score_parts": {
+    "recency": 0.733,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.62
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "家族で楽しめるフラワーイベント！沖縄県沖縄市で「第11回沖縄こどもの国花まつり2020」開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FSG84TVctM1dzOHNIN1hzWFVpdDBJaFVLVUlnMXk1OTc4NlYyRnFaZTRXT3M3SnY4cXRIQWVGcFJ0MUY4SmkzeldZRHluQVpPdW5PeNIBWkFVX3lxTE55LWJBcm9fUUJ0U29mX3AxMWNuZ3pMbkhBaFEzQmtpUXFwRGp3aDVTQTNuSmNuNkNObW42VHU4NlJwbDJELXlvZ1VkNHFBbDdDR3I0SzFWaEptQQ?oc=5",
+   "published": "Sat, 12 Dec 2026 04:38:32 GMT",
+   "score_parts": {
+    "recency": 0.871,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "徳元豊見城市長「不安あおる行動」と疑問視 レンタカー問題告発巡り、市議会答弁で 沖縄 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iZTdfeDBSS1JNb1FLS19MNXFCeDR2QTNRNk9EUEhrcldFOExWTzB1MzFuelFfUE84bEt1UUNWbjJVMldONk9RS2tPWmJtejhaMDFzendleWpDMWRzMEdEZw?oc=5",
+   "published": "Fri, 11 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.691,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.607
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "LCCのジェットスター「沖縄から初の国際線」台湾旅行への理想的直行便 でも就航先は「台北じゃない」…なぜ？ - 乗りものニュース",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93N1ZVT2t5S2JWMzVBTE43Y1hkTTk1bWtDU1lKM1NsTkpYUUdMQ0NIeHNJVnNlcTdXTWM4VWJmWkhwREdWTDFUTmJ3?oc=5",
+   "published": "Sat, 12 Dec 2026 10:12:00 GMT",
+   "score_parts": {
+    "recency": 0.987,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 旅行 割引",
+   "title": "LCCのジェットスター「沖縄から初の国際線」台湾旅行への理想的直行便 でも就航先は「台北じゃない」…なぜ？ - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX29yY29zWmFBZXVHcHpGb2VCd1dfZ01pZGdZQTBGTFhkSDFPNmxvc1E0Yy0xdTNkcEwtWDduekV1YXlBMjBfSDJUM3g4VllIT2FVNUpSbVhSNjZBMEtDR2xwYzBWb0RxR2NxM2FYbkVvR0FtVTJIYUwtSjl2bkJVbUFUSms4akQ3WmV5R1dMOTJLZ0kw?oc=5",
+   "published": "Sat, 12 Dec 2026 10:12:00 GMT",
+   "score_parts": {
+    "recency": 0.987,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【京王百貨店 新宿店】各団体のグッズがそろうほか、日替わりでゲストによるトークショー＆イベントを実施「大プロレス展 夢のオールスター戦」 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NOEl2VjVxdGdSVjVERDVIbXE5M1BKZkFGRldvLWhRZERyWXJwSzVMVnBwU0Q0STFNc0xOUWFYdmUzWk9QYWxkUjFRemxxWWMtQTBtc0JicC1xNVFuNWc?oc=5",
+   "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+   "score_parts": {
+    "recency": 0.795,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」年間パスポート販売、リピーター集客で経営立て直しへ 22日から発売開始 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZVkN1bVJkUjRwaWFZaEd2RUN0NGktbEsyQUU3Q21HbHlyMXRKMXFhcjYwbUpCNVY2Tk15ZTNqUjhMZEIzMnotUFpDSQ?oc=5",
+   "published": "Fri, 11 Dec 2026 13:45:00 GMT",
+   "score_parts": {
+    "recency": 0.561,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.568
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "北谷と首里城を直結 シャトルバス「北谷・首里ライナー」 沖縄県が実証運行 来年3月末まで - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xYW9KOE5BTWI1TTdOTGVRN3VJV24zNklGZWFPYzJ1VzFLdHh0emNYV0xkdjJIQkFNOXVMRF8xSldMY25PaE5XSUQyTQ?oc=5",
+   "published": "Sat, 12 Dec 2026 05:36:00 GMT",
+   "score_parts": {
+    "recency": 0.891,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  }
+ ]
+}
