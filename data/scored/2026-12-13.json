@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-13",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 153,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "米軍機が那覇空港の滑走路使用 空自イベントで展示 県の自粛要請に応じず（沖縄タイムス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KYjVqUERvNmliRW9EbGdVMndxbWE5WjJzc281d0V0Q3hKMTZqeENsZzdRczhmc2VKSXJfSVBEVWtzR2M4MWJrT3ZuRFFVWlhXYTJpRG4ydXhHVHkzOGdfaWJGaWJaX2Q1Qk13QlpnbW9hVjZwajRXODI0MnZIZzA?oc=5",
+   "published": "Sun, 13 Dec 2026 06:11:16 GMT",
+   "score_parts": {
+    "recency": 0.943,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.733
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "米軍機が那覇空港の滑走路使用 空自イベントで展示 県の自粛要請に応じず - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16RTY4SC1sT05iVTBBQmRGNHFyMURhZnQyUk9vcERTRkUya3FCWVh5Sk95QzlwVENPR2FocjdMZzBzNlQ3dTRhcF9LNE02NXBPQ0N5ckp2dVlZR2pFZGc?oc=5",
+   "published": "Sun, 13 Dec 2026 06:08:00 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.733
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "写真：米軍機が那覇空港の滑走路使用 空自イベントで展示 県の自粛要請に応じず - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRSFpzdlN0U19HQWtwTFM1TkoyUlRIUUZSaGVyWE4yQUVLRWZRMkhKbFI1enpIcVpfVkc1VmhiZ3RPUUJpZ0ZhUC1jYzlwcV9uX2lTa2dha0JwU3g5RjUyeDZ6cWdCZw?oc=5",
+   "published": "Sun, 13 Dec 2026 06:08:00 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.733
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "画像3 / 36＞那覇空港一望の絶景！沖縄・瀬長島に南伊をテーマにしたレストラン＆ラウンジオープン - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIMEFqX1ZBVG5CX3U2Tk10RWlBMl82M2h1a1dycDgtSFp4V0lOVEI0T0MzMDVVUVdzd0RoX195Xy1Dbl9QSUtMRWZnV19fQ3RVS1haSm9weUc1OGVCaTEwRk50T2FibEJX?oc=5",
+   "published": "Sun, 13 Dec 2026 01:08:35 GMT",
+   "score_parts": {
+    "recency": 0.838,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.651
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像6 / 18＞宮沢和史が沖縄にブラジルの風を吹き込むイベント開催！ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xcjg2aFlNZ0dfZ2NDWGRLYVJaOTFGQkgyX3ppTHg2NHdmcTRUVUJOMVRmSGZXYzRlOVg3M0E0UkU5UUVLX1JnTlB1dlNqVm1Zb0UxOVFFUXFKVW1pWkZsU2gzeTdVbTJ1?oc=5",
+   "published": "Sun, 13 Dec 2026 05:10:13 GMT",
+   "score_parts": {
+    "recency": 0.922,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.627
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "米軍機が那覇空港の滑走路使用 空自イベントで展示 県の自粛要請に応じず - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MYXJET0xxY2pURnFFLWZpVERMd01odklYc1NIWnNuUnplX2VWVEptOFBITVNOaFVXQzJXYzVWMHVsdmoydF9yR2lhTQ?oc=5",
+   "published": "Sun, 13 Dec 2026 06:08:00 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "米軍機が那覇空港の滑走路使用 空自イベントで展示 県の自粛要請に応じず - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QNGxKbDRoUFF1eVdOYzQwZFBaaHpUWEhXR3FIUHI4bElBU1VsQjdraFV6cG1EcEZtdm9WaGtWRF9TbXBVZ1BtYWZzYm5Pc3YyUWhJX2VNWEV6blEweDZkd0Z3MU1ZdHVWeTZnU1Rn?oc=5",
+   "published": "Sun, 13 Dec 2026 06:08:00 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "沖縄の空にブルーインパルス 夏日の青空を華麗に飛行 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sQlJWeHctWEhIT3gyMm1SR3ZkdWs1eWNIY0phNWFsd2c2WFhtank0TFk0U3huTkkzY2ctY0hHWUxJajI1RDlkV1VtaEJvWmN0QUVXanRORzBxWU81OTBIQ214V2tkZUIxODhGcTF3?oc=5",
+   "published": "Sun, 13 Dec 2026 07:10:00 GMT",
+   "score_parts": {
+    "recency": 0.963,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "沖縄の空にブルーインパルス 夏日の青空を華麗に飛行｜Infoseekニュース - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TUm42ZVB1TEVDQUpKQzVfWldvRDdHOVJYRmdDSF9VSF9YNU9tMkVJYndwVUxwZzV5TGRRcTZtbXpSY3Y5eU45RGRPQ2NwUHpubjdBT2RVeGtvY2NOSnVNSFpSTWlCYkRmZU5jbjB3?oc=5",
+   "published": "Sun, 13 Dec 2026 07:10:00 GMT",
+   "score_parts": {
+    "recency": 0.963,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "【旅】名画舞台、今も教員の聖地 豊かな食文化に驚き - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mMEp1bUtuREJuVjFLUWc1RnMzNmgyYzJzVzlwbXhuaDRmNjVFcmJBdUhNWjhhdkM4MnNOY1ZVM0JPcV9ZZ2tkbzR2TlNXWWxwa2xlV0tsaXllSi00SkE?oc=5",
+   "published": "Sun, 13 Dec 2026 07:00:02 GMT",
+   "score_parts": {
+    "recency": 0.96,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "環境省の「九州・沖縄 里海交流会」が唐津で開かれ、6県の8団体が集まりました。当法人は基調講演と事例紹介の企画に協力 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TUFhvR0swZ2hxN2pkeFY2NUZPMmpMX2VDcXJSaVh1cHpkYVltX2hud01rTVQ3WHJIX3pPQnp0NjQteFMzZFY5aVBpRGZxb2s0TUhreThPRFVTenR0Tmc?oc=5",
+   "published": "Sun, 13 Dec 2026 06:13:03 GMT",
+   "score_parts": {
+    "recency": 0.944,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港ターミナルビルで3on3バスケの大会 琉球キングス元選手のレッスンも - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUmZmY3NqWG9JVElTTmc0VkdIY0JaM2F6TDBOeW02T3BsWnVHOVNOXzQ5aW5xY09wZ0lGbml0eGpmUmNkaEMyR2xwYlRydXNTTWNoVUN3M05yNlhYaEtBU1V0c0dYd3c?oc=5",
+   "published": "Sun, 13 Dec 2026 08:46:00 GMT",
+   "score_parts": {
+    "recency": 0.997,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港ターミナルビルで3on3バスケの大会 琉球キングス元選手のレッスンも - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lY1YxY2xQZlRQMWpnaXVabEstUGdMUmxHNFB2SGQ3ZExqY0NxN0ZZQ1o5U0M1bkpGVkowYXJFeDNQRF9KQWdSbzdLOGhRalRqc25QZVRxNA?oc=5",
+   "published": "Sun, 13 Dec 2026 08:46:00 GMT",
+   "score_parts": {
+    "recency": 0.997,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "画像1 / 4＞新感覚ナイトクルーズ、沖縄県沖縄市で「MOONLIGHT CRUISE in 東南植物楽園」が開催中 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ycnVFNHBjd3VkLTNRUnlfU0VYVXM1a2x3OW5mcTVsb3JVeGxTRG9CVWtQLWJsNnVsRXRIMDgteUY1Y0lxMWR1MjA1bTdiZDhXaHV2Vl9oVEM4YVVJVmNBV29oV1ZzNF9WRW9WT1pB?oc=5",
+   "published": "Sun, 13 Dec 2026 05:20:34 GMT",
+   "score_parts": {
+    "recency": 0.925,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.578
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "平良海馬「大リーグの経験 沖縄の子にシェアしたい」 那覇で自著イベント 目標と対戦したい打者は？ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EekNUcm5PNXZZMG1rVXZoYTNPMUoyZ2dxbDNrNkdlNWoycDJudE05VVRBR3M4ZWtBcUNxSHpkVmJKSDNNXzRZa0ZXQTlKRzJ2cHhodXZSTnVGNVctQkE?oc=5",
+   "published": "Sat, 12 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.751,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.575
+  }
+ ]
+}
