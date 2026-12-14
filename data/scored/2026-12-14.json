@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-14",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 174,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【沖縄ハーバービューホテル】那覇・泉崎で半世紀続く二つの歴史が交差老舗「ジャズライブイン寓話」の生演奏と元日「波上宮獅子舞」で祝う年末年始イベントを開催 - ラブすぽ",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOVXdhaTdnSUx3OW9GYy0za0FNWTBLeDd6R0lIdVB4bUFwbmh2TXJ4YzFReDVyTm5wNURqRXRCdTRtU1BtNVFHS211MHp6clJrT000X3kyNFhPMjJsdVI0cFFkRWdteUNpQnplT3M4NVNjNmdrYWY4a2dCcjZYOG1sb3d0c0hUTV9saGdweUhkMElnUEZhNnhlaWRsalJCOUgxeVBXaTRiUTJEWmx4cDl2Tzg2c1ppWWpiSzZwSGlPSXZ1Vl9LZS11U2ZLd2FHbkxYUVVZbm43MWt0bk8zQ3JmQ0RxTTkxSWxSd0RlZUZDYWdZWndDcmlZS25VSzZEMDRIUG50aFpxdEM4VFo1LWpvQWJZSmlhRmJiemVkb3JfWEJ6cktyZGxIT1ZlY2xnejZqam8ya0w1UWU3VHRyTFY0THpZb0p1WFRFYXpoMw?oc=5",
+   "published": "Mon, 14 Dec 2026 05:02:25 GMT",
+   "score_parts": {
+    "recency": 0.912,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "【沖縄ハーバービューホテル】那覇・泉崎で半世紀続く二つの歴史が交差老舗「ジャズライブイン寓話」の生演奏と元日「波上宮獅子舞」で祝う年末年始イベントを開催 - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0blBLTUJWTTF5YVVZZlZUUHgxU3V5UTdvN3F4T1pFZU5FZU9ReVJWT1o5bi1QVzVtMlZCNE5Ua3RZWklrTG03QWl0eWY0NEdManphVHZvR2l5eEhWWkFNM1BSZ0s?oc=5",
+   "published": "Mon, 14 Dec 2026 05:04:27 GMT",
+   "score_parts": {
+    "recency": 0.913,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "どうなるジャングリア？ 手元資金が流出…初年度から苦境なぜ？ 日本遊園地学会長と沖縄タイムス記者が対談で展望を探る【上】 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RbDh0cXNBOHYxM21jNThfQmtySEc1djczZFVvd3NtYlhHMUhZdFgxVGVrN1Q5b1NXZkNkYVpqaXFwZ05Ebm5vT3RPWVBqUEJFaFlfMVFPQ3M1eXQxNXc?oc=5",
+   "published": "Sun, 13 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.703,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "どうなるジャングリア？ 赤字脱却へシナリオ描けるか 日本遊園地学会長と沖縄タイムス記者が対談で展望を探る（インタビュー動画あり）【下】 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wMlFUaEkxR2dhVDR2RG1DeVM0R01HY05TdE5uQzhrNFBLVVVSdEgybUZyTy1kV3I4SUxwSkpXYWs3SlNOLVEzWmdrRjlYNXplaG4wVzk1MzlERDA2LXc?oc=5",
+   "published": "Sun, 13 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.703,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "どうなるジャングリア？ 刀の誤算、あの施設と同じ道をたどるのか 日本遊園地学会長と沖縄タイムス記者が対談で展望を探る【中】 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xUnQxR18zQzdhV1BzeFlVeE5qVGJRZDkzZDhfaVA3THNLTWJfNFpUbGxxRTRJTDB4X0l2MlFjbV9oMHBxMG95M2ZDQy12WmdBQW9mQTZRTVdVdC0xZEE?oc=5",
+   "published": "Sun, 13 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.703,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "写真：日本遊園地学会長と記者が対談で展望を探る【中】刀の誤算、ジャングリアはあの施設と同じ道をたどるのか - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZSzhBclE2RlFXT1hnV1JuUkk3bjY2TjhpQjhyczltM2g3STJxYmljdHBUak9CSTB5d2JLUkRIMmd4dFNITXYzSHREbUhTaEhoY1lCdjFQOXZfRWM0TGVEUl9Wdk9uQQ?oc=5",
+   "published": "Sun, 13 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.703,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "為替相場 １４日（日本時間１８時） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KdmMtRkZaTzNIS2NnZ1VkUWFKeVI2X0hPV1FtT3QwclRBLW9TWlJHaTZsVDNyb0JSX1pEVWlObUZiU2hZS0lsNzJRZEdCRXVxNFU5Wko0SFI3TXdIWUE?oc=5",
+   "published": "Mon, 14 Dec 2026 09:00:37 GMT",
+   "score_parts": {
+    "recency": 0.995,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖縄一のきくらげの産地、北中城村で「きくらげ祭り」 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzX2NEMzNZakEtR2dqOEsyWHVyNHVMLW5PV1UyaUhyN2dQZFh0dnQ3UFMtQ3l6R3BGaUNNc1BXb0UtSFBBLTFaQnVrbUJwaTY5YVhCV21BS1BFQ3ppUGJRRmktREhlb1U?oc=5",
+   "published": "Mon, 14 Dec 2026 08:42:00 GMT",
+   "score_parts": {
+    "recency": 0.989,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "新会員に坂口志文氏ら１０人 日本学士院 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvS3ZXdkRfYXdSUTZjYjRsb3lwdXJ3OGpnc2llMUR0Y05COGt6ZTRBU2laMEdXd3ZPdG9JeXhEejZEakpRdjJxUTVzR0UzU0tGWDhWd0pibzdGUzlRUnc?oc=5",
+   "published": "Mon, 14 Dec 2026 08:07:43 GMT",
+   "score_parts": {
+    "recency": 0.977,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.593
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "パナ、３子会社を一体経営へ ２７年度、法人事業を効率化 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YMWxVS1FocFdLNUxMNzRtdDh6RVBFem9mRGNnQk1WMDR0NXpMVGY1S2kxLU8xQ2hGNzRPMHlrdGFBVm56N1dwUjlRekg0MV83MEcwV05HbjlsekpkTmc?oc=5",
+   "published": "Mon, 14 Dec 2026 08:09:26 GMT",
+   "score_parts": {
+    "recency": 0.977,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.593
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「旅好きが選ぶ！日本の水族館ランキング2018」が決定！1位は「沖縄美ら海水族館」、トップ10には九州からもランクイン！ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJZWdhTTdlOUdZWnhQMmhvWXFIM0tUeXNETlpaSERKdFdrX002ZHdUVVA2Z1VvRTI1TU1sdXlNcnl5TGxzTGRBX1BsSHBBQUsxSFVlRmdEcHNLSEZQZjZxNjZTUFdVZ9IBa0FVX3lxTE9FNUx4VHR1NlNnbllWQ3JhMDQ1TlZEeFZjeDhCX1RUcE95bFlicUpXWmlnbC00S0pzZmlJSHExTDY2RHNpOWxpUzhYZndVRmZzdWEteFp0ZmNwWGtva21pcllzc2JpcVY1aTlz?oc=5",
+   "published": "Sun, 13 Dec 2026 23:05:59 GMT",
+   "score_parts": {
+    "recency": 0.789,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "全日空、来年１月サーチャージ過去最高水準 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuanlMSDFCdXdsOFp0NGJPWmF0QUJSblZhcnVkWkZKTFB2am1fX2MxOTdWcFFRZDZRUHBHd2I0NWZzaHFjQ1NwM2wydUJueUQybHhVOEhzWG5HMEE2SlE?oc=5",
+   "published": "Mon, 14 Dec 2026 07:08:42 GMT",
+   "score_parts": {
+    "recency": 0.956,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "空飛ぶクルマ、２８年度にも 大阪、官民で新組織設立 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12MG84MnVlYnN3aEo2bUtfTldGeF9yWXU5Ym82TW5QOFdSZUUzWHpCdEJGNUtpYWYwRWcwSF9KcjlUUHZvcGFvREV0R1I1Y19XVURQQm1fVkc3cEdaVnc?oc=5",
+   "published": "Mon, 14 Dec 2026 06:51:38 GMT",
+   "score_parts": {
+    "recency": 0.95,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「ＶＩＶＡＮＴ」が興収１０５億円突破 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84MmVNUTFVLUFFVGRRZmFaRFhscWJWaTVFZlVBRk9EZEtTYmhWLXBHd3YySmRYblRrOHJ6cTA5aGJzd3FBS3l0eU1FYXlWWFRiUEpOd2x4Nmo4R0xvaHc?oc=5",
+   "published": "Mon, 14 Dec 2026 06:00:46 GMT",
+   "score_parts": {
+    "recency": 0.933,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "常陸宮さま脳梗塞で入院 宮内庁、会話できる状態 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Sb2FtanRzNEhkemxpNndhWE1VSU5pUlA3Zl94M2dJSXhRbHBaR2ZIdTZ4OUVKUm10T2NlN25iWUFoYTNsdlp3TkVMZEYybVVETDdXdnM2MnlHUjBUNGc?oc=5",
+   "published": "Mon, 14 Dec 2026 06:03:15 GMT",
+   "score_parts": {
+    "recency": 0.934,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  }
+ ]
+}
