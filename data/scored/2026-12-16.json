@@ -8,232 +8,232 @@
   "novelty": 0.1,
   "threshold": 0.35
  },
- "total_items": 86,
+ "total_items": 196,
  "candidates": [
   {
    "source": "google_news",
-   "query": "沖縄 旅行 割引",
-   "title": "ジャングリア沖縄、県民向けの割引やイベント連発 観光客重視を転換 - 日本経済新聞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UTk4dWxmV2pSSmQ2cmE4RS1JME0ya19SRkFwQ0N2RWd3aVpvMkxjM0RRU2cxX3JIU0ZKLU9KMEZBZkRLODM4ZXNvLTlZN0VQUWY4MTZVUHl5VEpsNmZ6NEdYbTd6Wm9LVHc1WQ?oc=5",
-   "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+   "query": "沖縄 観光",
+   "title": "【ロワジールホテル那覇】大晦日はジャズライブでカウントダウンを華やかに。元日は沖縄の伝統芸能や餅つき体験で新春を祝う。沖縄・那覇で迎える特別な年末年始イベントを開催。 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hYXdkU0JibFRLYUVna0w2WWgtRnZLUTNzU3pZUjNEaDJva0s2a0JVdElwSDU4T1dKSW9CZUVBT0NoYXk1WmFRQVJ3cWc4WWtvQl9fWUlaZDUwZjluMnc?oc=5",
+   "published": "Wed, 16 Dec 2026 06:59:28 GMT",
    "score_parts": {
-    "recency": 0.601,
-    "engagement": 0.0,
-    "keyword_hit": 0.75,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.63
-  },
-  {
-   "source": "google_news",
-   "query": "沖縄 イベント",
-   "title": "【FC琉球】「天然芝が優先。既存イベントは無理」陸上・音楽ライブを市外へ追放し、J優先を明確にした答弁に唖然。新スタ費用を補正予算案から削除する動きに発展した沖縄新スタ計画をゆっくり解説 - YouTube - Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85clJrVTU3YTVISk1aR3l1RlZyWmlrd1podFhGZXdxdndDNkpNZVNtVlZxblVMVHlWOVNF?oc=5",
-   "published": "Tue, 15 Dec 2026 09:07:28 GMT",
-   "score_parts": {
-    "recency": 0.874,
-    "engagement": 0.0,
-    "keyword_hit": 0.25,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.612
-  },
-  {
-   "source": "google_news",
-   "query": "美ら海水族館",
-   "title": "沖縄美ら海水族館に気仙沼市のキャラクター「ホヤぼーや」登場 - NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92eW96YXF2dXdNZjl1Mkt1Q2YyVW5Tbkw5aFFmTlRkNGJId3V4T1NUdlJiRkFPaVFoNkVSWE5hZDBUVHRsM0VmQUdlWEc4RkcwOE91ZGxhcEFxZ180NHBZ?oc=5",
-   "published": "Tue, 15 Dec 2026 05:35:41 GMT",
-   "score_parts": {
-    "recency": 0.801,
-    "engagement": 0.0,
-    "keyword_hit": 0.25,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.59
-  },
-  {
-   "source": "google_news",
-   "query": "沖縄 イベント",
-   "title": "道の駅「蓮如の里あわら」で年末年始イベント開催 - 沖縄タイムス社",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91bzZwejNyV0N4S25OU2k3NERfZEtCRVZCV1o3TUpnTEROX3VtN0E0ZTVjeXF4V01IQXhmU0dfY25qYlhzUUJMTFNSaHJDOUtiSHlUUmJsa0RUWFE4d1E?oc=5",
-   "published": "Tue, 15 Dec 2026 01:00:00 GMT",
-   "score_parts": {
-    "recency": 0.705,
-    "engagement": 0.0,
-    "keyword_hit": 0.25,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.561
-  },
-  {
-   "source": "google_news",
-   "query": "沖縄 イベント",
-   "title": "＜画像3 / 3＞祭の熱い3日間！ 沖縄県浦添市で「第42回浦添てだこまつり」開催 - ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ucmdyRWNMZmpXc3F6QW92NU9Pd1NjUzFjZzdPQk1sQmZwVmFod2FxVTVEcmhDWXJsWkItbzVZaG50WTg4dkN3MHgyUEw4VS1WaXhPZkhCQ3lMVlJ1SEM3WmxCN0dZVGxCbzVJ?oc=5",
-   "published": "Tue, 15 Dec 2026 08:42:14 GMT",
-   "score_parts": {
-    "recency": 0.865,
-    "engagement": 0.0,
-    "keyword_hit": 0.0,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.56
-  },
-  {
-   "source": "google_news",
-   "query": "沖縄 イベント",
-   "title": "当初報告、イベント内容は分からずと防衛相 - 沖縄タイムス社",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPcFRUSEF1ZGpxVjJfTGJSOXRJTDdld1JGTjRDYU5zNnl4Z0ZXTXF6LURWTm5sTTdrMVZsQmx0bUpKMkxIU3NwbzUwa2R2SzBMNUx6d3BoOEdsUWFsVFE?oc=5",
-   "published": "Tue, 15 Dec 2026 00:28:49 GMT",
-   "score_parts": {
-    "recency": 0.694,
-    "engagement": 0.0,
-    "keyword_hit": 0.25,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.558
-  },
-  {
-   "source": "google_news",
-   "query": "沖縄 旅行 割引",
-   "title": "特別価格キャンペーンを実施！ジャングリア沖縄 「年間パスポート」【ジャングリア沖縄】｜Infoseekニュース - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92OXlLQ0dBU21HR1g1TldqVGRab3djMmNiZWVBeU56ekZwZ29hVlJ2UHVTQ3JaZFlfaU4yc01xYnEwek0yaHVrclVrajdzN3hKdmQzLXFBaWxRRG1Id2FKR2pzOWg?oc=5",
-   "published": "Mon, 14 Dec 2026 14:00:30 GMT",
-   "score_parts": {
-    "recency": 0.476,
+    "recency": 0.95,
     "engagement": 0.0,
     "keyword_hit": 0.5,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.543
+   "score": 0.685
   },
   {
    "source": "google_news",
-   "query": "沖縄 イベント",
-   "title": "電柱を撮影し30～50円の報酬ゲット 沖縄で24万本が対象、3月まで実施（琉球新報） - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15bV95QWdMSUkwWUlJNzRrSURjTm9YTGw5endZLVRzN2s4U2MwdVVJaUlOU0tycWtnTjZoLWt3T3NZOXhfa05YSkZxNGViRWJzODVOT2pJY1ViRVd3TnRtODZzWnVGZGI4Ym4ta2VfSGF3MllOZ0JOQUxCMmVNY0E?oc=5",
-   "published": "Tue, 15 Dec 2026 06:01:52 GMT",
+   "query": "那覇空港",
+   "title": "【速報】那覇空港自動車道小禄道路の工事現場で不発弾発見 自衛隊が撤去 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UZUlaRGVOQksyaDJkUjBsalA2QXl2Q1FUblJhQ1VXd2NKd29qSW9FcXlnRk9DQ2lwNG1EdVZfTzY4UW1pTm5qM1ZBQlVpdjFZMUVWeWJ4QmJzelh6RVE?oc=5",
+   "published": "Wed, 16 Dec 2026 06:26:00 GMT",
    "score_parts": {
-    "recency": 0.81,
+    "recency": 0.939,
     "engagement": 0.0,
-    "keyword_hit": 0.0,
+    "keyword_hit": 0.5,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.543
+   "score": 0.682
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "写真：【速報】那覇空港自動車道小禄道路の工事現場で不発弾発見 自衛隊が撤去 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMWxhTFl3S1FPVFNBTFVwWUd3OGhvVVRSNzdXTEFPLWxfdDF0UkV2eWVVZTd0RXNOZW4zY0pyMF8zR29ETmNGWGxiU2lzNGRTdnQwREpOTmxVOGtZYV93SnF1NjF3QQ?oc=5",
+   "published": "Wed, 16 Dec 2026 06:26:00 GMT",
+   "score_parts": {
+    "recency": 0.939,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.682
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "那覇空港で3人制バスケ熱戦 エアポートカップに観光客ら声援 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50dWVQMUpLQlg4a3dtX3M1YXk0WXlCWFk5N0VXaEtWbFU3ZTMyeHZyUGhJM3lOU09GcTRTMWdENjdETE5TSC1UXzd6ZnZ6cW1PQ0N5a2dlUXl4Y1hDMGc?oc=5",
+   "published": "Wed, 16 Dec 2026 04:05:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「お父さんのお墓に一緒に行きましょうね」 フィリピン残留の県系2世、90歳で初来沖 親族9人が那覇空港で出迎え - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uUVllVUxPaTB4emFxZkFxWmZDYUNmOFMtYURtREpsU0V6QnpqYmxHcjczdUF2ZnVQT3R6bTltR3h5OHNYWnNveklPTEJ0Y2Y1X3hLTFpSUjNMT0RQekE?oc=5",
+   "published": "Wed, 16 Dec 2026 01:48:00 GMT",
+   "score_parts": {
+    "recency": 0.842,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.653
   },
   {
    "source": "google_news",
    "query": "沖縄 イベント",
-   "title": "画像2 / 3＞沖縄の夏を盛り上げる！「全島エイサーまつり」のプレイベント・エイサーナイトが今年も開催 - ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYRUh4THFMQWNBa2dDRFBuOUM1d2FrYVRBdV9uNU5xLU5GMllzYkRLOXZJSnVUUDB6MUk2bUxpcVNvSENRYkxqVDk4S0hEYmVocklZUFZaYzhWNWVNc21FdGFkOENVeEFXSVE?oc=5",
-   "published": "Mon, 14 Dec 2026 21:20:14 GMT",
+   "title": "沖縄で12月19日・20日開催！今週末行きたいイベント5選（ウォーカープラス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZclFZU0FBQ2Q0QWtjUlpzS3hWRDhUNXdoMmFqMlhBTkZOdHBLNXhhdHlEeGV1bFVWY3RINGNRcnk3dVU2eWZ5Zm9VajdaZFNjbHlmdl9SWjR6ZU9KWHp1MzNsQmJZektIRl96Z3paaWVoU1dOWndRRFh4V2ZfRFU?oc=5",
+   "published": "Wed, 16 Dec 2026 08:30:00 GMT",
    "score_parts": {
-    "recency": 0.629,
+    "recency": 0.982,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.539
+   "score": 0.645
   },
   {
    "source": "google_news",
    "query": "沖縄 イベント",
-   "title": "首里城に響く歓喜の歌 「第九 in NAHA」プレイベント 1月に本公演 - 沖縄タイムス社",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RbzlfNTFVNlN4Ym1jOVFEY2xQTDlwMUl6dnM4U04wUTAzSUVJSGFyanFnQWlXU2VqVzhvVkJ5dFA5Z3FMejZDQ3NoSm5Od1RKNVBfQVlQdk9ueG83d3c?oc=5",
-   "published": "Mon, 14 Dec 2026 18:57:00 GMT",
+   "title": "認知症当事者の「困り事」知って 東京・町田で疑似体験イベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zWTMxQk1Zdkpkdm85NmdIa1BJdS1SeEh1MW5kRzEwWG5FdGtEakJzTHMxQnVoMlVrbmlyeGR6NlN5WVZXQ3JLd09kTzFUakhCTzRoSWQ1Z2tfYy10Y2c?oc=5",
+   "published": "Wed, 16 Dec 2026 07:08:05 GMT",
    "score_parts": {
-    "recency": 0.579,
+    "recency": 0.953,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.524
+   "score": 0.636
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港で３ｏｎ３ 金城氏のシュート指導も - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vU3FMNGhDeWJ4Smg1ZjY2eXA4S0t1c2V1cUVTYmx3dkNJNkM1bDlFTEdYVXdDMmpkQjBBTk04NVNHd3pHUWFxT0V6bFpxSllvR3g1d3p1OXk?oc=5",
+   "published": "Tue, 15 Dec 2026 21:00:44 GMT",
+   "score_parts": {
+    "recency": 0.743,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.623
   },
   {
    "source": "google_news",
    "query": "沖縄 イベント",
-   "title": "＜画像9 / 20＞ふるさと大好き！HYが地元沖縄で初イベント「SKY Fes 2011」開催 - ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMW5qN1lwc3R3X1ZlYWZXT01TWkFrb01lNEdTaExUeXFhdjVlcFRkNDB2cTRFTFRxbVc0QWdlOEEyMmtrbmdkQU5CTjY3aGdsNkdhYURmOWtIQ0NSZHVoMEZlTTgxODU1?oc=5",
-   "published": "Mon, 14 Dec 2026 18:56:25 GMT",
+   "title": "１２月２６日から焚き火で楽しむ冬のアウトドアイベント「タキビメン」を開催！ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BaVkwYU5hd3h6WUFWUUFOVlU5X28wS3RxbjJPMGxjM2JDa0p5T241dTY3Q0gxQ3NpSjJPOXZqS3hzdnZ2UG1jdWEwS01oYzhYR2pkME5CYlpvdW9fVWc?oc=5",
+   "published": "Wed, 16 Dec 2026 05:00:00 GMT",
    "score_parts": {
-    "recency": 0.579,
+    "recency": 0.909,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.524
+   "score": 0.623
   },
   {
    "source": "google_news",
-   "query": "沖縄 レンタカー",
-   "title": "ブルーシールアイスに、沖縄ならではの食材を使ったメニュー。沖縄県の人気PA「中城パーキングエリア（下り線）」の魅力とは - ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUlVOFA0ZE5GU2NnM0k5ekFVbTRfVUNCM2pHZmFvYUJldGV0a0d2R2dNWWwyOGt2bGFfMFJ1c3BPdHd6SF9tRVAzMGQ4QlFDSWlQOWJUaFFGVnVJY19XSngxaXp0ZURKWkpXckpXLUg4UGlzUm1kR2JFYnZQYU1NSHFsVHp5LTFham9JWNIBiAFBVV95cUxPV0ZsUW5NaE94OFVWMDd6blhTOW9May1sNThWcjZ6XzIwR3FLSUw3d1hYdU1qckZsOXUtRFRjZXZkMTNERjNUUzJQZDktZTMwbVM5VnB3ZHBmZlI4QTFsSVZzUzZRdWRuRGJjMUFYTmxFQXFDVGJYMWJ2UmFpR0lrSF9kZ0ZUbnpf?oc=5",
-   "published": "Tue, 15 Dec 2026 02:39:36 GMT",
+   "query": "沖縄 イベント",
+   "title": "護得久栄昇らとお笑い劇で「脱炭素」学ぶ 与那原町のイベント盛況 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6N2UwS0ZWUkxldEphYzVkc2VDMDI5d1ZjclRpNGxWRmcta1l6ZVhXMG83UV9xLURibk5yYmZrd1hGdHNpT21HcldKWUlNRGhYNlNlMnZTVi1YcmlHWXc?oc=5",
+   "published": "Wed, 16 Dec 2026 04:47:00 GMT",
    "score_parts": {
-    "recency": 0.739,
-    "engagement": 0.0,
-    "keyword_hit": 0.0,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.522
-  },
-  {
-   "source": "google_news",
-   "query": "美ら海水族館",
-   "title": "画像12 / 18＞【コロナ対策情報付き】沖縄美ら海水族館は神秘的な絶景も見どころ！ジンベエザメにイルカショーまで楽しみ方を徹底紹介 - ウォーカープラス",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1melVwZWloc2xDeVpNWHdjS1I5bV9McWIwbTVjM0hDWS1LSUtibkU3Vzh2bVBWNUZDQ2R4Sy1sQ2JTZ3pzb3RpNVZULWNOdmRBV0VUdnU1MFFYN2NxbzJoMWVXcjhyWjFvSkZmaEF3?oc=5",
-   "published": "Mon, 14 Dec 2026 18:30:38 GMT",
-   "score_parts": {
-    "recency": 0.57,
+    "recency": 0.904,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.521
+   "score": 0.621
   },
   {
    "source": "google_news",
    "query": "沖縄 イベント",
-   "title": "震度1 沖縄本島近海 2026年12月15日11:20ごろ 地震詳細 | 沖縄のニュース｜RBC 琉球放送 - TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHJqOUtzYmhRZlA5U3VxbmwzZG5kQk1wOXkxbjIya29GenBidzZoaS14YmNock8tcVQ3V0lWalp0dTVQa2RDX2Y4bElDNEFoX2JQVE4zTGQ4UHRxbUVDN05PVlVIUkpJeW1KUVp3SkpSSG1Vclc4M2RsU1NhWUNmRkE3M2tibDQ?oc=5",
-   "published": "Tue, 15 Dec 2026 02:28:05 GMT",
+   "title": "大阪電気通信大学がメタバース空間で「新しい学び」を実践！学生企画の音楽イベント「オイクラ！」を12/18開催～基礎から実践、そして社会実装へ。デジタルゲーム学科の挑戦～ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpQzBhci1NOE5SRVBxYmpDZkZTLTlCa0JlMXhwZlpxQ2t1N1JaT3czR2tyM3YxZm9QN0xyZVQ4OWJaSDJ3OHZSSnZrUnNvOG1FRFVpb0VLeVpuRzhCcnc?oc=5",
+   "published": "Wed, 16 Dec 2026 04:08:40 GMT",
    "score_parts": {
-    "recency": 0.735,
+    "recency": 0.891,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "久留米工業大学が共同開発した自動走行モビリティ「PARTNER MOBILITY ONE（パートナーモビリティ ワン）」が久留米市のイベントに登場！ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RaGRlY3BnQS0ySWVlMko4NC1VREw5R3R2MlBYMWo1MGlVcVZoX0Myc2luY1dUd3dUbnpYb25YODFSSEtqYk5UdWZfODZDajFvTE9xZUlOWUwyU2dBaEE?oc=5",
+   "published": "Wed, 16 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.857,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.607
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「HIS初夢フェア2027」12月17日先行開始！沖縄・札幌3日間19,800円〜、最大10%割引クーポンも - トラベラーズナビ",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Z3pqX25Rdng4YzNmT3U5YUE5WW1TZ05PNlZyWEFrV0N0RGIwMmNtbkplcEJyY2paQmRneTNrdDF5OC1VeHIxRkQybkNXN0JEM3F1V3lCOGtoWUFN?oc=5",
+   "published": "Wed, 16 Dec 2026 08:23:19 GMT",
+   "score_parts": {
+    "recency": 0.98,
     "engagement": 0.0,
     "keyword_hit": 0.0,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.521
+   "score": 0.594
   },
   {
    "source": "google_news",
    "query": "沖縄 イベント",
-   "title": "震度1 沖縄本島近海 2026年12月15日11:20ごろ 地震詳細 | 福岡のニュース｜RKB NEWS｜RKB毎日放送 - TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeGl1dG05MlJkWFc5VE1mXzZrbVpmcUN6M3hlZDN5ZEtiRG9yZ3IxczhVbFdLY3hlLVhZRXFNREVtUTkyT09HYThLNXhzNUhfLVFGOHByQ3lmLWRaX0RjZFpzaFJYVHJEVGVXQ1RvRHN2NWl6bm9jeEt6MnN2akdBa1E2ZDA4X2s?oc=5",
-   "published": "Tue, 15 Dec 2026 02:28:08 GMT",
+   "title": "《タレント活動再開に追い風か》上原多香子 プロデュース業だけじゃない…沖縄市議が明かした“意外な近況” - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96bTBidUtFTHlZbkJ6M0N6S1cteVRWZ01faDdxRlBDRWM2QmFPajN6NEo0Z0ZLQTVoekNlQm03TlpucnpIQTZiN2o2eDNPaTFGR09pYVpJT2NsNm5EM1I3NHl6SzBaZWlaUWxfdWFrc1o2bDg0QThJc3o0QQ?oc=5",
+   "published": "Wed, 16 Dec 2026 07:54:33 GMT",
    "score_parts": {
-    "recency": 0.735,
+    "recency": 0.97,
     "engagement": 0.0,
     "keyword_hit": 0.0,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.521
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "［人事］沖縄都市モノレール（1月1日） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zR0ZkVWRsUUhKSkZKcUpWbVhFYldVY0cxNHcySjk2RS1kTHM2TnRhOEhab0x6TzlVdWp4VTZRcFNWTENoTFc1RHFmYVpvblJTLVF1aTFjVVR5X1lKYnc?oc=5",
+   "published": "Wed, 16 Dec 2026 07:47:00 GMT",
+   "score_parts": {
+    "recency": 0.967,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
   }
  ]
 }
