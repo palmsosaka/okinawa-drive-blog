@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-18",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 242,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄がついに年パス導入、89億円の赤字も「満足度はおかげさまで非常に高い」運営に聞いた“狙い” - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sb3VoalNuY3pVbWtlaWtWM25wYkdvMHRCM0tNWlNBR3R3SVFhcWpXWkh5VVFVaUwtd0VRQjBFTXlNYkNIWUcyLUNieUYxWnhjWGRqbHg3UU42cWUzVktoSDEyN2lieDB2OHlfYzdfcVNuYk5OSXpldWV5YzRURFE?oc=5",
+   "published": "Thu, 17 Dec 2026 22:33:43 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.691
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "《ジャングリア沖縄》89億園の赤字も「満足度はおかげさまで非常に高い」“年間パスポート”導入で県民リピーターを開拓、運営の狙い - 週刊女性PRIME",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsNVE4dE1Ebmt1alFwcU5GV29lTHlPVHFSek1ZZWdXd1NPN3RTMU9lTm9Ub19oR0taOWI4bXBkX29GcmpJb3NBYzBIeVE4Nm8?oc=5",
+   "published": "Thu, 17 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.691
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "89億円赤字のジャングリア沖縄 年パス導入の狙いを聞く (2026年12月18日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeHladFhrZ1ZmQ0pNODdJTkxhMFk0Y1ZxN3RndEdLRy1rN1N5ZVRyQVN4RzJvNHhqeDZBOGZ3UHBuSDdKUVcwMk5nNEFfZDUzYl9WYVphcHBvV1J5T3c?oc=5",
+   "published": "Thu, 17 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.691
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 旅行 割引",
+   "title": "ジャングリア沖縄がついに年パス導入、89億円の赤字も「満足度はおかげさまで非常に高い」運営に聞いた“狙い” - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CX3g5cVdQc3h5UWlJT1BYSE5ld3RKV0lYTFRvcUMzLXdGWjBYTXFQNVhTQmttZE5ENmpWSXVIRHZ4Y1dndWNRVEVIZGMtcW4zbXJ5TmN1cWt3czB3WlE?oc=5",
+   "published": "Thu, 17 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.691
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "国内の特産品を那覇空港で販売 きょうからフェア - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ramFucUFadWZvSzZMbWlXWjR4TkVlY2FiZzdvN2QtaUhqSl9Obzgyd0x6d0trQjlxUG9CMXZENEhRZnlzWG52aTkwZzAtUW5rYkNGbmUzb2FDRVdsZ1E?oc=5",
+   "published": "Thu, 17 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.668
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "アリアンサ創立70周年祝う＝リベルダーデで記念イベント＝サンバから沖縄民謡まで多彩に - ブラジル日報",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KMGoxTVZPRkFLaEhNd3l3LXJGcGtQSlFydjIzWXVWMXNXMU1OV0hWWnpNNGdqemQ3S0d0c1RFTXl2ZXBnQ3JPRzJMN3ZzbkZ4MGtMejJYd05NUDZtSE1IeTdGUQ?oc=5",
+   "published": "Thu, 17 Dec 2026 21:04:48 GMT",
+   "score_parts": {
+    "recency": 0.939,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "画像8 / 18＞【コロナ対策情報付き】沖縄美ら海水族館は神秘的な絶景も見どころ！ジンベエザメにイルカショーまで楽しみ方を徹底紹介 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwV1dxTHBZRUNNTV8wVU9QalNnWEdHeUZRR20zUzloWmtJbE91bWY4cjY1TkNxWlhiWFU0eVkxeHpTcEdBRDlrTVUtREI4bnl4clNNenJSTURQbl9UNmdhLUhYV3lLZ0d6S0c3MUxR?oc=5",
+   "published": "Thu, 17 Dec 2026 20:13:15 GMT",
+   "score_parts": {
+    "recency": 0.921,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像3 / 3＞家族そろって楽しめるフラワーイベント！沖縄こどもの国で「花まつり2019」開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rQXQ4X3dPb1FwSVo1ODRaNmNIUXBtSGJEZTY0MUNhTF9pOWhtMngwMjRuZUo4T1VyYjdMQmJpRWxETnV2LS1FSy0zQlZ4N1hOVnJma2FidWlzVnNrVjBsREMyZnZqeU1Rd25z?oc=5",
+   "published": "Thu, 17 Dec 2026 19:40:59 GMT",
+   "score_parts": {
+    "recency": 0.91,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.623
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "＜画像10 / 12＞7月25日オープン！「ジャングリア沖縄」のレストランで味わえるグルメを先行公開 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNHRfbzJ6QmdnYmk3anI1b1hmQ3F5dlhOMnp0SHI3WHpOWFl5akN3R1p4U0VLOXJXSUdvZlNwTU52d3NkNzZwajB0SUFVVVFwQW84Rm1tRmstS3NuZUV5UXl0X1YycEhtUk9adlNB?oc=5",
+   "published": "Thu, 17 Dec 2026 09:08:55 GMT",
+   "score_parts": {
+    "recency": 0.691,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.607
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "画像12 / 18＞【コロナ対策情報付き】沖縄美ら海水族館は神秘的な絶景も見どころ！ジンベエザメにイルカショーまで楽しみ方を徹底紹介 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1melVwZWloc2xDeVpNWHdjS1I5bV9McWIwbTVjM0hDWS1LSUtibkU3Vzh2bVBWNUZDQ2R4Sy1sQ2JTZ3pzb3RpNVZULWNOdmRBV0VUdnU1MFFYN2NxbzJoMWVXcjhyWjFvSkZmaEF3?oc=5",
+   "published": "Thu, 17 Dec 2026 16:45:18 GMT",
+   "score_parts": {
+    "recency": 0.849,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ジャングリア沖縄、団体向け貸切パーティープラン拡充 最大500人の貸切に対応 - 株式会社旅行新聞新社",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GdnBzd0c2OExlNkdlUE1mSDByYzBRdDA2QVQzQmt0c2U1UDdSSER3dzVGUkNBeDlWSE8yeDh3TTFDaThQa3owZUVsOUJLUQ?oc=5",
+   "published": "Thu, 17 Dec 2026 07:57:03 GMT",
+   "score_parts": {
+    "recency": 0.666,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.6
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像5 / 20＞ふるさと大好き！HYが地元沖縄で初イベント「SKY Fes 2011」開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oVlpJZmxaWS1ERUhEaWYtVEc5anRqWktMbXdwUzdmYnBGX2VBMWFFanNlaERFRXFHU2dYM1VfWkVFLU1RQ2ZKM25QcGtsRHhNeElEbXNqWFhDODFWdUpELW0yUmZST2dq?oc=5",
+   "published": "Thu, 17 Dec 2026 15:30:47 GMT",
+   "score_parts": {
+    "recency": 0.823,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄訪問の韓国人、7割がレンタカー利用　オキレン割引 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHBMVVRFYnRkRlp5UTRHdGM0a2preENlZlhuSkE5dnBGU2ttRlNNYmU0V2h6MDFPNk1hX1NxVTJRSFpIRGRGSGkxY1dkSkZIZjRUVFc1bWZfbGFUWHFhOTRISTZQTG8zTDBOOFd1QW9NaVFYdk41QUhKcDlXcGhXdVZn0gGWAUFVX3lxTE9rVUJhdHFEX1dnX3pXamJ4bGJFMDRwbVZqVHhqU2pySTQ1VENTWWl1Ny1NbEctTVNjSlFJZDN0M1BFOUl1Rnd2ZlU5V21PMGZkS0JWbnczZ2JJX3k2a1ZvbWNjbmt3WkJLaWR0T3JLUXBIbHp0a3YtNHVEV3p2VDlXTThMaVdLV2wwbHYzS3JxaTJybnptZw?oc=5",
+   "published": "Thu, 17 Dec 2026 07:05:00 GMT",
+   "score_parts": {
+    "recency": 0.648,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像2 / 10＞ジャングリア沖縄の新大型ライドアトラクション「やんばるトルネード」が4月29日に登場！ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02RVE0OHltb0hycTNaRWcwVnNnMTVRTDdLN2VJWUN4ZmJBaGlhSHhRNjZpaU5aSnUtSS1Wd3czcFlGOG1MMUN2YW1rSnB4clpLdnU5dEQ0bXpEbjZfWTRxbGRYS3ZPalB6TkdqWGV3?oc=5",
+   "published": "Thu, 17 Dec 2026 05:40:23 GMT",
+   "score_parts": {
+    "recency": 0.618,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像11 / 21＞沖縄初出店も！エンタメ型観光商業施設ハピナハの全容発表 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zS0hGVXpyc1VjWWZMekZxX2wzZV8zQ1FZemsyeHpVZ1NZOVpKMmhoRjZuWHRPeXFsMGUzbXh2bXphcU5pbERsTXExaFZjOXdnSmxfYVVGSzJWT21hUnFTZnk5d3k0V3hH?oc=5",
+   "published": "Thu, 17 Dec 2026 20:54:56 GMT",
+   "score_parts": {
+    "recency": 0.936,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  }
+ ]
+}
