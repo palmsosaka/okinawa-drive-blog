@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-19",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 240,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "県博でクリスマス公演 25日 夜間イベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NUdqbzJBcDFBWURJUUJyQXV0YXpZTlpPc2V0amlzYzZLOEZnaGI4QU80WEFQWUpzV1BwQ0xBSzM1enQ2SWwyRkJjdWhFUmRwWHNZU1VUU2VoSG5oY2c?oc=5",
+   "published": "Fri, 18 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.619
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄が「年間パスポート導入」へ 運営に聞いた「狙い」は (2026年12月18日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeHladFhrZ1ZmQ0pNODdJTkxhMFk0Y1ZxN3RndEdLRy1rN1N5ZVRyQVN4RzJvNHhqeDZBOGZ3UHBuSDdKUVcwMk5nNEFfZDUzYl9WYVphcHBvV1J5T3c?oc=5",
+   "published": "Fri, 18 Dec 2026 10:55:15 GMT",
+   "score_parts": {
+    "recency": 0.728,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "若者のブレイクや海外挑戦の一方、レジェンドの退団、死去も… 2026年の沖縄スポーツ界を回顧 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwYVd4VV9tVm9ncXF2Qm5XbU51Q2JyMFZZQjVSLTRrOFhSYXQ4ZS1sRHBDM2hHeFhmbnlRNDZ4MU5KUVdqOGRyZXYtaDBCdGRwSFJLSHoxVGZUUzVETXF1VVB4ZVJlX1U?oc=5",
+   "published": "Fri, 18 Dec 2026 23:00:00 GMT",
+   "score_parts": {
+    "recency": 0.979,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【写真・画像】沖縄のジャングリア支援に名乗り 「複数の企業が」と商工中金社長 | | 全国のニュース - 佐賀新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zWF9hSFRXUlA2Nk9iOVJ6eGxMZ0FtNnA3djVOdVJvU0MxZjU2bG1WRFRrZGJlUTEwUkRGY2dBWXVrbl8yTjFKdVYtYjFkSUxmTTNOakwwUUJucmktQ3NiVGNac2c?oc=5",
+   "published": "Fri, 18 Dec 2026 05:02:52 GMT",
+   "score_parts": {
+    "recency": 0.605,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.582
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "職場の忘新年会、低調６３％ 働き方多様に、意識も変化 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qN1JoQWVWTWZ5YUFyQ1BxeHRWaUhZV29ZZXJQRV9sazBHeTBZTE5KOWZCQ0l2WXpqQ09rb3pOTm1ZSzNvNDRqdWdpczdQN0JzSVhSSG1HcG13WUFKU2c?oc=5",
+   "published": "Fri, 18 Dec 2026 20:51:37 GMT",
+   "score_parts": {
+    "recency": 0.935,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "夜のショーなど団体貸し切り新プラン ジャングリア沖縄 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83NjNCRXFrY1VGZ3FLeUU3OEhEMk1qWGpNUmdjalRBWDlBZE1fRzlzSHVXdy12RHZlYm9RSE1PMzB2QXUweFh0dWVXMy04cXZJallETGpIT3REUGozU3BCSlR3?oc=5",
+   "published": "Fri, 18 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.917,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.575
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "物価高対策など明記 振計改定向け県振興審 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxQjZMNVpVdTVwSndBQWwzU19XNExmRm85U1Q3cDY2WnRSVkVqNGlEdjE1V20yRVJEcHZYb2I4bElkY054c2FsUElUMXV4dHRwS1YwMW5Bc1lKTkNrdEE?oc=5",
+   "published": "Fri, 18 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.569
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "モルドバと沖縄 「友好築きたい」 駐日大使が来沖 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fX3dKSmZJN2hCemRNZHZPQUpybl9WX0JtYks0MGt0R1NQdy1GNkFaN01WVzV6RnpEc1Jva1M5ZXpBM2hyc0tfTURRelljQ0dSNE81bTFvR2hhbGQ3cFE?oc=5",
+   "published": "Fri, 18 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.569
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "沖縄戦体験の平和劇に あす 糸満の祈念資料館 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Bd0stVkdLc0lDeHhralk5TDBKdzNGWUNUSWE5cDM4dFdoTlljZDNxeWhUOV9xVWZENmI4dWdhTTNsaV9RREhETU5PRk9lSUI5dlpKLS02SjRpREJBOEE?oc=5",
+   "published": "Fri, 18 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.569
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "Wウイング沖縄 初優勝 県クラブサッカーU13 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HcGNZNDRFNGpKXzh6ZmdYVDVyUU1OX0l3dGhqSklUVjEtRF85VG9RV0lGXzRTT3FDTWdvR3YzOG5wMUYtMHJyNGNLaGxVX2t5dk9LejMweDh3R1AxQ0E?oc=5",
+   "published": "Fri, 18 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.569
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "奄美石材搬入 県に届け出 防衛局 辺野古工事で使用へ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qZFpvWm1sbFFvMG0tSG1pSXZaSTFwcVV0YkRBbGdhS2pzX3hXckxvYmxYLTJjb3pfWk5FRUlnX0pTUjAxRUxpbExUSXRyVkRMSlNMcmNZYnByZWJnWWc?oc=5",
+   "published": "Fri, 18 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.895,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.569
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "震度1 栃木県北部 2026年12月19日03:34ごろ 地震詳細 | 沖縄のニュース｜RBC 琉球放送 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR29JNGFBU0thSWNqSUJrR3RyUlJCVlZ3TjN4SmhyM0lmeXh1X0VvMnRaZlMtbnRCT2JacXYyTFZqUHZCRFlwMERlSlR5VjNEX3NMSGNxVHZlSy05eGZnaGo3MURKZVNfQ3pDb1U5VndsWExJTEZVVENScWlTSzFZeGpSUzZHMzQ?oc=5",
+   "published": "Fri, 18 Dec 2026 18:43:53 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "霧島国際ホテル 鹿児島ゆかりのパフォーマーが集結！大晦日・お正月イベントを開催 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05a0dfNjBZWWFHMEFoSzA3T3d3eVJXVVk1eXMtNV8xZUpGVG9pUFJlUWlKTmJOZFdITGZQUDFLUnR4cGhvb2QwSmJpNm9hM1lLbEQ0WUVRWjNzRS1SNFE?oc=5",
+   "published": "Fri, 18 Dec 2026 02:00:00 GMT",
+   "score_parts": {
+    "recency": 0.542,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.563
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄が団体向けパーティープラン…１人１万７６００円、屋外ショーは別に７７万円の基本料金 - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zNTFqemJuWWlKUzhHZ1JMQUxwSkhkLUFhWU1MdU1YUlctQXA2UHozaGFlM2o4SEtZc3BlZENCbGtlamlmSGNiLTFHSG1RSGpyZENjZ1NfR29TYVVOWnN0bEVJVHZsSmtxZDBDMmFmQk1NN29S?oc=5",
+   "published": "Fri, 18 Dec 2026 01:10:00 GMT",
+   "score_parts": {
+    "recency": 0.525,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.557
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "北海道医療大学が12月20日に「医療職体験ビレッジin苫小牧」を開催 ― 薬剤師＆歯科医師の職業をリアルに体験できるイベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vS0NCTzNzYnVxbHl4UHluUk00U0VvbzBBOG90RUNHSFVVR2dic2VQUl84Yy1MTjgtOGtmV1VidW1FMURXdE14ZjhxUzlTazg0SDRydkM4dGhwVXRXY2c?oc=5",
+   "published": "Fri, 18 Dec 2026 08:20:15 GMT",
+   "score_parts": {
+    "recency": 0.674,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.552
+  }
+ ]
+}
