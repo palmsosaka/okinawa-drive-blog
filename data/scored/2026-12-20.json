@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-20",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 215,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "自動運転バス 乗り心地体感 交通確保へ実用化目指す 石垣で市民ら試乗 NTT西が実証 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5MlR1MUlfb3l1bUh0YXFsSjU4akg2Z2FCVVljTUFRakt1Y2JQcDVrRGZFRGZ5dkNLQXZMaHZHS0UyWVZvNzM1YTlVRUhXU0JUSXFPZ2kwRXdBQXplQXc?oc=5",
+   "published": "Sat, 19 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.671
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "子どもの成長応援 タイムスビル 体験イベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pbHJ5a091MUU4WE44WnNMWk5MVE1QQmZzaWtUSjBjT0QzdDVBdmZhRDJfRGFnOVp5U0wyN0E2bTFxRGRVT21MbkN4MDItUk5lZDFSWXprSk1jOWlGbGc?oc=5",
+   "published": "Sat, 19 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "写真：子どもの成長応援 タイムスビル 体験イベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyekEwa0xMSmFTNFk0ZmRuTXFNdnpidXBxLWhPNUhvNzJhTHZhdkJZT2xjOERFZVdaSWwwS1N4OE4ydGpQNVp6TGliajBxODJCU2xxWE9QbXNhZ2M3STlBaEFnMlJ6dw?oc=5",
+   "published": "Sat, 19 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "星乃リアとは？沖縄出身・元アイドルから六本木RIOへ！LAST CALLで話題・初バースデーイベントまで徹底解説 - Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53eUFZbW42TXczNXd1U0VhaFVYNEQyM2V5VUZYOWtjak1yazk5WVgwRzNKdEF6V3Zla1JV?oc=5",
+   "published": "Sat, 19 Dec 2026 18:21:51 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「谷茶ベイ」をリブランド 「沖縄マリオット」に - 観光経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrWlR2WkhYcXJpRzZDZ0xjN2FwUkNPQjRUTUNMWXZrSy1hVlBhYk91eHdFbjR6QkZ6aU5iU2M5UEU0UEdjeXhxbmNTX29GVWZYZEhFUw?oc=5",
+   "published": "Sat, 19 Dec 2026 23:03:23 GMT",
+   "score_parts": {
+    "recency": 0.988,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "サウジ南部攻撃とフーシ派 軍部隊施設、発電所を標的 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsUFNUazZldzh6QW1rdGV3al9lQ3o2UTg5eERENmJaWXRyUkgwdzc5T0tBZUgtTWZiUHUzWktYbXlPZkJGa2FDQ1lvak4zbWNJcXg0alQwUl8wV0ZjMFE?oc=5",
+   "published": "Sat, 19 Dec 2026 20:59:22 GMT",
+   "score_parts": {
+    "recency": 0.945,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "観光共生条例を制定へ 防犯カメラ検討 罰則は慎重 宮古島市、来年提案目指す - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wWlFMbnNGeWFmeGY5UDNvVTBid3pKNjdYQklRNzhYY1E4NjhLUGZmWjAzZUVKdURESFhKR0dreTdNMTBEMjRvcE10YVBmdG1UNUdyaGFZYW9jbkMzb2c?oc=5",
+   "published": "Sat, 19 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "写真：観光共生条例を制定へ 防犯カメラ検討 罰則は慎重 宮古島市、来年提案目指す - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aR1RjU2hFbTR3MmttMlBsRlRIN3BrdWVvdUtTWG04ME9ldXdpYncyYkoyYlpFOXVUTmdqQUFCRVJ0MVloUkdfS1VwaE9vbm9GTk1pV1B6UDRTWGpxLUF5aXdjeUYzUQ?oc=5",
+   "published": "Sat, 19 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "メッシュサポートに30万円 生命保険協会県協会 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OVFY0N0dGVE9hRW1Hd2VTRmN1S2lrNVJ6WDRfN0Z4ajFtaE1oOENWenpMQ19nN18ySTB3cTY4OS1PTjctcVRTZnJEaGcwT2IxbnpUZmc3eGk4LUJNVWc?oc=5",
+   "published": "Sat, 19 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "写真：メッシュサポートに30万円 生命保険協会県協会 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQVzZkVkRRdXdSX05mMFY3bUtMSUMzSE0tMWJiOHFXX3d6dXBOZFJFcTBDc0VlQkxNYWJobndVd18wTEE5cS1ObVlsSF8zeHREWXRmcXA2QU9zSHVNSmUzRjkxazJzZw?oc=5",
+   "published": "Sat, 19 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "八重山の16窯元 作品一堂 やきもの祭り盛況 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KYWhWY3h0U0RXLXJrNkltOUs2azRERHNtQ05ER0pLYVZpd3FyRGJvZ2xLUDN3d0FKOWRHOG5faHozV2NCTHBNcVRzR3NnaW9USWpqVERYNjAzZmRrRFE?oc=5",
+   "published": "Sat, 19 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "［季節風］ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00d0F1cktKcVV5NmFYa3IxcFFlY3kyTG9Pd1BaYkhKV1FSeUhjN3FzZVJJaXh6RWxwS2FVd2lXTlZ3dWtVMFdnRVJmSlpDYzEtRGtRNkFQZ2Y0TVJjX0E?oc=5",
+   "published": "Sat, 19 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港ビルディングとハワイ州運輸局、連携協力の覚書を締結 沖縄/那覇～ホノルル線の開設に向けた情報交換も - sky-budget スカイバジェット",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TZGdxUWNaaDBkc0FlYm96TE93RzZEVnhlU1ZXRHBvZnFKMGJEUFNXSnZmUEotaW9vLUt5bUtSXzhmTXFsUDlpYWFINjA4dklkMmRjeGlaZVYzclU?oc=5",
+   "published": "Sat, 19 Dec 2026 01:58:39 GMT",
+   "score_parts": {
+    "recency": 0.549,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.565
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像2 / 10＞ジャングリア沖縄の新大型ライドアトラクション「やんばるトルネード」が4月29日に登場！ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02RVE0OHltb0hycTNaRWcwVnNnMTVRTDdLN2VJWUN4ZmJBaGlhSHhRNjZpaU5aSnUtSS1Wd3czcFlGOG1MMUN2YW1rSnB4clpLdnU5dEQ0bXpEbjZfWTRxbGRYS3ZPalB6TkdqWGV3?oc=5",
+   "published": "Sat, 19 Dec 2026 16:45:42 GMT",
+   "score_parts": {
+    "recency": 0.857,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.557
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像1 / 3＞南国・沖縄の春を感じる！｢第13回やえせ桜まつり｣開催中 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04RWI1ZDFLZkFxNkllcGo5cGQ5eXVMMzF0RmxyZlZDcFNEUFJfLWd3X3NTaFo1dXdxbDFKMnlQVS1jQXQzR2JTVFNaYWRzZEw3aHlXTW5uWWl2MFJGYWFKWUNxNGw3ZFRCTFdj?oc=5",
+   "published": "Sat, 19 Dec 2026 15:41:30 GMT",
+   "score_parts": {
+    "recency": 0.834,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.55
+  }
+ ]
+}
