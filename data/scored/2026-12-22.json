@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-22",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 199,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "沖縄 ジャングリア沖縄併設スパ 約1年の来場者数18万人余 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jZHUxdjBIVk9GQ2ZkMkZTMERPWGtIUGNWWFpBN2I2dVU2T0NReWp3SloyTDQ0RWZkeGNqRTNKTDBLbHoySjdGc0lvXzVYVHdEMlNzZ1cwbm90NnJldVdz?oc=5",
+   "published": "Mon, 21 Dec 2026 23:16:50 GMT",
+   "score_parts": {
+    "recency": 0.934,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.68
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港そばに不発弾、付近で迫撃砲弾も発見 小禄道路 沖縄 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LbUs3WGhlU0VFSU1ReDJTQ3JMRmFaRE9FWS1zak1vZDgzZzhmM1RCSU9NQ3hYU1hDdzNKXzhMRTdUTGpycXRQaGE3WmFjR3pGN2xyanhMWUNFNm1BUER3Nw?oc=5",
+   "published": "Mon, 21 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.865,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.66
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "那覇空港そばに不発弾、付近で迫撃砲弾も発見 小禄道路 沖縄 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xbzZfNnpta3VPU1lyNElpbE5lUS1lN19RZnhTMkcyOXkwLThoTVRxeC1CdDBKODFRZEs0Z2JYQmhaUHdINTdha09lbw?oc=5",
+   "published": "Mon, 21 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.865,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.66
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "オールディーズ楽しむ 美ら花ＧがＸマスイベント - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXRHJzWElER0VFaTVVZkxOSmtfMlpPanFhRXE0dFlIVkNJOUZOZGdGSUFGamNkTW1fWG1SdFZDeVRBQUtzREttZFNOYXBKWFgtaXhOZWdXQUU?oc=5",
+   "published": "Mon, 21 Dec 2026 20:00:15 GMT",
+   "score_parts": {
+    "recency": 0.865,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.61
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄県産品の販路拡大へ、2027年1月19日に展示商談会 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pTlhDSC1HV2twaDZ4a1lsSXQyc1FwemFFY1VXNEV6b2V3OWJuOVhMOG5HdmZNNzVWWWV0Q0JQYmRmZk5paGtF?oc=5",
+   "published": "Tue, 22 Dec 2026 01:00:02 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "五輪銅メダルの中井亜美選手、出演決定 沖縄初開催「プリンスアイスワールド」 2027年1月16、17日 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VQTNhSjhBRTJvYWRTUlA1ck9JSzJxeTNuaHEwNlc4clZZRUJZMnpkWmNNVEdXbXlmTVRxbXVMSG12ZTRONzIxU3dZRG9tNHh2djdlM0F4QjFlYXA4M0E?oc=5",
+   "published": "Tue, 22 Dec 2026 01:01:51 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖縄とフランスの絆：首里で琉球空手イベント！ – Quebee キュエビー - QAB 琉球朝日放送",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zUElrLVRRZnYtc214V2ZieHlkQUlHQmN6eXZmMkl5b2xodDM0a2VsTnJLMlVuRHdoTFQxX2JSMWp3ODkzci1CMFAxdnNNMlhNYkFaVUJ3?oc=5",
+   "published": "Mon, 21 Dec 2026 16:00:32 GMT",
+   "score_parts": {
+    "recency": 0.782,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像3 / 5＞【楽天トラベル ブラックフライデー】ジャングリア沖縄や美ら海水族館へ！やんばるを満喫できる沖縄本島北部の人気リゾート5選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mdG1lUFZTTGJBY0ZubGVYQUl4M2VSdGRfbjlTR2xrQXpWbEgyd2w2eF9hV3pPMktzWjBMa0NGUEp5azl5d05JekpwbkVIYnJMNGlUN2lwM1phaEd2TV9uSVJUMDk2c3RnZ3BiM2x3?oc=5",
+   "published": "Sun, 20 Dec 2026 23:29:00 GMT",
+   "score_parts": {
+    "recency": 0.438,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ＮＹ株式 ２１日終値 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94endVczdSc2ZFaHp3MVZmRFVNSHFITnZHN3lMeXZVcFJFbEJJVjlDVENONnBtLXVoQTQ5T1hWQTJTbW1icVFlMDJZV1M1OHNmNldqSElOOVhiX0FDdXc?oc=5",
+   "published": "Mon, 21 Dec 2026 21:45:55 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "Cocco初主演映画『KOTOKO』の塚本晋也監督、沖縄での初上映に感激もひとしお - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83YzVkNGZLQWhDRmY5ZGtRaTR6TmpCUzNNS2s5elFpUWh2a0NxM3gzVnk2eWJoU1VoSXEwcDR5Y2V1TkpjeVBMR25UTmRlUDFDSTNn0gFYQVVfeXFMTTRVa0V2b2sybHFlODJWV0Q4R0hubVg0UXc0b2VTVVA1S3VKakphaUkyYjhZQ1lsLVRhWEZXR3doVVVHQk9VSXg2em5IRlBLSmU5VjlsaTF0OA?oc=5",
+   "published": "Mon, 21 Dec 2026 21:48:28 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "正月用の田芋収穫に汗 沖縄・金武町の農家 きょう12月22日は冬至 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ySjh4blduUDlySkhRVzFkVndibWM4c0U3TW02QlduaWlFZHRPZFVLZDF6Z2NLNGNhU2pBZ0RRVFJUcUswLWhKRW5sM0kyNWhvMWxtejR1T2JJYVk4R3c?oc=5",
+   "published": "Mon, 21 Dec 2026 21:44:00 GMT",
+   "score_parts": {
+    "recency": 0.901,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "スカイマーク、神戸・沖縄/那覇線利用者にファーストキャビンの割引コードを配布 最大20％割引 - TRAICY（トライシー）",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tMG8xbGZXeFNxLVhIT3RIelBsMlpQTGwtTlk3c0hvenJpMU55RXBxaF9UbzlySVV4VklkbWZDalowd2tDNUhpcTJvZUZaQTVybWJwa0hnMA?oc=5",
+   "published": "Mon, 21 Dec 2026 21:18:53 GMT",
+   "score_parts": {
+    "recency": 0.893,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.568
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【沖縄の天気】12月22日から23日 沖縄本島地方・宮古島地方・八重山地方・大東島地方 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hYTg2OUtiUTcyYU5kZmREd1hrYTVCYUdLOWJzc2tQblAyYTduYkdkOVFyZE16TWVzQS1rdXJZUk9UN0lWeHA3S2dfbWQ1THAtV2NjSDhyd2t1eTZfeVE?oc=5",
+   "published": "Mon, 21 Dec 2026 20:35:00 GMT",
+   "score_parts": {
+    "recency": 0.877,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.563
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "山城知佳子作品 沖縄市で上映会 26日 トークも - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PT2I0NlZwajAyWHQ1UEN2RV9fbDB6YlF1ajRTaEhUaXNZZkR3MDVlYXM5UFU2ekFHUF84dVQyMjlad1gxZkZaLW1oTGtTV1o1M1pNR3c1M2g0LWNEbXc?oc=5",
+   "published": "Mon, 21 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.843,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.553
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖電工杯OFA第60回沖縄県サッカー祭りグラフ特集 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Eb1hNa0twb2tfaERCeWxEUjFtWllORXhOM3k4TjNFSWNBQkJCOEdkcXE4eHFmc2l4X1ZlaGxKazJlSnJtQ05UX2RyVmZyVWkzUzhLSmdqUWc4YVdm?oc=5",
+   "published": "Mon, 21 Dec 2026 17:27:07 GMT",
+   "score_parts": {
+    "recency": 0.812,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.544
+  }
+ ]
+}
