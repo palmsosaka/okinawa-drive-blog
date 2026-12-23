@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-23",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 218,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄のスパ来場者数 前年比20％から45％に - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YUHN1em03aWt1U2dxWHBaRXVFeEVUZHB4T1NmSERsOFNkQ1c5dmNxT2MxMGgzeHNibnNmQmFDN2pTUFZ2R2dyeE9TRFZsb2txSHA5QllsemoxeFdNRFZv?oc=5",
+   "published": "Tue, 22 Dec 2026 20:45:21 GMT",
+   "score_parts": {
+    "recency": 0.914,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "画像6 / 25＞「ジャングリア沖縄」開業1周年。待ち時間は5分の1、体験数は約2倍に改善…満足度9割のテーマパークが次なる成長へ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JeGlIaEpzVWlOUWg1RlJLcF9JRTdDY3QwZ1U5eHNUbDU3NUdoeXd1UDBCUVlvcS1ORkNpRlBEZXlJdEhqQjZMWjVpLU90SzlHZXpBSGltWXhndm0wWkpQVGowZFRua0Y2YXkxZFdn?oc=5",
+   "published": "Tue, 22 Dec 2026 14:54:44 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "八重山方言を次世代に 親子がイベント参加 - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSRkVTMy1EOGlNTnR0UnMtS1J1czJjWkRwaTUwRnB1azJiNHpmUnhmV3d4MFplX2NBenZtWXNrMHRtcXNGbUo0NzBrdWRGWDduTFJ0cGVfMUk?oc=5",
+   "published": "Tue, 22 Dec 2026 20:00:17 GMT",
+   "score_parts": {
+    "recency": 0.899,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.62
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "＜画像5 / 20＞沖縄美ら海水族館が4年連続1位に！行ってよかった動物園＆水族館トップ20を発表 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1V2NZZnNya3ZZQnVlN054M0twQ1BtZmtmMW5UV0lsd2tyUmJpcUxqTTdfaUFzaTZnaUpUYUNLVTdPWlVIalhNOFBUaWlLckc0RjlncmlmVWw4SGN2elNWck5XMW1mUXFm?oc=5",
+   "published": "Tue, 22 Dec 2026 19:01:57 GMT",
+   "score_parts": {
+    "recency": 0.878,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄・宮古島に東急ホテルズの新たな旅の拠点が誕生！「宮古島エクセルホテル東急スカイテラス」が2027年4月1日リブラン - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45djBOZGVTR2sxVUE2T2NQVmVQbWw1RkJnTlRRN3laZXJFb1VCZXJTeHI5eHJUVk9ST2htak5PX3lQZ2hDX2pRVWU4QUZ3SFNLYkFlZ3dlQ2dxZmkzcmQwcjVIYlUyM0dI?oc=5",
+   "published": "Tue, 22 Dec 2026 17:15:35 GMT",
+   "score_parts": {
+    "recency": 0.841,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.602
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "観光1兆円超えでも「辛抱」は続く? 2026年の沖縄経済を振り返る（FNNプライムオンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YblJ6TlZSNWczMVZoRVBNNU5oU19UM2VPUW91b2VPMVpoOWdabXFlLWNZcXgtUWZjSDlrQXNSTGdSZFJMdm1HV1pmVlJvdG9PZkhLNXE1UmluV1drZzZqR3RwZGQwNDZSM1RBRm9PenZLdmlZUzczbFNXX0J0T00?oc=5",
+   "published": "Wed, 23 Dec 2026 00:00:43 GMT",
+   "score_parts": {
+    "recency": 0.982,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "観光1兆円超えでも「辛抱」は続く？ 2026年の沖縄経済を振り返る - FNNプライムオンライン",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00T3JUWTY0OEFySWI0LWh2N1dlUy14SmZFYnBEdkVBMFM3N1dXVTFEbmtHZWk2NVEwclI0SlQxUFVXRUN1UC15Z1k0MmZqdw?oc=5",
+   "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+   "score_parts": {
+    "recency": 0.982,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「島を盛り上げたい」粟国村でクリスマスイルミネーション 観光協会が3年連続（沖縄タイムス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vc3VkeEdHQTNzbTNXdk9uSm44SS1NeHV2ajFGVDdxV3FCMGRXelROYWUxLTI2c3JwMWhsRUJUR01meFd1eFZsblVObHJWM3l4ZkpxeW15SlhheTNuS2oxVzVtdlI4NmgtSlZrMW9kajZHZ1hnWmQxTzZHc1dXNHc?oc=5",
+   "published": "Wed, 23 Dec 2026 00:01:20 GMT",
+   "score_parts": {
+    "recency": 0.982,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "観光1兆円超えでも「辛抱」は続く？ 2026年の沖縄経済を振り返る - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMXJKNEFFYWV0RTNjRVotT1huTEhNRHdnV0ozY3h1WTR2UF9XMkxTNy0xbGQ1aHBpeHE1WjBnZnJ1eWlUaXR5WThHQ2FrQ29VU1JMRFR0M3ZtUzlpZjdNNjYyYkJkWjRYcU1xVFNn?oc=5",
+   "published": "Wed, 23 Dec 2026 00:01:00 GMT",
+   "score_parts": {
+    "recency": 0.982,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "観光1兆円超えでも「辛抱」は続く？ 2026年の沖縄経済を振り返る - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjZDE2d1o5Mkx6cWdaR3h0NXBuNE41cnA1ckZRNnI5N091VVlzMUMwOTNqTGt0TDJralQ4d2JSa3g3WlE0LTVwYURJVkpKMm11RG9mdzI2YkhTWHFCaGl0Z3lSV0R3TlBpM19CaG5R?oc=5",
+   "published": "Wed, 23 Dec 2026 00:01:01 GMT",
+   "score_parts": {
+    "recency": 0.982,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "「美ら海サンゴ大作戦2026」キャンペーン結果報告 沖縄県浦添市港川の海に175本の養殖サンゴを移植 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBENmRCZmpEQk9UcjdaNnhKeGpCQlc5Q2ZMXzZnbERzWF9JRWtPWV9zVS05aGZYdGxaQVVLNUNLRFVJNUt6WTVncjdKMEhLdW9mRXp6cWZydWljeXZiOVR6Z01JTjdsNkxwMkVYMDZfMXQ0QQ?oc=5",
+   "published": "Tue, 22 Dec 2026 15:10:02 GMT",
+   "score_parts": {
+    "recency": 0.798,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "Anfini、「ASTEEDA Executive Salon 2026 in OKINAWA」にコーポレートパートナーとして参画、AI時代の沖縄の産業創出に向けた構想を発信 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScHVxVUNkanNxWHV0SWF5RnF6eUQ2bVdPbUtvbmVjZGFxUTREZkJaTXduYVEtZHFKd0dJLXRIVVNhSEZCaUdfRWhhSnlCRm1la0hySkFtU2ZodlczZDZwMk1Hc05iU2hHTXJn?oc=5",
+   "published": "Tue, 22 Dec 2026 23:00:01 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "【正面顔をご覧あれ！】 - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ISDM4R2xLV1Z3aHJuQjJsVmRCSGxXU0Z1LXhmT0J4Y3ZUTENrUFdWVnh5b2YwOXhmaF9DaWxqR09BY2RGSjF3NnIzSnVCSzc1Z1JV?oc=5",
+   "published": "Tue, 22 Dec 2026 11:08:18 GMT",
+   "score_parts": {
+    "recency": 0.714,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.564
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "和光小に県観光功労賞 和光鶴川小も 長年の平和学習評価 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kVDdwWjVoQ0JLYlpTdkltTGNxWlRjbG02MUlEa1lXODVJU1hTY2V2M0JhUU4yV2RGdzBaa1BvMy13N3cxUERlcHFlc1lDM1BwRWJBQktnb1VVanpyQ3c?oc=5",
+   "published": "Tue, 22 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.877,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.563
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "［おきなわNIE］新聞で学ぶ地域の今 奥間小3年・6年公開授業 NIE実践フォーラム - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRXY3NFRNdHREdlBKaER6TDFXWkFTMW5uN2h5OFcxVm9BMXJ2R1NObWtHYkdyU0lOVjBpSjRqd241cXNhR296UW93Y21uOEgycW41MXFtOWxWS1FPcmc?oc=5",
+   "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.878,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.563
+  }
+ ]
+}
