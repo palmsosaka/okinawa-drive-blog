@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-24",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 181,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄が巨額赤字 主導の刀社は黒字転換 (2026年12月23日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YbVpQOGhkcEFhTjV4NGwtNmdyTndJVURydkN0SGpiRlZWNXYxV1FfcUVzR1pMYjFDZW9xcU4zZ2NoQXA2VF8xekVPUmRfSS1vdDdHRDFfVWZNRFYxWWc?oc=5",
+   "published": "Thu, 24 Dec 2026 00:00:23 GMT",
+   "score_parts": {
+    "recency": 0.979,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.694
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "竹中平蔵｢ジャングリア沖縄の隣にIRを誘致して相乗効果を｣…古謝知事に\"思い切った決断\"を期待（プレジデントオンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbTN3Q1cwYW8xaGV4cWwwX2wyam9PaGN1T3lyaGxybExyc2JzUW5ubWtma19iQmtBSEJzQTQwQnFNM2w5ZkU2eW5nTFpXSE9ka1ZaWTNKZGlfZy03UE52R3JLMnVwcEstVk1Dcnh4a05GY2MzNUhRems2Q0NpcE0?oc=5",
+   "published": "Wed, 23 Dec 2026 23:40:33 GMT",
+   "score_parts": {
+    "recency": 0.972,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.692
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "［明言深聞 ずばり答える、本音を探る］課題解決 ハワイと共有 照屋義実氏 那覇空港ビルディング社長 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1laVVwVEF2V1QyWFRCcVBERkprRFN1NjFmVUJfUHFzNHQ3d1dsLUhpbmVlT2ctZ18xbFo1UmhFdjQxYWFQVGZRZl9fVzFYNDZVd3A5M3BvaEdnMFlNNUE?oc=5",
+   "published": "Wed, 23 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.875,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.662
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "「年間パスポート更新特典」当選者発表（11月更新分） - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIQkwzVTZ0NnVVNnZ1VUExbWdMWlc5MENLSlhnbGFXenFNa0NmcmU5enVaSmIxX0NIanFaTkRVcG0xSEdiellBZXQ3ZVFXS0lqSFIzbmNxaUdKZw?oc=5",
+   "published": "Wed, 23 Dec 2026 23:03:15 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄「巨額赤字」でも主導した森岡氏「刀」社は黒字の理由《「週刊文春」が報じたコスト削減策…スポンサー企業はどうなる？》（文春オンライン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QbkY4TXYxdjAtMGZMY2w4QWhLQ1ZMenc1bHNvbjBQZHN6OV9obDdSNnFpWm5MbUdhdjhpNUZTV3ltenZodmM4eGFqZl90WmpVWENXSVBsTnREUUlTMHRWSy1CdGVkTXJESXF6UkxOQUZycFBCQ1pTUnJxeFFpcTg?oc=5",
+   "published": "Wed, 23 Dec 2026 11:21:17 GMT",
+   "score_parts": {
+    "recency": 0.716,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "[写真](2ページ目)ジャングリア沖縄「巨額赤字」でも主導した森岡氏「刀」社は黒字の理由《「週刊文春」が報じたコスト削減策…スポンサー企業はどうなる？》 - 文春オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jbXMwT2pEakJQajFjQ2J0ZmdXUU9QTjRQV1c0NE95M2xIeHgzUm42SmZ0RnUzdGhpejVkSG5ncXUyRXpuZ2Q3YWQtNWRlblBobk5qNjdWMA?oc=5",
+   "published": "Wed, 23 Dec 2026 11:10:00 GMT",
+   "score_parts": {
+    "recency": 0.712,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【画像】ジャングリア沖縄が巨額赤字 主導の刀社は黒字転換 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zdnpZYTBUcUk0Q0RzZU54M1hidHNPcTZMS0RjVDNtZzhkdG85Z1N4dDVmMmhiLUxIVXpPcnNqMmFyZE1LS1g3b0ViTjB0ajc2QmxoMllnMkRJY3JtdDF5VHVKanBZdFRnTEl5SGFaTWdUUkxxS1d4a21zVEM?oc=5",
+   "published": "Wed, 23 Dec 2026 11:10:00 GMT",
+   "score_parts": {
+    "recency": 0.712,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "那覇空港とハワイが連携 観光振興など情報交換 沖縄 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jQ0I3blpteXhlZ2l3MnFFeWM2cU45b2JmcjR6RnNtTVN6UVJQU2hIY1VtZVBIRDM5SHYyVnRHYncyOUJPNGk5WGVuMG50MFprWl9odThieTBGcjRwRmJhbkNqWXV4YVlVZWlZS095MWVpZTVOWG1YRlpueTh1azA?oc=5",
+   "published": "Wed, 23 Dec 2026 10:12:09 GMT",
+   "score_parts": {
+    "recency": 0.692,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "ギフティ、オリエンタルホテル 沖縄リゾート&スパに「eGift System」サービスを提供 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xeE03VDBWQXdfVGNBQlVoNkE5YjlHOVhEUFpjVmJ6anA3bXdYS2w0V3VsZTRzNjBiVkp3MC1aRkZJaFRMMUYxYmo1Y3NlZXVEYUxvbTNLV2JXbmcweklEVi1VVUNYbm9EVlZXTU16NEdPZ2JTVkZpdlBPYw?oc=5",
+   "published": "Wed, 23 Dec 2026 18:21:29 GMT",
+   "score_parts": {
+    "recency": 0.862,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "JALのA350-900の「JA19XJ」、12月24日の東京/羽田～沖縄/那覇線でデビュー 国内線18機体制が始動 - sky-budget スカイバジェット",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ybkdYcVpKbkl3MC0yNUl1dnNIbU1ldTVRYXg5ZUJCZmx0dVdfdFRjMk9zU0Z5ZWpJUTkzLW9CZ1h3RzRiT01STFZEN1dlNXJXejhDUmt4Vk1PbWdWMXBkVzVPcUxIUQ?oc=5",
+   "published": "Thu, 24 Dec 2026 00:33:43 GMT",
+   "score_parts": {
+    "recency": 0.991,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【工事遅れも】那覇空港自動車道小禄道路の不発弾は現地処理へ 完了まで数カ月中断 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JTURRMHdQVDFJc0VPWHZwQ2lCckpKdFAxSUlsWFRwWk02Z3NvOGVXaG1tb1d1ME1RdXFYNlF3NV9FVkJOWHJRek5FQm1KNHRSYXpaZ2pPcEN3OXVMZXc?oc=5",
+   "published": "Wed, 23 Dec 2026 05:55:00 GMT",
+   "score_parts": {
+    "recency": 0.602,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "KOKO HOTELSが沖縄初進出。「KOKO HOTEL 那覇」2027年4月1日開業、最上階の18階にインフィニティプールとバーを計画 - MICE TIMES ONLINE",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NWkNLd2I0NUpFUFNSNkthNUZZbXAxUkNZZmhySEFoVlZPZ2d2UTdDS3NlQWFrdUVDV0ZueExwSTY1TXM4OEVRQS1SQjNyQQ?oc=5",
+   "published": "Wed, 23 Dec 2026 21:02:35 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.575
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "《173億円の巨額赤字》ジャングリア沖縄はなぜ迷走したのか？ 融資の内幕から「出資者探し」の舞台裏まで - 文春オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JVXpoNmJRNnlnTVdzQTY3d2h2ZS13THpLSE5IN1V5ZEZWRHpyakxWWGVudUUyNnBpRjZvc3N3YWdfaG1OTWxfaVdyMA?oc=5",
+   "published": "Wed, 23 Dec 2026 04:50:00 GMT",
+   "score_parts": {
+    "recency": 0.58,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.574
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "オリエンタルホテル 沖縄リゾート＆スパ｜三線の音色としゃぼん玉の定期イベント - Dtimes",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIM0dBbzl0aTJoUTNMdlZrRjVIaF9nd2xHTnptVUctU1ViTDV1QmxrSmlEemV1YUJwYWJ4MVJrUTFxaXdyT2c?oc=5",
+   "published": "Wed, 23 Dec 2026 04:22:32 GMT",
+   "score_parts": {
+    "recency": 0.57,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "「コザ×スタートアップ」をテーマに、沖縄の藻「うま藻」の料理を囲む交流会 レフ沖縄アリーナ by ベッセルホテルズに約50名が来場＜イベントレポート＞ - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xWTVIVjBkOE9DRF9JaVd5N0RaYkJfY3RfY0hVNE5wRFQyZ1hBZlM2UzFZWjNlNjVETFhNM2NwSndDOE5xTzBaa0pqc01KSW50TXhOWG9sM3Q0M0ZmRmtQcFUydGxnT1hvb0RkTWdyeDV3Zw?oc=5",
+   "published": "Wed, 23 Dec 2026 03:15:25 GMT",
+   "score_parts": {
+    "recency": 0.547,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.564
+  }
+ ]
+}
