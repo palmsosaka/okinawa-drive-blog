@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-25",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 213,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ガソリン最高値更新、ナフサ不足に揺れた沖縄の1年 首里城完成とジャングリア赤字…2027年、暮らしはどう変わる?【回顧2026】（RBC琉球放送） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2Y4ZGtRM0FYdEw4U3gxaWZVUXFvTl9CYkdlS2RaZEVvdWRuQTMtMVZXV3RqakZpdlh6NlBWMkZRdHB4aV9qOS1nRkRRQ0xGT1NOOWVOWGk3dTAtMmNDYWwtcGljV0NUeGFkNW04a1FHTTlJU1Noc2hrX3BpdkZNT0pJV1NCN0pV?oc=5",
+   "published": "Thu, 24 Dec 2026 21:52:20 GMT",
+   "score_parts": {
+    "recency": 0.936,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.681
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ガソリン最高値更新、ナフサ不足に揺れた沖縄の1年 首里城完成とジャングリア赤字…2027年、暮らしはどう変わる？【回顧2026】 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lY2dqVktMZ2ItSGVHNlFROW1fbzZVdU1qaHhfdUV1MXliMFlqa0NsUWVBTktRZm9LNGlLbGVoMGlsUUN5T2xSWFJzT2p4Z3NfM2d5dXF0VFZEQXZyajJzVTEyTQ?oc=5",
+   "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ガソリン最高値更新、ナフサ不足に揺れた沖縄の1年 首里城完成とジャングリア赤字…2027年、暮らしはどう変わる？【回顧2026】 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41RGxGdnctZmV4Zm5kRDVWSzMxWkloeVlWREsyZkE4aXlRZDdRSS15WVVrcjNwQXNSUjZWUmZSSURYTnhScEI1b3hzM3RSdHFSRnl1bmxBRQ?oc=5",
+   "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ガソリン最高値更新、ナフサ不足に揺れた沖縄の1年 首里城完成とジャングリア赤字…2027年、暮らしはどう変わる？【回顧2026】 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWm5PTkNiQlpCa0pod3RmSFlqQU91N2NaZTU0OXlsUzdSM3o5OXVoSUdEd3BTcFFqc0tnWXd1aV9iYVJSXzltQ2pOZzFPUzZWZ0kySXAyUHNWYzJDNTRPWF9XaUlocVU?oc=5",
+   "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ガソリン最高値更新、ナフサ不足に揺れた沖縄の1年 首里城完成とジャングリア赤字…2027年、暮らしはどう変わる？【回顧2026】 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSUhaaW93QUdHczEtdnktWmFXUldNSmZFbEJLUkx5MEYxZkFlNzdEcnliU0JDcUxvNVZKMWticS12SVlHX0NVZUh1X0hTc2hIYmd4YnBuejlVUQ?oc=5",
+   "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ガソリン最高値更新、ナフサ不足に揺れた沖縄の1年 首里城完成とジャングリア赤字…2027年、暮らしはどう変わる？【回顧2026】 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41cGEtSEk0Vl90TUZrQkYyOGo0cGpEWEMzY2lyQkRFR0ZMRVNjaXpqZy0xV244ZnZvclFqdC1wUktvSHdvOWdpUmY3SFpETzN4eGpWN29Fb2taQW4tc0l5dw?oc=5",
+   "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "やんばるの「稼ぐ力」探る 北部観光シンポ ジャングリア活用期待 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KSXBJMGM3TFVmZnkxaGhPVjZtMjRTbV94eHEyNzMyWjRXdzhONXh0UFpBeEl1cWtMd2xEMGs1M0NreWFWTkZpUUtiOTJJN1k0a3cya0FNVkI4V3lGRFE?oc=5",
+   "published": "Thu, 24 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.663
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "沖縄の2月は、ジャングリアでも野球に夢中！プロ野球キャンプ応援イベント「BASEBALL ファン フェスタ 2027」開催決定！ - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80bE50b1lYYi1jOFRhZ3FWaHN2anMyU0N2R2RCM1VlbUdBdVRLUlkyNU1EUmhBR0diZGpoT0wtaHN3ZlJpM0xoMEJPQWxaeFlBRU5STVBNNUs2a3BoT2tJUEJ0UHhKV2w0aGJN?oc=5",
+   "published": "Thu, 24 Dec 2026 06:00:02 GMT",
+   "score_parts": {
+    "recency": 0.605,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、2027年2月にプロ野球キャンプ応援イベント - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00RWh4eG42SnpwOHFIWjdsTml3alZlSDlpTVItUWVrMEFNLVZ2WUczUTdiMXpRdHppVjUxLVVGODljQ3YwZGVz?oc=5",
+   "published": "Thu, 24 Dec 2026 06:00:02 GMT",
+   "score_parts": {
+    "recency": 0.605,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 旅行 割引",
+   "title": "沖縄の2月は、ジャングリアでも野球に夢中！プロ野球キャンプ応援イベント「BASEBALL ファン フェスタ 2027」開催決定！ - 宮崎日日新聞",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13eTljcUkyRERfRG8yOGd5Y1RjSHF4cHNTTnBQZkNLMS13azFXb2ZTOUZadEE3YzBsN1BRUGVXZnYzb18wQ2cxVUFnMlZ6eG9PNVBkc3VQRkc0NVh5Tk5ZenFCWW5WUmd5cFY5RDFTZV9GTGc?oc=5",
+   "published": "Thu, 24 Dec 2026 06:00:00 GMT",
+   "score_parts": {
+    "recency": 0.605,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "２４万本の電柱撮り尽くして／沖縄電力など、沖縄で「ピクトレ」イベント – - 電気新聞ウェブサイト",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mMmk0OEd2RnNucGNpUGo1LWNLa2FJUnYwam83OWhaSVpoM09HdjVEajk3UEhLdjVrREstZnBWWnBtWDlWQVVDR041cmxLLTl0X0loYXpSYw?oc=5",
+   "published": "Thu, 24 Dec 2026 21:04:06 GMT",
+   "score_parts": {
+    "recency": 0.919,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【新規提携】航空券＋宿泊がお得な「グットリ」に、「変なホテルプレミア沖縄 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMXRhOVhHWS1DUWR3Nk5JRThzRkZQQ1VRLTV0WnlIZGQySmRxTkIyZ1NFWlhxNVU4d2NyZUxUeV9lb3FFOUtwa2hTeTBYOEQ1cjdYc25JZGp2RXB5WjF2U2xKT2RsalYtT0RQajlUeXNIdVd6dmc?oc=5",
+   "published": "Thu, 24 Dec 2026 18:30:32 GMT",
+   "score_parts": {
+    "recency": 0.866,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.61
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "知事 リンク論を否定 宜野湾市長 「早く期日明示を」 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4waXJqNS1FOWt6bm1RbGZoX1JkbWVZSkIzWTZ2MUt1ZGJKUjdtUjcyaFgzNHhHTFVGNy1PVDNPMW5OOFpEeGU5RXNfUGhRcjROang0OHVtbV9aQjZfbFE?oc=5",
+   "published": "Fri, 25 Dec 2026 00:48:03 GMT",
+   "score_parts": {
+    "recency": 0.997,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "まだ間に合う！年末年始の沖縄旅行。沖縄特化型レンタカー予約サイト「OKIREN」が直前割りキャンペーンを開催！ - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tRzR4YnloU1lubDdZYzlvQWlOUk1NcU1rS0VjSnZmemZEaEs5Q3hGYzZtYjcxSVhJNWJFYjJiTlVHUUtqejg0M0ZGanJPMnA1VHFpdUU0czBnWnVXMnQ1eW5Sc05xVl9HcUlZ?oc=5",
+   "published": "Thu, 24 Dec 2026 08:38:31 GMT",
+   "score_parts": {
+    "recency": 0.66,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.598
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "まだ間に合う！年末年始の沖縄旅行。沖縄特化型レンタカー予約サイト「OKIREN」が直前割りキャンペーンを開催！ - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lRjBfc2JEVTNzdWQwN1BNajRHWEpnTGN2d3RuWG9Eck5XSjJ5RjctS2JjWlA3QVoxS1U4NmxQbnIzU09EZUQtN194empLRGdydk9WdDJBQ0dqaE5PZVdDcVdR?oc=5",
+   "published": "Thu, 24 Dec 2026 08:38:31 GMT",
+   "score_parts": {
+    "recency": 0.66,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.598
+  }
+ ]
+}
