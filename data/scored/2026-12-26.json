@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-26",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 212,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア「テーマパークにこだわらず…」 リウボウ会長ら北部振興へ議論（沖縄タイムス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsNXpHQXFwQllOS2xJRDhpd2RIYnpiYkN3T3p3YnVSam5LSGVNSy1WcnZFNXVpdlFlczZIZXlOOFJsQkd2MmJtNFh3UkZGOGg2aTdERXlkR3V5YVlZLTRra3FHdDJfcmFqTVZ1MmhBXzlzMUxQZmR2c24tQ20yMmM?oc=5",
+   "published": "Fri, 25 Dec 2026 22:17:44 GMT",
+   "score_parts": {
+    "recency": 0.949,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.685
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄は売上原価すら回収できず最終赤字89億円の深刻な中身 - アゴラ 言論プラットフォーム",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MSFFBLXJ0aXRBejZkMVhBWlNxWHk2bkpxU3NqTVdBZXBfM1hxYWFkSklwbWFnUVVjVjNKcmdWdHBJWV8ya19QS1VDdnpuTUNYT1JJOGVabmkyRDA?oc=5",
+   "published": "Fri, 25 Dec 2026 21:40:42 GMT",
+   "score_parts": {
+    "recency": 0.936,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.681
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "JE「原価割れ」1．9億円 ジャングリア償却負担か 26年6月期 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92TEUwS1JtMTVrTHlzY3h6MVNJQkZyNFNmVDdaUVdZUUpaMk9pdjYzNWpscl9fYThRbkJHdHJNUTBQWnVPMnVMM0poYzZZYkdlN195Y2pkaU5WT0J6SlE?oc=5",
+   "published": "Fri, 25 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.88,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.664
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "サンタと一緒 記念撮影 国頭でXマスイベント - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZENLeURIUEtaaTJ3UzZIN1RjcnJOTjdfUEFLeTBjTk9tYnFXSDlPRUF5Vi04bnZtdHlncTg3a3hHQkctWnU0TUVxdlVuZ3B0MGV4U21uNzBzLXlfZnc?oc=5",
+   "published": "Fri, 25 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.88,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "陸幕 訓練を「イベント」 当初報告の表現修正 3尉元同僚ら異常性示す 特別防衛監察 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45Q3NkNFVBSGZra1V0UFVMeXBPZERJX1lVNTRfSEVFenlPdXdSbjdCT2d5ekZFX0FFSDZrTXdSVHp3dWN6dWxSWmdubENFY040MzFaLXFlUXB2eUE5OWc?oc=5",
+   "published": "Fri, 25 Dec 2026 19:00:00 GMT",
+   "score_parts": {
+    "recency": 0.881,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「松本ー那覇空港」定期便が就航へ 2027年7月 信州松本空港の8年ぶり新路線 1日1往復 利用率80％目指す「山の長野県、海の沖縄県が一緒になり新しい物語が始まる」（NBS長野放送） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0TGd1SnZZOURmNGRra1lRNE4wYWlvcUh0bXJrZUJMM3dVTVRtdXZMLWplcU9udnFvQ0VEQ0I3SUJNeUpXVWhnX0FiWVBER3lPVXVyWFpsbUlfX2NPUXhnTDR3SC1aUEpPTzdSVGd6eEYxRDNxMWRHNmJGOEpCZVU?oc=5",
+   "published": "Fri, 25 Dec 2026 09:11:01 GMT",
+   "score_parts": {
+    "recency": 0.676,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「松本ー那覇空港」定期便が就航へ 2027年7月 信州松本空港の8年ぶり新路線 1日1往復 利用率80％目指す「山の長野県、海の沖縄県が一緒になり新しい物語が始まる」 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0TGFabGRhTlVZYThlaW5oN1VadWN1Q0pwZlpJMENfdWFoZXdXM1p3aWpSeElsQjRvZ0hrLXZzM0MxclN1cHZyVW12NmFDRDB3U1VxWnYwb0hrQ3BIbm52RF9QOE00SEk2QXpsM2tR?oc=5",
+   "published": "Fri, 25 Dec 2026 09:13:00 GMT",
+   "score_parts": {
+    "recency": 0.677,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「信州まつもと空港」と「沖縄・那覇空港」結ぶ新定期便、FDAが2027年7月開設…ダイヤは松本発が午後1時台、沖縄発が午後3時台の見込み、料金とあわせて2027年1月発表予定 | 長野のニュース | SBC信越放送 | SBC NEWS (1ページ) - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JenVvRUNoczVkV0xfRDZIYzE1MnFsdmU0VzlueHNBVXNaREFfcXBRM1FnVlB6aHlSYldQRkM0T0Z0RUdfN3gzMlVCc0JNMEJ0WDNkZEpnOHp0em50ZnBpWHJld1RiSkk?oc=5",
+   "published": "Fri, 25 Dec 2026 07:44:00 GMT",
+   "score_parts": {
+    "recency": 0.646,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「信州まつもと空港」と「沖縄・那覇空港」結ぶ新定期便、FDAが2027年7月開設…ダイヤは松本発が午後1時台、沖縄発が午後3時台の見込み、料金とあわせて2027年1月発表予定 - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RWXdTcm15TWVsR3hQSURiaExaZTFkTDU4T21LSjVCaGRhX0lJZWxfN0RXTTQ3OGRMRVc2NnhMVWt4enljX3RUalhwVXRHMVlBOEFOdmFDckZtZFlpbkQ3WQ?oc=5",
+   "published": "Fri, 25 Dec 2026 07:44:00 GMT",
+   "score_parts": {
+    "recency": 0.646,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「信州まつもと空港」と「沖縄・那覇空港」結ぶ新定期便、FDAが2027年7月開設…ダイヤは松本発が午後1時台、沖縄発が午後3時台の見込み、料金とあわせて2027年1月発表予定 (ＳＢＣ信越放送) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2hJMkx6ekNiaEczWFAyeHJKc1h6MnFGNHpfcGF4cVdjTl9kWVNpM1hycng0WV96YjhhQnZ0V3JBNUt5RUVHVVpyazVOcmRfd3dzRFRZeHI0c3FOLWk3d1JJU0JXbzJKUWVYWE5oSHZtTHdpQzFWY0hHdU5NSDF4MUpwVVBRQ2hzcW8zaVV3?oc=5",
+   "published": "Fri, 25 Dec 2026 07:45:29 GMT",
+   "score_parts": {
+    "recency": 0.646,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「信州まつもと空港」と「沖縄・那覇空港」結ぶ新定期便、FDAが2027年7月開設…ダイヤは松本発が午後1時台、沖縄発が午後3時台の見込み、料金とあわせて2027年1月発表予定 | 長野のニュース | SBC信越放送 | SBC NEWS (2ページ) - TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6U2w0NWJZZmdFRWZDTUVFMjlfdElvTnNiV0pxN1JWN2RFN1JfVkhtSmdRdjVrWGxqX2ZVMzlHVzZja3N6ZzZHLXlSWXNEVy12Y3FHUWFPcGhFUXg5d2d3bzhicw?oc=5",
+   "published": "Fri, 25 Dec 2026 07:44:00 GMT",
+   "score_parts": {
+    "recency": 0.646,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "２７日の天気（西日本） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sdFNKRkJCTW1VQ2x0VTMwd0dOR05CSEQ1MXlSRWIxbkt3bkRhUHVLMWVxaXBBS3loYlhua3g0dXVlYjdTSmh1VnNxNi1KUnZocGtDLUFvZ0hQemtSbmc?oc=5",
+   "published": "Fri, 25 Dec 2026 22:00:06 GMT",
+   "score_parts": {
+    "recency": 0.943,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "［大弦小弦］ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xcUdsdWpKTkN6NV9tT3gzMlBHUEFwcEl0dHFuWXVzSXVhMUxGVmhrVklEaURsYkJFSy1Oc3ZTcU9IVUhQUkd2R1V2QjZnc1kxQzMyZlB5Z3hzVnFuV3c?oc=5",
+   "published": "Fri, 25 Dec 2026 21:16:36 GMT",
+   "score_parts": {
+    "recency": 0.928,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.578
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "長野県松本空港と那覇空港を結ぶ新路線 ＦＤＡ、来年７月から運航（市民タイムスWEB） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZnFCTzVZMmJqanBmQnY0NEpsdmFEZW44TDZPX0VMbTIwWVpWNDBia2pmazlycldiQy00T3J3bnVKeG1GYUt6NDQwWV9UcllfUVU4YkJMLVdiYnktQ3doSEVHSy1JMUx0VDJnLVNGMEtzZnpDZHp2Q0l4QWQyRG8?oc=5",
+   "published": "Sat, 26 Dec 2026 00:15:18 GMT",
+   "score_parts": {
+    "recency": 0.99,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.577
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "琉球銀行と沖縄銀行、金利引き上げへ 普通預金0.6%に、短プラも 2027年2月から - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56ZklnRFNvdlF4Q3dSQ1BHTGxIRUxwMDFBUWZ6c2NRSjNmU0tTTFlndDhkM0h0NTFXT3pFd09xejZBRk9GUFBTZkJqQURNOVQ3UjBZanVLbTE1eWZGU1E?oc=5",
+   "published": "Fri, 25 Dec 2026 20:49:00 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.576
+  }
+ ]
+}
