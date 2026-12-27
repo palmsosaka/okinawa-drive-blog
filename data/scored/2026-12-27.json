@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-27",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 210,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "沖縄も帰省ラッシュ 再会喜ぶ那覇空港「ジャングリアでたくさん乗りたい」 年末年始は最大9連休 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1MGFybG5pVGZwOG94RmlneU9PakVtcGw4S0NtTERXdGJFTE9TbG1PcG1mM2pHb2dfZkpOclhJNDBSaHBnODkyVG1wUnctZGp5M2thUUVkMFRzbmNCSUE?oc=5",
+   "published": "Sat, 26 Dec 2026 20:30:07 GMT",
+   "score_parts": {
+    "recency": 0.922,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.777
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "画像13 / 14＞オープンを迎えた注目の「ジャングリア沖縄」、絶対に乗りたい！おすすめアトラクション3選 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZGJIS2VNQ3U4OW5KU0tQNHJtbWxWZzRLRVI1RmFrQU16OTVCYmRNcjdrb0NFR09pcVN3clUtUndkdG9BSWdPZFZBREtNTFM1RHM0TzJDUDF4Y2lPX0VBR0huTTNWWVdaR0g5Vzd3?oc=5",
+   "published": "Sat, 26 Dec 2026 18:17:53 GMT",
+   "score_parts": {
+    "recency": 0.877,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.663
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄、巨額赤字からの巻き返しへ「時間との戦い」 - Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JX19RRUF1YTQ2MjZEOEg0LTVZSmZLT0lQMEhmNm16YW82cVJ0a3NlcHVhTFdLSWlZMVgtZWtSNzhEbVBqbUdHN2xTM2d3SDVmUEc1cWxGdVlBNnJ4NWU5cHJmOVo?oc=5",
+   "published": "Sat, 26 Dec 2026 15:57:54 GMT",
+   "score_parts": {
+    "recency": 0.828,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.648
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "中国、磁器の都「景徳鎮」に若者集まる 人気の移住先、７月に世界遺産登録 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VZC1jeW1nYU1FX0pqLXJ2QWRkV0dSNlc1RmxBb3FQQ0VMc05ueE1WUDB4X0x1clREcTdqVWlONEt2eXRWRU9KOFM0S0VyRjA5M0xsZVRvYzM2U1AybFE?oc=5",
+   "published": "Sat, 26 Dec 2026 22:00:02 GMT",
+   "score_parts": {
+    "recency": 0.954,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "ジャングリア沖縄の運営会社、「原価割れ」で1.9億円の売上総損失 26年6月期 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92TEUwS1JtMTVrTHlzY3h6MVNJQkZyNFNmVDdaUVdZUUpaMk9pdjYzNWpscl9fYThRbkJHdHJNUTBQWnVPMnVMM0poYzZZYkdlN195Y2pkaU5WT0J6SlE?oc=5",
+   "published": "Sat, 26 Dec 2026 05:04:00 GMT",
+   "score_parts": {
+    "recency": 0.601,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "巨額赤字のジャングリア沖縄 巻き返しへ“時間との戦い” 1カ月徹底取材【詳細版】 - ABEMA",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSXE0c05WbzJtMjBRS01qcXlHWWExakVIeFJsanFCaUVZQkVENHFnbnRSMEx1VGZsM1VfZHhJT0lwblB1OWVwYkhyT19yQWx5c21sNnV5VElZYVk?oc=5",
+   "published": "Sat, 26 Dec 2026 04:45:05 GMT",
+   "score_parts": {
+    "recency": 0.594,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.578
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "巨額赤字のジャングリア沖縄 巻き返しへ“時間との戦い” 1カ月徹底取材【詳細版】 (テレビ朝日系（ANN）) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVYwazhuMnlHcFZZX1Q4SzRlZE9JNWRnSlM0TjdvcVM5VmFGSGROdDFGejhmR2wzM0pXSWhVQUtZT2VjRkFhVDJGZThwbFoxWUZ4TEhJaWt2NDlQZVN5Q2d2dEV3OTI1enpOb2VIR196dmk2aUVMMXJvRXRDSnIxdHlWeVZuTTF3ZTBiRURB?oc=5",
+   "published": "Sat, 26 Dec 2026 04:21:16 GMT",
+   "score_parts": {
+    "recency": 0.586,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.576
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "［アジア便り］沖縄との交流発展期待 ベトナム 徳嶺勝信 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OU3ItWjNQcktQS2szRnVUM2duemRiRnFtc0dKUXN1R2o3a2FrZUNncmZYQkFabGlwVUdwSGRaRlJKN0ctbWJrRlRDMEpKOTY4UGJsamsyTkN3S3ZnbGc?oc=5",
+   "published": "Sat, 26 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄 寒～い 国頭奥で9．9度 今季一番の冷え込み - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Pek8tTmN4Z0NyWWFXeWdoRnZiVUY2Rk9Oa3VSckhNQ2Ffakd2T3otX2ppZDd1YzVZcUhfUjhZSXFmMEotU2pCTUVDNzU0dDdpclVGb05STTM5V3c2Unc?oc=5",
+   "published": "Sat, 26 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "［ビジネスに新聞を タイムスNIB］外国人従業員に講座 トヨタレンタリース新聞活用学ぶ - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TcHB2cmRsRGpYcXFQdGZIM2J2cVlzU1JDVmZZMDlncmRrd1hOUkpkMmduVVhDdzlSV2JXU2N3VDdDM0NBbk9fN0plcV9WYWVhRWt1dGc0STZjdjM0aVE?oc=5",
+   "published": "Sat, 26 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "宮里・仲村さん 最優秀賞 「北方領土と沖縄」作文コン - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vTHdKQ3pSU0ZlZlNjWHItcFpsdHdKdnRZbVlCLXBWczRmd1BhaTNLNXRaUENFZ1BGZjhxVEJ2Y0J4dHNna0F0U1BZTFpSR2dwZzU4N1Fxczd3ODA5c0E?oc=5",
+   "published": "Sat, 26 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "新進協 60周年祝う舞台 きょうまで公演 タイムスホール - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wNXZ1UFowZkMtMVJwTVhweWt3OS1ETFlvRS0wWVh4cE9DU3VzZU44RnN0SGF4VnFGNFNQVnZTTUNhV21VWjZtVVJtclRwWjMxVVp4UWVBOTVMd040Nmc?oc=5",
+   "published": "Sat, 26 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "九州沖縄景況 判断据え置き 12月 日銀福岡 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16RlppQUlwcTJlejNSOFNpWlQ0OFlPcmp1UGxDVm52b2FjRkJPckdSbmZmWllqWWE4SjlLQXB6TTJsV19kdl8xRDdIWUFCMjJEWkpoZmxqT1JKV3BiVWc?oc=5",
+   "published": "Sat, 26 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "子育て支援充実 政策要望書提出 おきなわ維新 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SZjM2VHVxS2NYWUN6RTg1d1V5aUdqTmRaNGVZbVRwSXA5WmEydEFROXcwVHFoLWNqcHpxSmdHWFBFVXRqT2pQLThJLU1RNkVPWDB0b2NjaHNSV0ZqRnc?oc=5",
+   "published": "Sat, 26 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "■バレー大阪Bが14勝目 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42NWlldzEyejBtQVZfQTNMa1d0c2hPdUVqanRvczZKSTVEME1zNmJMSUZjMkltb1JLcHVhcDE5d3ZlX2lkMkJDNGtralFwZXQ1c0ZlNzJzZ1IwOWNNUVE?oc=5",
+   "published": "Sat, 26 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  }
+ ]
+}
