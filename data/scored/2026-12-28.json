@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-28",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 228,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ネパール文化 体感し交流 那覇で県イベント 紙芝居やダンス - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYak1KS0tyaFczR0t3Q2tiLU9fdF9CS2ZlaVdzWkh2TjZ1dUd0T29aRkdSdWV1VU9ncVhMdWZUNUNkSVNPZDI1Q2VzeFk2Tjh6aTUxSnhIVHQxYjNZdEE?oc=5",
+   "published": "Sun, 27 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.887,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.616
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "写真：ネパール文化 体感し交流 那覇で県イベント 紙芝居やダンス - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UX1Ftb1BzSl9wTkZJVWE1cGFDcjBSYldMQVhSRUx1d3JTbWRnaWZUbXZHSTVWQVBmenZYbGlidEFWZnRuOGhWM1ZCNE5YbkZMUWVWZ1dVVkNYMlQ4MHBZaVg5Y1ZyUQ?oc=5",
+   "published": "Sun, 27 Dec 2026 18:58:00 GMT",
+   "score_parts": {
+    "recency": 0.887,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.616
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "オリエンタルホテル 沖縄リゾート＆スパ、三線ライブなどを年間開催 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yZE5jdW1PcEd3M19LcUhfMXg3Zko0emIzMW1WenpBc09jZVNvWVF6RkhuckZWUGV2eTVicFZnbmpGbzBqdF9Z?oc=5",
+   "published": "Sun, 27 Dec 2026 16:59:36 GMT",
+   "score_parts": {
+    "recency": 0.846,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.604
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【ちいかわ】「シーサーのおみやげやさん」那覇空港内に8月12日オープン！沖縄定番のスッパイマン、オリオンビールとのコラボアイテムに注目 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwSnB3dXBoNFk1dTh4aWoyT2VtSDlQMjkySXdyR1pkbU9FdEZaWVdnTjNlX2kxVllpNVd4Vk9GVWQtZkZVZHR3R0szN0xWR0drMlVqbC1B0gFbQVVfeXFMTUdPTGR3SU11LXNVVHhsTDhpTlcwMzJ4cmd5OTZjNmx2UkJXc19nZlpnSUlEWjNjdlllZDV3RW5VYk9kOFFRSDZMS2ZQZFVpQ0htdEk3bGVWNUwyNA?oc=5",
+   "published": "Sun, 27 Dec 2026 08:13:20 GMT",
+   "score_parts": {
+    "recency": 0.663,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄「売れ残りグッズ」1万5000点配布計画《刀の森岡氏は「逃亡状態」の声も》…ほか「週刊文春」企業インサイドリポート【12月20日～12月26日】 - 文春オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtNmhVZTdpb2h3TV9xQjlHcGZWTU5mR3NQeGFKR2Q3dXFxRDZPQVlZdWdqbFVjdzk0RkpkYzExOUFuUVY0a1oxcDFOMA?oc=5",
+   "published": "Sun, 27 Dec 2026 08:10:00 GMT",
+   "score_parts": {
+    "recency": 0.662,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.598
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「水は生きる源」県民の無病息災願う 首里城円覚寺で「美御水の奉納」 沖縄 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HTUdfeUhJeUxfd2swNzh6VFNfNEdWaHo2ZmlKQ2JSZXIxV25zY3lzMVF1dEpGNFNacXVHazd1cDFOY05XSjYwWWtqUQ?oc=5",
+   "published": "Sun, 27 Dec 2026 23:13:41 GMT",
+   "score_parts": {
+    "recency": 0.975,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.593
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「見えないもの」どう伝える？ 抽象画やAIテーマに問い、語り合う てつがくカフェ 沖縄 - 47NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUa0kzUDc3c0hWeF9KNUR0VnRMQzRYd0ktUzFyaUFIRl9vclN0Z0p6cGczVU1MdHdyMkZLNmlBa19iNk11SC1RR0FXRQ?oc=5",
+   "published": "Sun, 27 Dec 2026 22:51:54 GMT",
+   "score_parts": {
+    "recency": 0.968,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "アジアでみた裸足の少年らに「豊かになり日本へ」 沖縄ツーリスト・東良和会長（AERA DIGITAL） - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRU2FpZi00YlBlZ2J5NE9XNGVfSjAzREowNC1GYm83ckR6UXRCTm5ERTB1ODNVcThBWFNDUDJlZXAxeWlPMnhOOWNlTk9aNVRPQzhfdWMtMDIxRTg3UFhfekYwQk42T0NKM3JCSXdB?oc=5",
+   "published": "Sun, 27 Dec 2026 22:07:57 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "アジアでみた裸足の少年らに「豊かになり日本へ」 沖縄ツーリスト・東良和会長（AERA DIGITAL） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BcUYyUkpraWdRS0VHYUZyR1Y5c3ZHWktuOS1lUlgxSVdtR0JaSUxtdG9PSEFKYnJHTDBqQzNLLWJ6b0lrUmFMSmJhaGI5UzI1QmJvTVJLQnB4amdpWEk4bkVUVmRVc3ZMQzY0Z2lkSk5VX2hkZ014bkNpUEluckE?oc=5",
+   "published": "Sun, 27 Dec 2026 22:00:40 GMT",
+   "score_parts": {
+    "recency": 0.95,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "兼島拓也作の新作演劇上演へ 横浜市で2027年1月23日～2月7日 「ライカムで待っとく」に続く第2作 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yY3BXV0xlZFdUQ3Jtc2pxYlAzWWYxWlpiQW1NT3JTdDNhaTdQeHZyTE50elJEb1FuR3A1aWF1MnV4UExNTWN5Q18xbWJjWjlfcXJUNk9RVXNrVTlkVEE?oc=5",
+   "published": "Sun, 27 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.929,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "琉球王国の年始行事「美御水の奉納」 無病息災や豊穣を願う 首里城周辺で再現 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MVzFfSzhTakRpckZ1VG5wTDVqWW8wZXFIcDVVMnZhOWllQi1lejNlTGRhLWVTN0wwQmE4Skk2c3NuZnRzMGVfcFdrb1Y0UmRHNWlyVmNXSUotbDJUNXc?oc=5",
+   "published": "Sun, 27 Dec 2026 20:40:00 GMT",
+   "score_parts": {
+    "recency": 0.922,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.577
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄中部・うるまの島々をロードバイクで巡る、個性豊かなカフェ散策 - FUNQ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9icWhFbGUyR0JianluS1Fza3BuT1VYd3Y4eVFMUDBTR0NCNTFxN0lqZ0VDNlRtLVFYN2RqTnBzYndfZG1zeXFjNzdVUmkyRGE0cVltaE00QjhvRW5kbXc?oc=5",
+   "published": "Sun, 27 Dec 2026 20:32:26 GMT",
+   "score_parts": {
+    "recency": 0.919,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.576
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【ランキング】2026年に読まれた記事TOP10 琉球新報 沖縄 - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mamhHOEgweDJCbmt1NGt4WlFfS3R5RWc3MHdlVHlzdU9MWVVyVkIwZHFjM0w2LV9nT0UwcndGLVlDSWE4eVdqVndLdHozOWRiR3lmeldJQnprbFk?oc=5",
+   "published": "Sun, 27 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "［ニュース回顧2026］（5） 台風相次ぎ 猛暑も続く 「沸騰化」 沖縄に影響 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVMEZCSGtYeFU0OVdUVFA4cFNCOGNXTmNzeXNocjc5Zkpwcy1qbW96cXN0OWJnOENFcHJPSmRWcXQ4MjNON2hRMjNnM3NsdFZoUnFxTzR5VUE4WTZkTkE?oc=5",
+   "published": "Sun, 27 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.886,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.566
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "［社告］まんが大賞に玉城さん 入賞作品 HPで公開 - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tcXhBb2VyTGJfSEJsbnBsenJMYmh4NkJGam56ZHNZYlZxM0V5ZGwwVEN1eVd5ZVhJNmlDWURSeTI0VzZMNnhubEh6ZUMzd1F2Y1VabnNocmJmTmJHRlE?oc=5",
+   "published": "Sun, 27 Dec 2026 18:57:00 GMT",
+   "score_parts": {
+    "recency": 0.886,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.566
+  }
+ ]
+}
