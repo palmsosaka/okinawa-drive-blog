@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-30",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 167,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "「ジャングリア沖縄」赤字から大逆転の切り札は「やんばるの大自然を遊び尽くす」他にはマネできない仕掛け - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fckhnTWlOX052VzY5QkduZjVQdDhUSXVHS3dYeWRGUmFZZzN3d2hCaGo5MGlfLWJHVllOQTM3YjZ3RXNhdUVoU0Q5azB5LXpFZ05xaGtsdy1HVDR2d0ZmZmZwc2xaaXlVYXk3dnBR?oc=5",
+   "published": "Wed, 30 Dec 2026 01:15:00 GMT",
+   "score_parts": {
+    "recency": 0.99,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.697
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄「売れ残りグッズ」1万5000点配布計画、NOTA上場も公開価格割れ…市場が懸念する「2つの課題」、京都VS大阪「王将」が明暗のワケ…ほか《今月の必読経済ニュース》 - 文春オンライン",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5COHlkeFZCZVRwejJaRExkcGh3YW9NQzNvaG9Xa2F1TTR5TG1iU3JuUGFQUkNfMUlzcU5VOVlqTFFTbXhsRkNDRHg3cw?oc=5",
+   "published": "Wed, 30 Dec 2026 01:10:00 GMT",
+   "score_parts": {
+    "recency": 0.988,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.697
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄で年末年始イベント エイサー演舞や花火も - やんばる経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kVEx5UjZyS2RiczVWeExjMFVRVnREQXJ5aHMyM3JHNlA2OGRRM05ma20zRmdIZ1FXWEdUbEVmbXhEYmk5eFhxczk0LUh3YzVIb3c?oc=5",
+   "published": "Tue, 29 Dec 2026 08:26:09 GMT",
+   "score_parts": {
+    "recency": 0.64,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄で年末年始イベント エイサー演舞や花火も (みんなの経済新聞ネットワーク) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3c0TElxTmZsdmhqdXFFTFFraEY3ekFZX3ZUbGc0cW9MZC1HZDQxdFlTSTIxdmtPbWJFbVo3S09fN0hYa1ZCV0lLbWdvelhDbHlKTWNud1U5SFpIb0RMMnV6R240Q2wyUkg2SklHLUpRckk4c2xwSWx4R3BkS19mOFN3LUZNT0d0dzlPckNn?oc=5",
+   "published": "Tue, 29 Dec 2026 08:14:33 GMT",
+   "score_parts": {
+    "recency": 0.636,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【沖縄在住・美容ジャーナリストの「沖縄美トリート」リスト】「琉球ホテル＆リゾート 名城ビーチ」（美的.com） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PUXZFWnVobWhZNTd6eXQ2VUQydHdFTTA3TF9IMFM5WWVVcng0LVJlVDI4ZnhOQW52V1VhT01Jd2J2M05FY3NWYTU5WWNNX3p2XzJaWld1MDB6WWhBb3M0elEtVzVzbHQwOElWU1NZbXV3Um1qc2dZem15VlRqZjA?oc=5",
+   "published": "Wed, 30 Dec 2026 00:00:27 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "美ら海水族館",
+   "title": "【ゼブラシャーク(・・?？】 - 沖縄美ら海水族館",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WamJScEpDVXM1WnhCTjdwN0libjA1dklEQkJGdXNWX0dNaHVuR3pGbWdzWWRIMXg5UHNoanYtLXV2UDM2NlhRMzhiNmtjZHFpbGY4?oc=5",
+   "published": "Tue, 29 Dec 2026 21:28:07 GMT",
+   "score_parts": {
+    "recency": 0.911,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.623
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」が提供する冬季限定メニュー - やんばる経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wQkJUcGdxa2xHWXUtTks2ejRHbHFTdXlMQ01XOGxMQWFTX2FCM3RvSEJHWUl0RHEydXN1dWFrZnJ0Zmh6ZTY4RkdpdnRRZDdjcUJrTkVn?oc=5",
+   "published": "Tue, 29 Dec 2026 13:00:37 GMT",
+   "score_parts": {
+    "recency": 0.735,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」が提供する年末年始限定メニュー - やんばる経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DaDdPMmdnVG5FM1NjSEEtUjByQ041TGd2UnBCRGdpcExWVEVTejh3bXZINTNwTXQwRXpJdVljU2RyM2pQakZ2NVd1MEs4WmxNaDM2aXNn?oc=5",
+   "published": "Tue, 29 Dec 2026 13:00:37 GMT",
+   "score_parts": {
+    "recency": 0.735,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "「ジャングリア沖縄」で披露されたエイサー演舞の様子 - やんばる経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qYWljcXV5UXZjX3RrMnVYeXhXOHc3U1V3NDZNd2xzeTFMY1YyNTlGd1NIcmNhcEFsTFR1cTdidVlLaDhuSElKejZIMl92SEJYRW1tN3Z3?oc=5",
+   "published": "Tue, 29 Dec 2026 13:00:37 GMT",
+   "score_parts": {
+    "recency": 0.735,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "冬の石垣島、新たな魅力創出 星空、花火、夜市など５イベント - 沖縄八重山日報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43VWlTQkI0cUFCU28tRFFUa2toYk1VYUc5Sk5qbGlkQWlRWjE5Ql9zOElxUzV1UEMxcDRmYXpwd3RNcW9Mazhpa0poRk5xUDFSOEhsNngyVkk?oc=5",
+   "published": "Tue, 29 Dec 2026 20:00:38 GMT",
+   "score_parts": {
+    "recency": 0.881,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "ゴーディー、沖縄県内3市のクリスマスイベントに参加 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZVUtydGRMYjFOUEVrY2R4ODRlcWpiYi1TXzRPUElsZGlNSG50VmpuM3RaSGR5RUlueVpPSC1GdTR0MGlyQmFR?oc=5",
+   "published": "Tue, 29 Dec 2026 17:38:39 GMT",
+   "score_parts": {
+    "recency": 0.832,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "【年末年始】子どもが急に発熱したら… 沖縄県医師会がオンライン診療を拡大　午前も対応 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlJSaDVlOE16eC16a2didnMyRkloUk1VSzVQYXNUMlVBTGVWNFk4aDF0anQwTVp6WnZFSXJYTTFuVGZxQ1VueGFiX2FvbWF0emM5ZFhZcERKNURpREk2RFNxOXZYOFRwcllZdGFHbVUxTGFSeFN3Tm8tY0gwSERrNk1kWk1TUm1i0gGIAUFVX3lxTE1KUlJoNWU4TXp4LXprZ2J2czJGSWhSTVVLNVBhc1QyVUFMZVY0WThoMXRqdDBNWnpadkVJclhNMW5UZnFDVW54YWJfYW9tYXR6YzlkWFlwREo1RGlESTZEU3E5dlg4VHByWVl0YUdtVTFMYVJ4U3dOby1jSDBIRGs2TWRaTVNSbWI?oc=5",
+   "published": "Wed, 30 Dec 2026 00:22:00 GMT",
+   "score_parts": {
+    "recency": 0.972,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖縄県・浦添市最大の祭り｢浦添てだこまつり｣開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96S2JTWkFUU0N2WlBrV1gtRjAzWHI4OFdOVENDZW54YmFERU1vT0pRSEdXcktTaGZmZkg4QTQ2eDA1OFJLU1I3TUY4dC1LdkQzR2NVN9IBWkFVX3lxTE9ZT1l0cDRKbkt2b1FnLVFqRndGRzg1UV9oQWFhb3JqWEVoaHFmcnY1V2NkNjRETDU1T0JkZFpsRjRDdW1ZVlZpTGdYZ0RjS1QzdExndFBXeXdPdw?oc=5",
+   "published": "Wed, 30 Dec 2026 00:23:43 GMT",
+   "score_parts": {
+    "recency": 0.972,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像13 / 19＞沖縄でリゾートワーク&離島観光もできる「Re:sort@OKINAWA」を紹介！【後編】 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rQ0poT1NPLURLYjZENWZpNkc4R2s3M0c2a0kybVM3dm5xeGI2V01NYWhtM0JwTzNuUHFBdU9GVkVueUdkZ0JLcTJFa0owSHNNM2tQdm1KbDlKcXZyZ1FKS0RTckZnaFpNcjFRWmVYVGhNQkQxVkI5OXpNQXJFeFk?oc=5",
+   "published": "Tue, 29 Dec 2026 23:08:16 GMT",
+   "score_parts": {
+    "recency": 0.946,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.584
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "那覇空港は年末年始を沖縄で過ごす観光客と帰省客で混雑 - OTV 沖縄テレビ放送",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qTlBLeTNLSkZSSnRjaUF3OW03a2dxUUNsMUZldE5VN2drNGtmMTN5dkpUX3BSUWFnNkdBR3d5TmJ6YkJTM2RtM09wOGFmTjB2cjEwZVJzMjhVQ0tsN3VmbkNadDhJeFg0QXRZ?oc=5",
+   "published": "Tue, 29 Dec 2026 07:02:28 GMT",
+   "score_parts": {
+    "recency": 0.611,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  }
+ ]
+}
