@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-31",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 181,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "12/31 【年忘れアウフグースイベント】年末の特別な熱波体験「RYUKYU AUFGUSS SESSION」開催｜沖縄 ラグナガーデンホテル - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmb24xaWxrcmR3V2l1T2oyWnBoZG1fVkxZM1V2cFMwWDdPWkRUX3JUV0JDMk1GcFNxVEJRbWJwMm1vQXJWVnFramlIU0ZNZnhLaFNqaW1icURILXhtdGVxb1ltT1RXWlV4dDNUTnBR?oc=5",
+   "published": "Wed, 30 Dec 2026 23:34:28 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.688
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "12/31 【年忘れアウフグースイベント】年末の特別な熱波体験「RYUKYU AUFGUSS SESSION」開催｜沖縄 ラグナガーデンホテル - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tLUZBa0dmY09ET2t1Tm9kTjlNcFRvUVJyVUpYdl9fRC1mNGJNYzdET1c0TFpSclNzc0h2S0NlMU9adzJJV21RSWZBbU1VOXVDd2pNenpjWnAwUVVJbDFF?oc=5",
+   "published": "Wed, 30 Dec 2026 23:34:29 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.688
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像3 / 4＞沖縄好き待望！新宿・歌舞伎町でうちな～イベント - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pd1dlRGNyam1QbUZhQ3Z6Rnl1Ti1qb1BSc0xsUk1aQWFSb2lmM091ZzB0Z1BtMzVva3dGb0pMYnVLaVlIMDF5TXludmYwYXB4dGt5OUlEMG9RQmluSzhUYjNsTnNNTDYwRnc?oc=5",
+   "published": "Wed, 30 Dec 2026 21:45:40 GMT",
+   "score_parts": {
+    "recency": 0.924,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.627
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "トップの源流「沖縄ツーリスト株式会社 代表取締役会長 東 良和 後編 経済格差の解消で訪日客急増 支えたレンタカー業」 - WEBザテレビジョン",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VTnVVQ1dUd3JobUFNRzFrVkhvdE1kcWwwakFKeHdwMWd3djl4dkdPdGZVNVVsNVN0QTdSZXFVMU8tNmVTOEp3eF9nZDlieW05b3c?oc=5",
+   "published": "Wed, 30 Dec 2026 13:32:35 GMT",
+   "score_parts": {
+    "recency": 0.752,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 レンタカー",
+   "title": "キアPBV沖縄、2027年1月9日開業…EVバンシリーズの販売とサービス拠点に - CAR CARE PLUS",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OaGdZZUdrOWE0NS1DcEhBMFhCdFFKRkRPUVI3MlVUNzdXOHJiWUt6YzlIOWREN2ZzWm83eDBxTkktY3kxdU9MUFU5VkpfZHB5RVZMbGZhTW9EeWlXSHZxVkt3?oc=5",
+   "published": "Thu, 31 Dec 2026 01:00:03 GMT",
+   "score_parts": {
+    "recency": 0.991,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "画像25 / 35＞【ジャングリア沖縄の暑さ＆混雑対策】子連れファミリーが1日体験！アトラクションだけじゃない魅力を検証 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmV0RNYVVDS280dnloWnY1cU5ZSTlGWk5tY203VVpUQVZZNWlWdURLZFNWRXh2WWZ2bkM0dzk5YkU5UjFwWnFVOU1xcDVoTkZWd1RHLXRFamZsZ1pKMG53VS01N1YyTVkwUi1zdUNn?oc=5",
+   "published": "Wed, 30 Dec 2026 08:06:13 GMT",
+   "score_parts": {
+    "recency": 0.639,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "2回目の3泊4日の沖縄那覇遠征、3日目→最終日 - 日本トランスオーシャン航空 (JTA) 口コミ・評価 - FlyTeam",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fTU1XV3FkWVB5Q1hyNmZPVloyWURrNEtnNFdvYmR0ekNvLU9jYUJoUUdfR1dzQ3ZnLTBqTUpUb2VSTktPTnZoM2RLYjFZeU5aYlMwRVNubzhrc3B2d2JQeWRMTXJxSEhfc3FCdw?oc=5",
+   "published": "Wed, 30 Dec 2026 23:48:56 GMT",
+   "score_parts": {
+    "recency": 0.966,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "起業率は全国トップクラスだが… 43歳の沖縄県新知事・古謝玄太が挑む「企業が育つ仕組み」と地方経済の改革 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWG1zcU51VFc1V0szd0w5RkNBSDZ6Q3lqRENlLTkyTkhXM01NdVdOWlc4MUpHaVQ1d1dSUVNVSWxnM3ROSVVidDE1UzFrbkdNVHlUT0MyUFZLVWQ1Wk9udEo3a2c1cl82UWc0b3VPWkNIdjlKZXh4VVh3aVF5LWdSdHRR0gF-QVVfeXFMT3FQLWFNRVBpNDBvay1nbVNvZm1xeTh5Qk8ySU0tT1hOVEJGVXkxdWVCeUswamc3N0RrcUdEZmZhZFFuR3ZELVFIRzNleGNrM1pJcmN4c1hXZW5OQkdYeE9sRTQ1X296ekVTM2hGeWJpZm1HcXBMMWdDeFl3bE5n?oc=5",
+   "published": "Wed, 30 Dec 2026 21:51:05 GMT",
+   "score_parts": {
+    "recency": 0.925,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.578
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "起業率は全国トップクラスだが… 43歳の沖縄県新知事・古謝玄太が挑む「企業が育つ仕組み」と地方経済の改革 - OTV 沖縄テレビ放送",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10YkYwMHZDOTg5Ynh1T09PTjN2M2JZR3lpSkZFcUt0WmZtNVJPYTNha0JsTFhRRU5mRDNVSDdGTkhmSXYzdElTbkVqNG9kRXd0NG9pMFhZdng?oc=5",
+   "published": "Wed, 30 Dec 2026 21:46:51 GMT",
+   "score_parts": {
+    "recency": 0.924,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.577
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "＜画像12 / 12＞約4000人が来場！沖縄国際映画祭のカウントダウンイベントが開幕 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ycDJrOGxmcVllYTJSVEJnZlN4MzlFZ0xzYnhjeWRqdWhjVGpCZWQ2dEhDZEMxR3J1QXlWWFJfOEdETTg4bEU3Y184OXNtMlRSVzVVSHA3b2RhZHFQeE1kXy0ydDRuU00?oc=5",
+   "published": "Wed, 30 Dec 2026 13:18:16 GMT",
+   "score_parts": {
+    "recency": 0.747,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.574
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "右エンジンに不具合の兆候か 那覇空港の全日空機緊急脱出 | 全国のニュース - 福井新聞社",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40Nm0wRmltdTl2c085QmRLeTcxaGVHc0ktd0FvSXJmRkdhZGJuRFVucExLZW80NDc0SVdnWVFmNEFkQkJJcTJ1QUN4VU5EZnNQRklHSms2Q0JReE5jSUo3OU5ybGxiOWs0X0NtRw?oc=5",
+   "published": "Thu, 31 Dec 2026 00:04:32 GMT",
+   "score_parts": {
+    "recency": 0.972,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "沖縄空手の魅力 英語で発信 読谷の林えれなさん英検１級合格 海外観光客に技の解説も - 琉球新報デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1icVIycW1ESG5ROHZCTjdYbFRNWXNtU2x1U0pXTVlQYW83engxYlF5bnBqX0lGalkzaFB2S09XSXhqdkxqREFVLXp4YjdoZGxiYUVDTF9yUlI3c2pKaEE?oc=5",
+   "published": "Wed, 30 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.887,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.566
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "「21世紀ビジョン」改定へ意見募集　沖縄県、安保や経済で大幅見直し　1月6日まで - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWh2ODBVM2RxakxiWlRWV2R5TEFFYnAtaWF0VXVXUXRXUVF4N3BBRXFsYUQ3YWRGSmRhRHdteDdNOFlPRE01QXhaVmJCWWUtWWNseVNOVnZ2dHE3NWFTUnM5NGF6NzJaOWJiUHRqN2ZwUjVkWjlDOUxybXpsYnF0QmJKYWpfZ9IBhgFBVV95cUxOeWh2ODBVM2RxakxiWlRWV2R5TEFFYnAtaWF0VXVXUXRXUVF4N3BBRXFsYUQ3YWRGSmRhRHdteDdNOFlPRE01QXhaVmJCWWUtWWNseVNOVnZ2dHE3NWFTUnM5NGF6NzJaOWJiUHRqN2ZwUjVkWjlDOUxybXpsYnF0QmJKYWpfZw?oc=5",
+   "published": "Wed, 30 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.887,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.566
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "スヌーピーの公式サーフショップ、沖縄アメリカンビレッジにオープン！店舗限定アイテムも - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15QXQzZWg1b0x6bmZnc2pCNDJnZlVGSmdLWkl2UkZxYVduZGUwMkRGZ2pOZi1NY0J4VzhkNUM5QUl2OUlNcnhhWmVjMkRpUmFwZDdjUVdR0gFbQVVfeXFMTm44ZFVyMTRzU2pBMUZscEY3dEl4SWl1SmV6RWQ5ZHIwNndOSUxEMXBtSUY4Y0p4aUczVS1FYzNSUnhuV3BCWHZsLXVmaHFoRFdjd2NDNzRoaV9NVQ?oc=5",
+   "published": "Wed, 30 Dec 2026 19:08:37 GMT",
+   "score_parts": {
+    "recency": 0.869,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.561
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "台風相次ぎ農作物被害 2026年 県内経済回顧（下） - 沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QQWVNSmtBRnlOd3ZhdXhuVnh0dFpYM1lmZF91dWVpLW43S2U5WWNiX25XM3pxdEpWSGVEenBCeFdIdXFyZl9iMnVWV3hOR3J1VDVRMjh4U09GS1o3WUE?oc=5",
+   "published": "Wed, 30 Dec 2026 18:59:00 GMT",
+   "score_parts": {
+    "recency": 0.866,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.56
+  }
+ ]
+}
