@@ -1,0 +1,239 @@
+{
+ "date": "2027-01-02",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 193,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄でプロ野球キャンプ応援イベント「BASEBALL ファン フェスタ 2027」開催 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aaVlhTlB0c1pzdGVKTHRQN2FCaTQ3Xzcza283OEFtQ0xlNzFocTl0TExSLWVKUlpRRFF0TDJHVmJjRjRSLUQxNTNKWkNSOFNxdXR5M1VIYjcxRFEtT2F4aTdFTmdwWVNteWlLZ01vMkxxT2030gF6QVVfeXFMT2hQd3Q4UG9XVnpGaFdBRjhUQk1lVFREQVVqb3hrLWppWFZPMHdpcEFtUlRsQUdYYlZUaXRod1Y3U20wTGFoX0ZhWkFwSWNubGFhMmVxeDZtSWFlSExyUXZ2RF8ybG44cTByekRfc0NMNldUMnJUOEhDZ2c?oc=5",
+   "published": "Fri, 01 Jan 2027 10:00:00 GMT",
+   "score_parts": {
+    "recency": 0.672,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.652
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "ジャングリア沖縄でプロ野球キャンプ応援イベント「BASEBALL ファン フェスタ 2027」開催 - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WUzNwVVRwOFFuX0R3d1l1b3pKdHBib3lQTUM2WjZ6Z3U2czB1clRZSXV5dl8tUXY0ZGEyMlJtZ3d5dTNRbklpQ2loeGpnTlVCZEJudUVKcHBDMDdrSHZj?oc=5",
+   "published": "Fri, 01 Jan 2027 10:06:13 GMT",
+   "score_parts": {
+    "recency": 0.674,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.652
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "【多角分析】ジャングリア沖縄の半年採点簿を公開 Google口コミで検証 - 日経クロストレンド",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSQWJqS3VvWVRLUVRVUUhQbDMtbzlHVmhheFU3RHRWMWFmV1J3eFM4YmMzOEFKYWRYQmhWU0JzOXZ6ZnpSOWowYWZnYzBMcUNqN2tnWU9tbkg5MjIwcUs3WW84OElwdDNDNGg0?oc=5",
+   "published": "Fri, 01 Jan 2027 10:58:52 GMT",
+   "score_parts": {
+    "recency": 0.692,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "チェケラーGOLFの二人が満喫！ 一度は泊まりたい沖縄のラグジュアリーリゾート - FUNQ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kSVZrUDM2Y0lZblFjWkFleDBvNHlHbl9jUUxsWmJCbk1VU19xaUczR1JvQnhtM0xkbm1BUnBHZlhhM3AxT3ZVVFJFb1ZSa3NBcDJR?oc=5",
+   "published": "Fri, 01 Jan 2027 23:04:33 GMT",
+   "score_parts": {
+    "recency": 0.944,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "1日1名限定！沖縄・竹富島のリゾートホテルで“ぐっすり睡眠”プログラムを体験 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yT0xRbjdYdVlMWXd4YlNZVmNzNDN5VUFjd2JFR013Q1BCb1htN1BzUVJuWHkxenhKY3MxYUw3MFNVY191aWx2TzRIVEVLdHExa1ZXcdIBWkFVX3lxTE9keTVvLXlXYXJGNkpmQjJza2dlY1BJeUtTMWFtR3phcXJJQk91c3B1SUllSXhhdFRYNVpObzFvZ3FQZWlucGNOYmI5OGc3UTVsSXlSNnppYzM4dw?oc=5",
+   "published": "Fri, 01 Jan 2027 14:03:14 GMT",
+   "score_parts": {
+    "recency": 0.756,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.577
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "『首里城正殿完成記念フェスティバル～沖縄からの風～』11月に開催 沖縄にルーツを持つピース又吉ら出演 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pY1VBVnFwSFRNTDhVYXY5a2FOaTM2bHpuUnFETUFrcm9KZFBsZm1kODF4SHRQU015ZF9oN05hZS01cEhyUDM1VE9Ma0k4NW1qNE1vN1hyOTVxU3QyMFE?oc=5",
+   "published": "Fri, 01 Jan 2027 18:24:51 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "ジャングリア沖縄、期間限定「ふらっとチケット」登場 旅程にぴったりハマる“短時間滞在向け”新チケット - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WME1wVlpyOFlGWTE1UFAtWTRISkJ5VmRoMmVlcGdDZjZIUzNZSUZkNG0xNlBzeVhTWFVlSVB5c1VrS3Iwazl6N0VGQXhhYXRXa3c?oc=5",
+   "published": "Fri, 01 Jan 2027 01:16:18 GMT",
+   "score_parts": {
+    "recency": 0.49,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.547
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像2 / 20＞大型イベントが盛りだくさん！沖縄で｢観光月間｣PRイベント開催 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GM2dCLXl3TFo5T3kwZ0FMU2RIYS1feGhDOEVsd19hNFV6Njg5SmhkZlpuQmFYVDBjUjBUem5tN0VPZ05hdHgteWVCeGp5aW5yU1NQNnJWcEE5SUFrd29zZzlwVmdPY2xE?oc=5",
+   "published": "Fri, 01 Jan 2027 08:49:29 GMT",
+   "score_parts": {
+    "recency": 0.647,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.544
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "偶然の豪華遭遇…人気女性バンドマン2人が那覇空港でばったり「こんなとこで会えるなんて」 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xYnJqUUp2b2k2aWxmcTNiM1R1M0RVNW1FZUFqYm9IUXNhWHJiZEJ0TlpaT0JIandQcG8tYi1zT2l2Z28wV0RWRXJ6dDBpZzZHd0J3TG9ydUZYSC01X216dEc4clJfVWZoc0tYNGtOd0gtZnZJN01JcllmRQ?oc=5",
+   "published": "Fri, 01 Jan 2027 19:26:57 GMT",
+   "score_parts": {
+    "recency": 0.869,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.541
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "独占コメントもあり！ふなっしーの沖縄旅行に完全密着 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XN0dWZHhfTU44YVVYNVllcngzRnV0N0xiTlFqWk0zXzkxVU55N3o2aTZKSFhUdGJDYTF1cGxyX0g3bEVrY2hFVXdlclY1NkdsTDJhZkVUamlJYzdCMmFhSWh5NmnSAWpBVV95cUxPRHdiSVBKNzlhOVktemE3a2pCZEo3OWxxUW5DdFAzLWNzRVdYQ1RfQjM2RU83ZHBDcVFWd0hhQ2FjV0tia1RuT04wUWhBdHpLd1EzTUJ6UGNKM0o0WXdLWWQwSXhkV2U0aU1n?oc=5",
+   "published": "Fri, 01 Jan 2027 15:24:36 GMT",
+   "score_parts": {
+    "recency": 0.784,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.535
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 イベント",
+   "title": "沖縄の文化と歴史を知る、沖縄県の那覇市歴史博物館で「王朝文化と都市(まち)の歴史／沖縄の伝統行事『清明(シーミー)』」が開催中 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QUENCN1FnM3V0NUFfZWh6TnN5Z0hVSllUWUNLcGw3MmtOQkVJRTFzdDVtZ3pfeDNLUzcxSmVnc1RqdE1BUmlSOWNQdWd0b0VwTTZ5QXlB0gFbQVVfeXFMTklKb25YN1NMZ0I1VUp4bEhtRzQ4OVFlWkxzSEM5ZnhGdzcwbllzU0RDUVNPaEZRZXRibzdsenNZR0JObFhCNzlIQWMxYjk4ekhaVTI3ck5kbFZSUQ?oc=5",
+   "published": "Fri, 01 Jan 2027 15:15:30 GMT",
+   "score_parts": {
+    "recency": 0.781,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.534
+  },
+  {
+   "source": "google_news",
+   "query": "ジャングリア沖縄",
+   "title": "＜画像1 / 12＞7月25日オープン！「ジャングリア沖縄」のレストランで味わえるグルメを先行公開 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pcFJBdFJGd1NnV3NxeGl0LTB1aU5OTzgtODFPT1RqdXl1OUw0a3g3US1fX3FVYzUwdGZjcWNicFdzd0RCUkRBMjlCSDhnazZpQlJ0cl9sdlh5UnZFRFNxVmkyc2Y4UlRKT2xrUHd3?oc=5",
+   "published": "Thu, 31 Dec 2026 20:59:36 GMT",
+   "score_parts": {
+    "recency": 0.401,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.52
+  },
+  {
+   "source": "google_news",
+   "query": "那覇空港",
+   "title": "座間味島向かったヨットが行方不明 乗船者の知人「連絡とれなくなった」と通報 沖縄（1日午後8時半現在） - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OcHJHMjJIdktkWlBlb01PWXJSSVJFemlzZmFleVZIZFVZaWlja1BpbEN1WnFGa3JVUVRwNnUxVEc4MEZDNXNheHNCSUE1MklCV0pEdW05Q29WbWpJU3JpeGpmYW5iN1R3X0pyYlNn?oc=5",
+   "published": "Fri, 01 Jan 2027 12:36:53 GMT",
+   "score_parts": {
+    "recency": 0.726,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.518
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "【イラフ SUI ラグジュアリーコレクションホテル 沖縄宮古】新年のご挨拶 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JR0Rad0dNRWVTVFFnZkVhWWVtbWZBaDlzUHlMVlVQaFg2VHRNYTNZMkIyejVsTHBjTEpuRWprSUlqMU5hT2ZyVTFJcjFGLXNVS2wteEg1R01WeEZkVlB0YTc3dnBONGh0ZkxSc2VMR281NC1SMzFXOVZlZw?oc=5",
+   "published": "Fri, 01 Jan 2027 04:15:35 GMT",
+   "score_parts": {
+    "recency": 0.552,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.516
+  },
+  {
+   "source": "google_news",
+   "query": "沖縄 観光",
+   "title": "＜画像7 / 8＞神様もお休み？沖縄の世界遺産「斎場御嶽」に“休息日”設定 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRVBWNzViSzN2OVdTRzh0VGh2NmFtSG5kZXl4NFlDREdUV2hZMzVsMzVvNlVKNWFVSUQ0RElXOUU0TFFKS05jY3BMc3lncW5DczJFTjBGNDVoUC0zeDFWYUpIbEVicFlS?oc=5",
+   "published": "Fri, 01 Jan 2027 10:40:32 GMT",
+   "score_parts": {
+    "recency": 0.686,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.506
+  }
+ ]
+}
